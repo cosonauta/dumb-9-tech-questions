@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "Backend & Databases",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#ff927c\"/><path d=\"M12 19C12 6 52 6 52 19S12 32 12 19V45C12 58 52 58 52 45V19M12 32C12 45 52 45 52 32\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "Distributed systems",
+      "SQL",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB",
+      "Raft",
+      "Kafka",
+      "Caching",
+      "RabbitMQ"
+    ],
+    "es": [
+      "Sistemas distribuidos",
+      "SQL",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB",
+      "Raft",
+      "Kafka",
+      "Caché",
+      "RabbitMQ"
+    ]
+  }
+}

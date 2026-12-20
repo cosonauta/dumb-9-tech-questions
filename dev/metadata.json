@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "Software Development",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#98c7ff\"/><path d=\"M19 21L8 32L19 43M45 21L56 32L45 43M38 13L26 51\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "Dev",
+      "Programming",
+      "Go",
+      "Python",
+      "Git",
+      "Testing",
+      "CI",
+      "SOLID",
+      "Algorithms",
+      "SemVer"
+    ],
+    "es": [
+      "Dev",
+      "Programación",
+      "Go",
+      "Python",
+      "Git",
+      "Pruebas",
+      "CI",
+      "SOLID",
+      "Algoritmos",
+      "SemVer"
+    ]
+  }
+}

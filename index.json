@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "name": "Dumb-9 Tech",
+  "catalogs": [
+    {
+      "slug": "ai",
+      "languages": {
+        "en": {
+          "name": "AI & Machine Learning",
+          "count": 21
+        },
+        "es": {
+          "name": "IA y aprendizaje automático",
+          "count": 21
+        }
+      },
+      "icon": {
+        "alt": "AI & Machine Learning",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#c9acff\"/><path d=\"M27 11Q29 31 47 33Q29 35 27 55Q25 35 7 33Q25 31 27 11ZM49 7V23M41 15H57\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "Artificial intelligence",
+          "LLM",
+          "Neural networks",
+          "RAG",
+          "Transformers",
+          "Python",
+          "ML"
+        ],
+        "es": [
+          "AI",
+          "Inteligencia artificial",
+          "LLM",
+          "Redes neuronales",
+          "RAG",
+          "Transformers",
+          "Python",
+          "ML"
+        ]
+      }
+    },
+    {
+      "slug": "backend",
+      "languages": {
+        "en": {
+          "name": "Backend & Databases",
+          "count": 41
+        },
+        "es": {
+          "name": "Backend y bases de datos",
+          "count": 41
+        }
+      },
+      "icon": {
+        "alt": "Backend & Databases",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#ff927c\"/><path d=\"M12 19C12 6 52 6 52 19S12 32 12 19V45C12 58 52 58 52 45V19M12 32C12 45 52 45 52 32\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "Distributed systems",
+          "SQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB",
+          "Raft",
+          "Kafka",
+          "Caching",
+          "RabbitMQ"
+        ],
+        "es": [
+          "Sistemas distribuidos",
+          "SQL",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB",
+          "Raft",
+          "Kafka",
+          "Caché",
+          "RabbitMQ"
+        ]
+      }
+    },
+    {
+      "slug": "cloud",
+      "languages": {
+        "en": {
+          "name": "Cloud & Infrastructure",
+          "count": 41
+        },
+        "es": {
+          "name": "Nube e infraestructura",
+          "count": 41
+        }
+      },
+      "icon": {
+        "alt": "Cloud & Infrastructure",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#70e0ec\"/><path d=\"M18 47C3 47 3 26 17 26C20 7 45 8 47 27C60 27 61 47 47 47ZM32 47V26M24 34L32 26L40 34\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "Kubernetes",
+          "Docker",
+          "AWS",
+          "Azure",
+          "GCP",
+          "Terraform",
+          "Ansible",
+          "DevOps",
+          "Containers"
+        ],
+        "es": [
+          "Cloud",
+          "Kubernetes",
+          "Docker",
+          "AWS",
+          "Azure",
+          "GCP",
+          "Terraform",
+          "Ansible",
+          "DevOps",
+          "Contenedores"
+        ]
+      }
+    },
+    {
+      "slug": "dev",
+      "languages": {
+        "en": {
+          "name": "Software Development",
+          "count": 32
+        },
+        "es": {
+          "name": "Desarrollo de software",
+          "count": 32
+        }
+      },
+      "icon": {
+        "alt": "Software Development",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#98c7ff\"/><path d=\"M19 21L8 32L19 43M45 21L56 32L45 43M38 13L26 51\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "Dev",
+          "Programming",
+          "Go",
+          "Python",
+          "Git",
+          "Testing",
+          "CI",
+          "SOLID",
+          "Algorithms",
+          "SemVer"
+        ],
+        "es": [
+          "Dev",
+          "Programación",
+          "Go",
+          "Python",
+          "Git",
+          "Pruebas",
+          "CI",
+          "SOLID",
+          "Algoritmos",
+          "SemVer"
+        ]
+      }
+    },
+    {
+      "slug": "frontend",
+      "languages": {
+        "en": {
+          "name": "Frontend & Web",
+          "count": 10
+        },
+        "es": {
+          "name": "Frontend y web",
+          "count": 10
+        }
+      },
+      "icon": {
+        "alt": "Frontend & Web",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#f3a5cf\"/><path d=\"M9 13H55V51H9ZM9 24H55M17 18H18M25 18H26M20 25V51\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "HTTP",
+          "JavaScript",
+          "JSON",
+          "HTML",
+          "CSS",
+          "Browser"
+        ],
+        "es": [
+          "HTTP",
+          "JavaScript",
+          "JSON",
+          "HTML",
+          "CSS",
+          "Navegador"
+        ]
+      }
+    },
+    {
+      "slug": "generic",
+      "languages": {
+        "en": {
+          "name": "Tech Fundamentals",
+          "count": 15
+        },
+        "es": {
+          "name": "Fundamentos de tecnología",
+          "count": 15
+        }
+      },
+      "icon": {
+        "alt": "Tech Fundamentals",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#ffd632\"/><path d=\"M9 13H55V45H9ZM32 45V54M20 54H44M18 23L25 29L18 35M32 35H44\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "General",
+          "Networking",
+          "DNS",
+          "IPv4",
+          "Linux",
+          "Unix",
+          "Shell",
+          "Protocols"
+        ],
+        "es": [
+          "General",
+          "Redes",
+          "DNS",
+          "IPv4",
+          "Linux",
+          "Unix",
+          "Shell",
+          "Protocolos"
+        ]
+      }
+    },
+    {
+      "slug": "sre",
+      "languages": {
+        "en": {
+          "name": "SRE & Observability",
+          "count": 40
+        },
+        "es": {
+          "name": "SRE y observabilidad",
+          "count": 40
+        }
+      },
+      "icon": {
+        "alt": "SRE & Observability",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#6be6ad\"/><path d=\"M7 34H18L25 14L35 50L43 25L47 34H57\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "tags": {
+        "en": [
+          "Reliability",
+          "Incidents",
+          "Monitoring",
+          "SLO",
+          "Prometheus",
+          "OpenTelemetry",
+          "Grafana",
+          "PromQL"
+        ],
+        "es": [
+          "Fiabilidad",
+          "Incidentes",
+          "Monitorización",
+          "SLO",
+          "Prometheus",
+          "OpenTelemetry",
+          "Grafana",
+          "PromQL"
+        ]
+      }
+    }
+  ]
+}

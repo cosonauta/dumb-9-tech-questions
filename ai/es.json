@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": 1,
+  "metadata": {
+    "name": "IA y aprendizaje automático",
+    "language": "es"
+  },
+  "questions": [
+    {
+      "id": "01MA88M2ZYDQBSFMAKFKKQFFXS",
+      "type": "open",
+      "question": "Desarrolla la sigla de IA en inglés.",
+      "items": [
+        {
+          "option": "VAE",
+          "answer": "Variational Autoencoder"
+        },
+        {
+          "option": "AGI",
+          "answer": "Artificial General Intelligence"
+        },
+        {
+          "option": "RNN",
+          "answer": "Recurrent Neural Network"
+        },
+        {
+          "option": "CNN",
+          "answer": "Convolutional Neural Network"
+        },
+        {
+          "option": "LSTM",
+          "answer": "Long Short-Term Memory"
+        },
+        {
+          "option": "GAN",
+          "answer": "Generative Adversarial Network"
+        },
+        {
+          "option": "LLM",
+          "answer": "Large Language Model"
+        },
+        {
+          "option": "NLP",
+          "answer": "Natural Language Processing"
+        },
+        {
+          "option": "MLP",
+          "answer": "Multilayer Perceptron"
+        },
+        {
+          "option": "RAG",
+          "answer": "Retrieval-Augmented Generation"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYN2EA76YDKZW105FW",
+      "type": "open",
+      "question": "Da la abreviatura de cada término de LLM.",
+      "items": [
+        {
+          "option": "Supervised Fine-Tuning",
+          "answer": "SFT"
+        },
+        {
+          "option": "Low-Rank Adaptation",
+          "answer": "LoRA"
+        },
+        {
+          "option": "Byte Pair Encoding",
+          "answer": "BPE"
+        },
+        {
+          "option": "Chain of Thought",
+          "answer": "CoT"
+        },
+        {
+          "option": "Reinforcement Learning from Human Feedback",
+          "answer": "RLHF"
+        },
+        {
+          "option": "Bidirectional Encoder Representations from Transformers",
+          "answer": "BERT"
+        },
+        {
+          "option": "Model Context Protocol",
+          "answer": "MCP"
+        },
+        {
+          "option": "Direct Preference Optimization",
+          "answer": "DPO"
+        },
+        {
+          "option": "Mixture of Experts",
+          "answer": "MoE"
+        },
+        {
+          "option": "Generative Pre-trained Transformer",
+          "answer": "GPT"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY2A67XJ20AT1Z3XD2",
+      "type": "open",
+      "question": "¿Qué organización presentó esta familia de modelos?",
+      "items": [
+        {
+          "option": "Command R",
+          "answer": "Cohere"
+        },
+        {
+          "option": "Claude",
+          "answer": "Anthropic"
+        },
+        {
+          "option": "Qwen",
+          "answer": "Alibaba"
+        },
+        {
+          "option": "ERNIE",
+          "answer": "Baidu"
+        },
+        {
+          "option": "GPT-4",
+          "answer": "OpenAI"
+        },
+        {
+          "option": "Llama",
+          "answer": "Meta"
+        },
+        {
+          "option": "Gemini",
+          "answer": "Google DeepMind"
+        },
+        {
+          "option": "Mixtral",
+          "answer": "Mistral AI"
+        },
+        {
+          "option": "Phi",
+          "answer": "Microsoft"
+        },
+        {
+          "option": "Grok",
+          "answer": "xAI"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYC4MC6XW9VHQWKATC",
+      "type": "choice",
+      "question": "¿Qué paradigma de aprendizaje se describe?",
+      "choices": [
+        "Supervisado",
+        "No supervisado",
+        "Por refuerzo"
+      ],
+      "items": [
+        {
+          "option": "Regresión con objetivos etiquetados",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Robot aprende con recompensas",
+          "answer": "Por refuerzo"
+        },
+        {
+          "option": "K-means sobre vectores sin etiquetas",
+          "answer": "No supervisado"
+        },
+        {
+          "option": "Predecir precios de venta conocidos",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Agrupación DBSCAN",
+          "answer": "No supervisado"
+        },
+        {
+          "option": "Ajustar clases de imagen etiquetadas",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Política aprende con puntos del juego",
+          "answer": "Por refuerzo"
+        },
+        {
+          "option": "Ejemplos de spam etiquetados",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Q-learning",
+          "answer": "Por refuerzo"
+        },
+        {
+          "option": "PCA sin etiquetas",
+          "answer": "No supervisado"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY4HYWY9NPPDNRWEF9",
+      "type": "choice",
+      "question": "¿Qué tipo de predicción se pide?",
+      "choices": [
+        "Clasificación",
+        "Regresión",
+        "Agrupamiento"
+      ],
+      "items": [
+        {
+          "option": "Spam o legítimo",
+          "answer": "Clasificación"
+        },
+        {
+          "option": "Descubrir segmentos de clientes",
+          "answer": "Agrupamiento"
+        },
+        {
+          "option": "Precio en euros",
+          "answer": "Regresión"
+        },
+        {
+          "option": "Agrupar artículos sin etiquetas",
+          "answer": "Agrupamiento"
+        },
+        {
+          "option": "Fraude sí/no",
+          "answer": "Clasificación"
+        },
+        {
+          "option": "Latencia en ms",
+          "answer": "Regresión"
+        },
+        {
+          "option": "Gato o perro",
+          "answer": "Clasificación"
+        },
+        {
+          "option": "Identificar idioma",
+          "answer": "Clasificación"
+        },
+        {
+          "option": "Descubrir grupos de canciones",
+          "answer": "Agrupamiento"
+        },
+        {
+          "option": "Temperatura de mañana",
+          "answer": "Regresión"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYN0DX653TCPPPG91J",
+      "type": "choice",
+      "question": "Clasificador binario: real → predicho. ¿Qué resultado?",
+      "choices": [
+        "TP",
+        "TN",
+        "FP",
+        "FN"
+      ],
+      "items": [
+        {
+          "option": "0 → 0",
+          "answer": "TN"
+        },
+        {
+          "option": "− → +",
+          "answer": "FP"
+        },
+        {
+          "option": "+ → +",
+          "answer": "TP"
+        },
+        {
+          "option": "1 → 0",
+          "answer": "FN"
+        },
+        {
+          "option": "0 → 1",
+          "answer": "FP"
+        },
+        {
+          "option": "True → False",
+          "answer": "FN"
+        },
+        {
+          "option": "False → True",
+          "answer": "FP"
+        },
+        {
+          "option": "− → −",
+          "answer": "TN"
+        },
+        {
+          "option": "+ → −",
+          "answer": "FN"
+        },
+        {
+          "option": "1 → 1",
+          "answer": "TP"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYCZ10F0M2W0YQFC0R",
+      "type": "choice",
+      "question": "¿Qué métrica de clasificación binaria es?",
+      "choices": [
+        "Precisión",
+        "Sensibilidad",
+        "Especificidad",
+        "Exactitud",
+        "F1"
+      ],
+      "items": [
+        {
+          "option": "TNR",
+          "answer": "Especificidad"
+        },
+        {
+          "option": "1 − tasa de error",
+          "answer": "Exactitud"
+        },
+        {
+          "option": "2PR/(P+R)",
+          "answer": "F1"
+        },
+        {
+          "option": "2TP/(2TP+FP+FN)",
+          "answer": "F1"
+        },
+        {
+          "option": "TP/(TP+FN)",
+          "answer": "Sensibilidad"
+        },
+        {
+          "option": "TN/(TN+FP)",
+          "answer": "Especificidad"
+        },
+        {
+          "option": "TPR",
+          "answer": "Sensibilidad"
+        },
+        {
+          "option": "TP/(TP+FP)",
+          "answer": "Precisión"
+        },
+        {
+          "option": "PPV",
+          "answer": "Precisión"
+        },
+        {
+          "option": "(TP+TN)/N",
+          "answer": "Exactitud"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYNVPKHN568W675GWH",
+      "type": "number",
+      "question": "Cantidades TP / FP: ¿precisión en porcentaje?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "3 / 1",
+          "answer": 75
+        },
+        {
+          "option": "2 / 6",
+          "answer": 25
+        },
+        {
+          "option": "17 / 3",
+          "answer": 85
+        },
+        {
+          "option": "9 / 1",
+          "answer": 90
+        },
+        {
+          "option": "19 / 1",
+          "answer": 95
+        },
+        {
+          "option": "7 / 0",
+          "answer": 100
+        },
+        {
+          "option": "12 / 3",
+          "answer": 80
+        },
+        {
+          "option": "4 / 4",
+          "answer": 50
+        },
+        {
+          "option": "0 / 8",
+          "answer": 0
+        },
+        {
+          "option": "1 / 4",
+          "answer": 20
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYHWH3SAEBY4TEFMB4",
+      "type": "choice",
+      "question": "Transformer clásico: ¿para qué sirve este componente?",
+      "choices": [
+        "Q",
+        "K",
+        "V",
+        "Codificación posicional",
+        "Máscara causal"
+      ],
+      "items": [
+        {
+          "option": "Operando izquierdo en QKᵀ",
+          "answer": "Q"
+        },
+        {
+          "option": "Codificar orden de tokens",
+          "answer": "Codificación posicional"
+        },
+        {
+          "option": "Sinusoides del modelo original",
+          "answer": "Codificación posicional"
+        },
+        {
+          "option": "Ocultar tokens futuros",
+          "answer": "Máscara causal"
+        },
+        {
+          "option": "Impedir atención a posiciones posteriores",
+          "answer": "Máscara causal"
+        },
+        {
+          "option": "Vector clave",
+          "answer": "K"
+        },
+        {
+          "option": "Fuente de la suma ponderada",
+          "answer": "V"
+        },
+        {
+          "option": "Vector de valor",
+          "answer": "V"
+        },
+        {
+          "option": "Vector de consulta",
+          "answer": "Q"
+        },
+        {
+          "option": "Operando transpuesto en QKᵀ",
+          "answer": "K"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYMRCVHWS6AKKAC4P2",
+      "type": "truth",
+      "question": "¿Es una función de activación de redes neuronales?",
+      "items": [
+        {
+          "option": "Tanh",
+          "answer": true
+        },
+        {
+          "option": "BatchNorm",
+          "answer": false
+        },
+        {
+          "option": "ReLU",
+          "answer": true
+        },
+        {
+          "option": "AdamW",
+          "answer": false
+        },
+        {
+          "option": "Dropout",
+          "answer": false
+        },
+        {
+          "option": "GELU",
+          "answer": true
+        },
+        {
+          "option": "Leaky ReLU",
+          "answer": true
+        },
+        {
+          "option": "SiLU",
+          "answer": true
+        },
+        {
+          "option": "RMSprop",
+          "answer": false
+        },
+        {
+          "option": "Sigmoid",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYRRJ6RW5CQ1FRPQTF",
+      "type": "truth",
+      "question": "¿Es un optimizador basado en gradientes?",
+      "items": [
+        {
+          "option": "Cross-entropy",
+          "answer": false
+        },
+        {
+          "option": "RMSprop",
+          "answer": true
+        },
+        {
+          "option": "BPE",
+          "answer": false
+        },
+        {
+          "option": "AdamW",
+          "answer": true
+        },
+        {
+          "option": "SGD",
+          "answer": true
+        },
+        {
+          "option": "K-means",
+          "answer": false
+        },
+        {
+          "option": "Softmax",
+          "answer": false
+        },
+        {
+          "option": "Lion",
+          "answer": true
+        },
+        {
+          "option": "Adam",
+          "answer": true
+        },
+        {
+          "option": "AdaGrad",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYACV1VFEFTJ7C18Z1",
+      "type": "choice",
+      "question": "¿Qué parte de un flujo RAG clásico hace esto?",
+      "choices": [
+        "Segmentación",
+        "Embedding",
+        "Recuperación",
+        "Reordenación",
+        "Generación"
+      ],
+      "items": [
+        {
+          "option": "Volver a puntuar candidatos",
+          "answer": "Reordenación"
+        },
+        {
+          "option": "Convertir consulta en vector",
+          "answer": "Embedding"
+        },
+        {
+          "option": "Crear ventanas de texto solapadas",
+          "answer": "Segmentación"
+        },
+        {
+          "option": "Cross-encoder ordena candidatos",
+          "answer": "Reordenación"
+        },
+        {
+          "option": "Redactar respuesta final",
+          "answer": "Generación"
+        },
+        {
+          "option": "Codificar documento en vector denso",
+          "answer": "Embedding"
+        },
+        {
+          "option": "Dividir texto largo",
+          "answer": "Segmentación"
+        },
+        {
+          "option": "Buscar top-k en índice",
+          "answer": "Recuperación"
+        },
+        {
+          "option": "Obtener pasajes más cercanos",
+          "answer": "Recuperación"
+        },
+        {
+          "option": "Producir tokens de respuesta",
+          "answer": "Generación"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY2XNR149A6ARJ3V9Z",
+      "type": "choice",
+      "question": "¿Qué ajuste de decodificación de LLM se describe?",
+      "choices": [
+        "Temperatura",
+        "Top-k",
+        "Top-p",
+        "Máximo de tokens nuevos",
+        "Secuencia de parada"
+      ],
+      "items": [
+        {
+          "option": "Generar como máximo 500 tokens",
+          "answer": "Máximo de tokens nuevos"
+        },
+        {
+          "option": "Limitar longitud de salida",
+          "answer": "Máximo de tokens nuevos"
+        },
+        {
+          "option": "Parar ante una cadena dada",
+          "answer": "Secuencia de parada"
+        },
+        {
+          "option": "Escalar logits antes de softmax",
+          "answer": "Temperatura"
+        },
+        {
+          "option": "Dividir logits por T",
+          "answer": "Temperatura"
+        },
+        {
+          "option": "Conservar 50 mejores tokens",
+          "answer": "Top-k"
+        },
+        {
+          "option": "Terminar en delimitador",
+          "answer": "Secuencia de parada"
+        },
+        {
+          "option": "Número fijo de candidatos",
+          "answer": "Top-k"
+        },
+        {
+          "option": "Muestreo por núcleo",
+          "answer": "Top-p"
+        },
+        {
+          "option": "Umbral de probabilidad acumulada",
+          "answer": "Top-p"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY0EENC2723A56BFQG",
+      "type": "choice",
+      "question": "¿Qué partición de datos se debe usar?",
+      "choices": [
+        "Entrenamiento",
+        "Validación",
+        "Prueba"
+      ],
+      "items": [
+        {
+          "option": "Aprender vocabulario de datos",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "Ajustar pesos",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "Comparar modelos candidatos",
+          "answer": "Validación"
+        },
+        {
+          "option": "Elegir hiperparámetros",
+          "answer": "Validación"
+        },
+        {
+          "option": "Puntuación final reservada",
+          "answer": "Prueba"
+        },
+        {
+          "option": "Calcular gradientes de entrenamiento",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "Evaluación final con datos nuevos",
+          "answer": "Prueba"
+        },
+        {
+          "option": "Evaluación final única",
+          "answer": "Prueba"
+        },
+        {
+          "option": "Elegir época de parada",
+          "answer": "Validación"
+        },
+        {
+          "option": "Ajustar escalador de entrada",
+          "answer": "Entrenamiento"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYPEK3ZVZ10XW8PZMA",
+      "type": "number",
+      "question": "Capa densa y sesgo: ¿parámetros para entradas × salidas?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "8 × 1",
+          "answer": 9
+        },
+        {
+          "option": "2 × 3",
+          "answer": 9
+        },
+        {
+          "option": "16 × 8",
+          "answer": 136
+        },
+        {
+          "option": "32 × 2",
+          "answer": 66
+        },
+        {
+          "option": "10 × 5",
+          "answer": 55
+        },
+        {
+          "option": "3 × 2",
+          "answer": 8
+        },
+        {
+          "option": "4 × 4",
+          "answer": 20
+        },
+        {
+          "option": "100 × 10",
+          "answer": 1010
+        },
+        {
+          "option": "64 × 64",
+          "answer": 4160
+        },
+        {
+          "option": "1 × 1",
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYEM7NT4Y8M60Y6Z3T",
+      "type": "number",
+      "question": "FP16: ¿GB para N miles de millones de pesos (decimal)?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "70",
+          "answer": 140
+        },
+        {
+          "option": "7",
+          "answer": 14
+        },
+        {
+          "option": "1",
+          "answer": 2
+        },
+        {
+          "option": "175",
+          "answer": 350
+        },
+        {
+          "option": "30",
+          "answer": 60
+        },
+        {
+          "option": "13",
+          "answer": 26
+        },
+        {
+          "option": "8",
+          "answer": 16
+        },
+        {
+          "option": "1.5",
+          "answer": 3
+        },
+        {
+          "option": "3",
+          "answer": 6
+        },
+        {
+          "option": "0.5",
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYWSPJ0QX07ADJ2B72",
+      "type": "number",
+      "question": "Longitud ×N: ¿factor en tamaño de matriz de atención plena?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "5",
+          "answer": 25
+        },
+        {
+          "option": "7",
+          "answer": 49
+        },
+        {
+          "option": "8",
+          "answer": 64
+        },
+        {
+          "option": "10",
+          "answer": 100
+        },
+        {
+          "option": "16",
+          "answer": 256
+        },
+        {
+          "option": "12",
+          "answer": 144
+        },
+        {
+          "option": "4",
+          "answer": 16
+        },
+        {
+          "option": "6",
+          "answer": 36
+        },
+        {
+          "option": "3",
+          "answer": 9
+        },
+        {
+          "option": "2",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYNA0WNYDZA7M2XA6E",
+      "type": "number",
+      "question": "ReLU(x): ¿cuál es la salida?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "−2",
+          "answer": 0
+        },
+        {
+          "option": "−9",
+          "answer": 0
+        },
+        {
+          "option": "0",
+          "answer": 0
+        },
+        {
+          "option": "−0.5",
+          "answer": 0
+        },
+        {
+          "option": "8",
+          "answer": 8
+        },
+        {
+          "option": "3.5",
+          "answer": 3.5
+        },
+        {
+          "option": "12",
+          "answer": 12
+        },
+        {
+          "option": "2",
+          "answer": 2
+        },
+        {
+          "option": "1",
+          "answer": 1
+        },
+        {
+          "option": "0.25",
+          "answer": 0.25
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYGZFNCP7398Y4VDQ0",
+      "type": "choice",
+      "question": "¿De qué biblioteca de Python es esta API?",
+      "choices": [
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "pandas",
+        "NumPy"
+      ],
+      "items": [
+        {
+          "option": "Series.str.contains",
+          "answer": "pandas"
+        },
+        {
+          "option": "numpy.linalg.eig",
+          "answer": "NumPy"
+        },
+        {
+          "option": "TFRecordDataset",
+          "answer": "TensorFlow"
+        },
+        {
+          "option": "ndarray",
+          "answer": "NumPy"
+        },
+        {
+          "option": "GridSearchCV",
+          "answer": "scikit-learn"
+        },
+        {
+          "option": "autograd.Function",
+          "answer": "PyTorch"
+        },
+        {
+          "option": "nn.ModuleList",
+          "answer": "PyTorch"
+        },
+        {
+          "option": "DataFrame.iloc",
+          "answer": "pandas"
+        },
+        {
+          "option": "train_test_split",
+          "answer": "scikit-learn"
+        },
+        {
+          "option": "GradientTape",
+          "answer": "TensorFlow"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY1V94FJYEWTS50S86",
+      "type": "truth",
+      "question": "¿Es una medida de similitud o distancia de vectores?",
+      "items": [
+        {
+          "option": "Producto escalar",
+          "answer": true
+        },
+        {
+          "option": "Similitud coseno",
+          "answer": true
+        },
+        {
+          "option": "Índice IVF",
+          "answer": false
+        },
+        {
+          "option": "BPE",
+          "answer": false
+        },
+        {
+          "option": "Tamaño de lote",
+          "answer": false
+        },
+        {
+          "option": "Distancia euclídea",
+          "answer": true
+        },
+        {
+          "option": "Descenso de gradiente",
+          "answer": false
+        },
+        {
+          "option": "Distancia Hamming",
+          "answer": true
+        },
+        {
+          "option": "HNSW",
+          "answer": false
+        },
+        {
+          "option": "Distancia Manhattan",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M3W04A0TWHGE6J41T8Q0",
+      "type": "open",
+      "question": "Logos: identifica la marca de nube o IA.",
+      "optionType": "svg-image",
+      "origin": "Simple Icons v13.21.0 · https://simpleicons.org/ · CC0-1.0",
+      "items": [
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#8E75B2\"><path d=\"M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81\"/></svg>",
+            "alt": "Estrella de cuatro puntas"
+          },
+          "answer": "Google Gemini"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#D00000\"><path d=\"M24 0H0v24h24V0zM8.45 5.16l.2.17v6.24l6.46-6.45h1.96l.2.4-5.14 5.1 5.47 7.94-.2.3h-1.94l-4.65-6.88-2.16 2.08v4.6l-.19.2H7l-.2-.2V5.33l.17-.17h1.48z\"/></svg>",
+            "alt": "K en cuadrado"
+          },
+          "answer": "Keras"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#232F3E\"><path d=\"M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.807-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z\"/></svg>",
+            "alt": "Flecha sonriente y letras"
+          },
+          "answer": "Amazon Web Services"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#FFD21E\"><path d=\"M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z\"/></svg>",
+            "alt": "Cara sonriente con manos"
+          },
+          "answer": "Hugging Face"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#412991\"><path d=\"M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z\"/></svg>",
+            "alt": "Bucles entrelazados"
+          },
+          "answer": "OpenAI"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#FF6F00\"><path d=\"M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z\"/></svg>",
+            "alt": "Letras TF en bloque"
+          },
+          "answer": "TensorFlow"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#EE4C2C\"><path d=\"M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z\"/></svg>",
+            "alt": "Anillo de fuego con punto"
+          },
+          "answer": "PyTorch"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#4285F4\"><path d=\"M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z\"/></svg>",
+            "alt": "Contorno de nube"
+          },
+          "answer": "Google Cloud"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#000000\"><path d=\"M16.361 10.26a.894.894 0 0 0-.558.47l-.072.148.001.207c0 .193.004.217.059.353.076.193.152.312.291.448.24.238.51.3.872.205a.86.86 0 0 0 .517-.436.752.752 0 0 0 .08-.498c-.064-.453-.33-.782-.724-.897a1.06 1.06 0 0 0-.466 0zm-9.203.005c-.305.096-.533.32-.65.639a1.187 1.187 0 0 0-.06.52c.057.309.31.59.598.667.362.095.632.033.872-.205.14-.136.215-.255.291-.448.055-.136.059-.16.059-.353l.001-.207-.072-.148a.894.894 0 0 0-.565-.472 1.02 1.02 0 0 0-.474.007Zm4.184 2c-.131.071-.223.25-.195.383.031.143.157.288.353.407.105.063.112.072.117.136.004.038-.01.146-.029.243-.02.094-.036.194-.036.222.002.074.07.195.143.253.064.052.076.054.255.059.164.005.198.001.264-.03.169-.082.212-.234.15-.525-.052-.243-.042-.28.087-.355.137-.08.281-.219.324-.314a.365.365 0 0 0-.175-.48.394.394 0 0 0-.181-.033c-.126 0-.207.03-.355.124l-.085.053-.053-.032c-.219-.13-.259-.145-.391-.143a.396.396 0 0 0-.193.032zm.39-2.195c-.373.036-.475.05-.654.086-.291.06-.68.195-.951.328-.94.46-1.589 1.226-1.787 2.114-.04.176-.045.234-.045.53 0 .294.005.357.043.524.264 1.16 1.332 2.017 2.714 2.173.3.033 1.596.033 1.896 0 1.11-.125 2.064-.727 2.493-1.571.114-.226.169-.372.22-.602.039-.167.044-.23.044-.523 0-.297-.005-.355-.045-.531-.288-1.29-1.539-2.304-3.072-2.497a6.873 6.873 0 0 0-.855-.031zm.645.937a3.283 3.283 0 0 1 1.44.514c.223.148.537.458.671.662.166.251.26.508.303.82.02.143.01.251-.043.482-.08.345-.332.705-.672.957a3.115 3.115 0 0 1-.689.348c-.382.122-.632.144-1.525.138-.582-.006-.686-.01-.853-.042-.57-.107-1.022-.334-1.35-.68-.264-.28-.385-.535-.45-.946-.03-.192.025-.509.137-.776.136-.326.488-.73.836-.963.403-.269.934-.46 1.422-.512.187-.02.586-.02.773-.002zm-5.503-11a1.653 1.653 0 0 0-.683.298C5.617.74 5.173 1.666 4.985 2.819c-.07.436-.119 1.04-.119 1.503 0 .544.064 1.24.155 1.721.02.107.031.202.023.208a8.12 8.12 0 0 1-.187.152 5.324 5.324 0 0 0-.949 1.02 5.49 5.49 0 0 0-.94 2.339 6.625 6.625 0 0 0-.023 1.357c.091.78.325 1.438.727 2.04l.13.195-.037.064c-.269.452-.498 1.105-.605 1.732-.084.496-.095.629-.095 1.294 0 .67.009.803.088 1.266.095.555.288 1.143.503 1.534.071.128.243.393.264.407.007.003-.014.067-.046.141a7.405 7.405 0 0 0-.548 1.873c-.062.417-.071.552-.071.991 0 .56.031.832.148 1.279L3.42 24h1.478l-.05-.091c-.297-.552-.325-1.575-.068-2.597.117-.472.25-.819.498-1.296l.148-.29v-.177c0-.165-.003-.184-.057-.293a.915.915 0 0 0-.194-.25 1.74 1.74 0 0 1-.385-.543c-.424-.92-.506-2.286-.208-3.451.124-.486.329-.918.544-1.154a.787.787 0 0 0 .223-.531c0-.195-.07-.355-.224-.522a3.136 3.136 0 0 1-.817-1.729c-.14-.96.114-2.005.69-2.834.563-.814 1.353-1.336 2.237-1.475.199-.033.57-.028.776.01.226.04.367.028.512-.041.179-.085.268-.19.374-.431.093-.215.165-.333.36-.576.234-.29.46-.489.822-.729.413-.27.884-.467 1.352-.561.17-.035.25-.04.569-.04.319 0 .398.005.569.04a4.07 4.07 0 0 1 1.914.997c.117.109.398.457.488.602.034.057.095.177.132.267.105.241.195.346.374.43.14.068.286.082.503.045.343-.058.607-.053.943.016 1.144.23 2.14 1.173 2.581 2.437.385 1.108.276 2.267-.296 3.153-.097.15-.193.27-.333.419-.301.322-.301.722-.001 1.053.493.539.801 1.866.708 3.036-.062.772-.26 1.463-.533 1.854a2.096 2.096 0 0 1-.224.258.916.916 0 0 0-.194.25c-.054.109-.057.128-.057.293v.178l.148.29c.248.476.38.823.498 1.295.253 1.008.231 2.01-.059 2.581a.845.845 0 0 0-.044.098c0 .006.329.009.732.009h.73l.02-.074.036-.134c.019-.076.057-.3.088-.516.029-.217.029-1.016 0-1.258-.11-.875-.295-1.57-.597-2.226-.032-.074-.053-.138-.046-.141.008-.005.057-.074.108-.152.376-.569.607-1.284.724-2.228.031-.26.031-1.378 0-1.628-.083-.645-.182-1.082-.348-1.525a6.083 6.083 0 0 0-.329-.7l-.038-.064.131-.194c.402-.604.636-1.262.727-2.04a6.625 6.625 0 0 0-.024-1.358 5.512 5.512 0 0 0-.939-2.339 5.325 5.325 0 0 0-.95-1.02 8.097 8.097 0 0 1-.186-.152.692.692 0 0 1 .023-.208c.208-1.087.201-2.443-.017-3.503-.19-.924-.535-1.658-.98-2.082-.354-.338-.716-.482-1.15-.455-.996.059-1.8 1.205-2.116 3.01a6.805 6.805 0 0 0-.097.726c0 .036-.007.066-.015.066a.96.96 0 0 1-.149-.078A4.857 4.857 0 0 0 12 3.03c-.832 0-1.687.243-2.456.698a.958.958 0 0 1-.148.078c-.008 0-.015-.03-.015-.066a6.71 6.71 0 0 0-.097-.725C8.997 1.392 8.337.319 7.46.048a2.096 2.096 0 0 0-.585-.041Zm.293 1.402c.248.197.523.759.682 1.388.03.113.06.244.069.292.007.047.026.152.041.233.067.365.098.76.102 1.24l.002.475-.12.175-.118.178h-.278c-.324 0-.646.041-.954.124l-.238.06c-.033.007-.038-.003-.057-.144a8.438 8.438 0 0 1 .016-2.323c.124-.788.413-1.501.696-1.711.067-.05.079-.049.157.013zm9.825-.012c.17.126.358.46.498.888.28.854.36 2.028.212 3.145-.019.14-.024.151-.057.144l-.238-.06a3.693 3.693 0 0 0-.954-.124h-.278l-.119-.178-.119-.175.002-.474c.004-.669.066-1.19.214-1.772.157-.623.434-1.185.68-1.382.078-.062.09-.063.159-.012z\"/></svg>",
+            "alt": "Cabeza de llama"
+          },
+          "answer": "Ollama"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#191919\"><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>",
+            "alt": "AI estilizada"
+          },
+          "answer": "Anthropic"
+        }
+      ]
+    }
+  ]
+}

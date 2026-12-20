@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "AI & Machine Learning",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#c9acff\"/><path d=\"M27 11Q29 31 47 33Q29 35 27 55Q25 35 7 33Q25 31 27 11ZM49 7V23M41 15H57\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "Artificial intelligence",
+      "LLM",
+      "Neural networks",
+      "RAG",
+      "Transformers",
+      "Python",
+      "ML"
+    ],
+    "es": [
+      "AI",
+      "Inteligencia artificial",
+      "LLM",
+      "Redes neuronales",
+      "RAG",
+      "Transformers",
+      "Python",
+      "ML"
+    ]
+  }
+}

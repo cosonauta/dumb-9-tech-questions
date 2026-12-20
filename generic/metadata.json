@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "Tech Fundamentals",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#ffd632\"/><path d=\"M9 13H55V45H9ZM32 45V54M20 54H44M18 23L25 29L18 35M32 35H44\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "General",
+      "Networking",
+      "DNS",
+      "IPv4",
+      "Linux",
+      "Unix",
+      "Shell",
+      "Protocols"
+    ],
+    "es": [
+      "General",
+      "Redes",
+      "DNS",
+      "IPv4",
+      "Linux",
+      "Unix",
+      "Shell",
+      "Protocolos"
+    ]
+  }
+}

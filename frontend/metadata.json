@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "Frontend & Web",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#f3a5cf\"/><path d=\"M9 13H55V51H9ZM9 24H55M17 18H18M25 18H26M20 25V51\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "HTTP",
+      "JavaScript",
+      "JSON",
+      "HTML",
+      "CSS",
+      "Browser"
+    ],
+    "es": [
+      "HTTP",
+      "JavaScript",
+      "JSON",
+      "HTML",
+      "CSS",
+      "Navegador"
+    ]
+  }
+}

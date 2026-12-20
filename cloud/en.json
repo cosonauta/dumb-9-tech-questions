@@ -1,0 +1,2054 @@
+{
+  "schemaVersion": 1,
+  "metadata": {
+    "name": "Cloud & Infrastructure",
+    "language": "en"
+  },
+  "questions": [
+    {
+      "id": "01MA88M2ZVF30ZATSVZF5K4QT7",
+      "type": "truth",
+      "question": "Is this a built-in Kubernetes resource kind?",
+      "items": [
+        {
+          "option": "Ingress",
+          "answer": true
+        },
+        {
+          "option": "HelmRelease",
+          "answer": false
+        },
+        {
+          "option": "ServiceMonitor",
+          "answer": false
+        },
+        {
+          "option": "VirtualService",
+          "answer": false
+        },
+        {
+          "option": "Job",
+          "answer": true
+        },
+        {
+          "option": "Secret",
+          "answer": true
+        },
+        {
+          "option": "Container",
+          "answer": false
+        },
+        {
+          "option": "Pod",
+          "answer": true
+        },
+        {
+          "option": "Service",
+          "answer": true
+        },
+        {
+          "option": "Lease",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVFF4SDDZKMS78537C",
+      "type": "truth",
+      "question": "Is this Kubernetes resource namespaced?",
+      "items": [
+        {
+          "option": "ClusterRole",
+          "answer": false
+        },
+        {
+          "option": "Deployment",
+          "answer": true
+        },
+        {
+          "option": "Node",
+          "answer": false
+        },
+        {
+          "option": "StorageClass",
+          "answer": false
+        },
+        {
+          "option": "Role",
+          "answer": true
+        },
+        {
+          "option": "Namespace",
+          "answer": false
+        },
+        {
+          "option": "PVC",
+          "answer": true
+        },
+        {
+          "option": "Pod",
+          "answer": true
+        },
+        {
+          "option": "ConfigMap",
+          "answer": true
+        },
+        {
+          "option": "PV",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZV0KS6FHA3JWHQVS8H",
+      "type": "choice",
+      "question": "Which Kubernetes API group owns this kind?",
+      "choices": [
+        "core",
+        "apps",
+        "batch",
+        "networking.k8s.io",
+        "rbac.authorization.k8s.io"
+      ],
+      "items": [
+        {
+          "option": "Job",
+          "answer": "batch"
+        },
+        {
+          "option": "Service",
+          "answer": "core"
+        },
+        {
+          "option": "DaemonSet",
+          "answer": "apps"
+        },
+        {
+          "option": "Ingress",
+          "answer": "networking.k8s.io"
+        },
+        {
+          "option": "Deployment",
+          "answer": "apps"
+        },
+        {
+          "option": "NetworkPolicy",
+          "answer": "networking.k8s.io"
+        },
+        {
+          "option": "RoleBinding",
+          "answer": "rbac.authorization.k8s.io"
+        },
+        {
+          "option": "Pod",
+          "answer": "core"
+        },
+        {
+          "option": "Role",
+          "answer": "rbac.authorization.k8s.io"
+        },
+        {
+          "option": "CronJob",
+          "answer": "batch"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZV5PKDGGTATKWH5E7B",
+      "type": "open",
+      "question": "Expand this kubectl short name to its resource kind.",
+      "items": [
+        {
+          "option": "ns",
+          "answer": "Namespace"
+        },
+        {
+          "option": "po",
+          "answer": "Pod"
+        },
+        {
+          "option": "sa",
+          "answer": "ServiceAccount"
+        },
+        {
+          "option": "ds",
+          "answer": "DaemonSet"
+        },
+        {
+          "option": "svc",
+          "answer": "Service"
+        },
+        {
+          "option": "hpa",
+          "answer": "HorizontalPodAutoscaler"
+        },
+        {
+          "option": "pvc",
+          "answer": "PersistentVolumeClaim"
+        },
+        {
+          "option": "cm",
+          "answer": "ConfigMap"
+        },
+        {
+          "option": "sts",
+          "answer": "StatefulSet"
+        },
+        {
+          "option": "deploy",
+          "answer": "Deployment"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZV2T91H7E6Y44KN3EV",
+      "type": "choice",
+      "question": "Which Kubernetes workload fits?",
+      "choices": [
+        "Deployment",
+        "StatefulSet",
+        "DaemonSet",
+        "Job",
+        "CronJob"
+      ],
+      "items": [
+        {
+          "option": "Log agent per node",
+          "answer": "DaemonSet"
+        },
+        {
+          "option": "Run batch to completion",
+          "answer": "Job"
+        },
+        {
+          "option": "Nightly export",
+          "answer": "CronJob"
+        },
+        {
+          "option": "Stable pod ordinals",
+          "answer": "StatefulSet"
+        },
+        {
+          "option": "Stable per-replica disks",
+          "answer": "StatefulSet"
+        },
+        {
+          "option": "Stateless API replicas",
+          "answer": "Deployment"
+        },
+        {
+          "option": "Interchangeable web pods",
+          "answer": "Deployment"
+        },
+        {
+          "option": "Weekly cleanup",
+          "answer": "CronJob"
+        },
+        {
+          "option": "CNI agent per node",
+          "answer": "DaemonSet"
+        },
+        {
+          "option": "One-off migration",
+          "answer": "Job"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW03X00WNZ02RB8W0Q",
+      "type": "choice",
+      "question": "Which Kubernetes component has this job?",
+      "choices": [
+        "kubelet",
+        "etcd",
+        "kube-scheduler",
+        "kube-apiserver",
+        "kube-controller-manager"
+      ],
+      "items": [
+        {
+          "option": "Score eligible nodes",
+          "answer": "kube-scheduler"
+        },
+        {
+          "option": "Report node status",
+          "answer": "kubelet"
+        },
+        {
+          "option": "Run pod probes",
+          "answer": "kubelet"
+        },
+        {
+          "option": "Store API objects on disk",
+          "answer": "etcd"
+        },
+        {
+          "option": "Persist cluster state",
+          "answer": "etcd"
+        },
+        {
+          "option": "Select node for pod",
+          "answer": "kube-scheduler"
+        },
+        {
+          "option": "Run ReplicaSet controller",
+          "answer": "kube-controller-manager"
+        },
+        {
+          "option": "Serve REST API",
+          "answer": "kube-apiserver"
+        },
+        {
+          "option": "Run namespace controller",
+          "answer": "kube-controller-manager"
+        },
+        {
+          "option": "Admission chain",
+          "answer": "kube-apiserver"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWXBRFZFD1EK5310GW",
+      "type": "truth",
+      "question": "Is this a Kubernetes Pod phase (not a status reason)?",
+      "items": [
+        {
+          "option": "Terminating",
+          "answer": false
+        },
+        {
+          "option": "Running",
+          "answer": true
+        },
+        {
+          "option": "CrashLoopBackOff",
+          "answer": false
+        },
+        {
+          "option": "Unknown",
+          "answer": true
+        },
+        {
+          "option": "Failed",
+          "answer": true
+        },
+        {
+          "option": "Evicted",
+          "answer": false
+        },
+        {
+          "option": "Succeeded",
+          "answer": true
+        },
+        {
+          "option": "Ready",
+          "answer": false
+        },
+        {
+          "option": "Completed",
+          "answer": false
+        },
+        {
+          "option": "Pending",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWGGW6EGXVE4A9F85M",
+      "type": "truth",
+      "question": "Is this a supported Kubernetes container probe handler?",
+      "items": [
+        {
+          "option": "httpPost",
+          "answer": false
+        },
+        {
+          "option": "webSocket",
+          "answer": false
+        },
+        {
+          "option": "udpSocket",
+          "answer": false
+        },
+        {
+          "option": "dnsLookup",
+          "answer": false
+        },
+        {
+          "option": "icmp",
+          "answer": false
+        },
+        {
+          "option": "tcpSocket",
+          "answer": true
+        },
+        {
+          "option": "fileExists",
+          "answer": false
+        },
+        {
+          "option": "httpGet",
+          "answer": true
+        },
+        {
+          "option": "grpc",
+          "answer": true
+        },
+        {
+          "option": "exec",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW2NT7MYS2QFTXS7EN",
+      "type": "choice",
+      "question": "Which Kubernetes probe serves this purpose?",
+      "choices": [
+        "startup",
+        "liveness",
+        "readiness"
+      ],
+      "items": [
+        {
+          "option": "Stop receiving traffic",
+          "answer": "readiness"
+        },
+        {
+          "option": "Detect unrecoverable freeze",
+          "answer": "liveness"
+        },
+        {
+          "option": "Temporarily withdraw endpoint",
+          "answer": "readiness"
+        },
+        {
+          "option": "Allow slow initialization",
+          "answer": "startup"
+        },
+        {
+          "option": "Runs only until first success",
+          "answer": "startup"
+        },
+        {
+          "option": "Mark ready for requests",
+          "answer": "readiness"
+        },
+        {
+          "option": "Reflect temporary overload",
+          "answer": "readiness"
+        },
+        {
+          "option": "Restart on deadlock",
+          "answer": "liveness"
+        },
+        {
+          "option": "Gate other probes at boot",
+          "answer": "startup"
+        },
+        {
+          "option": "Restart hung app",
+          "answer": "liveness"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW09B9Z7NQVQAXHAX1",
+      "type": "truth",
+      "question": "Is this a Kubernetes Service spec.type value?",
+      "items": [
+        {
+          "option": "HostPort",
+          "answer": false
+        },
+        {
+          "option": "EndpointSlice",
+          "answer": false
+        },
+        {
+          "option": "ExternalIP",
+          "answer": false
+        },
+        {
+          "option": "Headless",
+          "answer": false
+        },
+        {
+          "option": "ExternalName",
+          "answer": true
+        },
+        {
+          "option": "Gateway",
+          "answer": false
+        },
+        {
+          "option": "NodePort",
+          "answer": true
+        },
+        {
+          "option": "ClusterIP",
+          "answer": true
+        },
+        {
+          "option": "LoadBalancer",
+          "answer": true
+        },
+        {
+          "option": "Ingress",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW5JFQPHBVR8Q1MAR5",
+      "type": "number",
+      "question": "Kubernetes CPU quantity: how many millicores?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "4",
+          "answer": 4000
+        },
+        {
+          "option": "0.001",
+          "answer": 1
+        },
+        {
+          "option": "2.25",
+          "answer": 2250
+        },
+        {
+          "option": "0.75",
+          "answer": 750
+        },
+        {
+          "option": "1",
+          "answer": 1000
+        },
+        {
+          "option": "0.05",
+          "answer": 50
+        },
+        {
+          "option": "0.25",
+          "answer": 250
+        },
+        {
+          "option": "1.5",
+          "answer": 1500
+        },
+        {
+          "option": "0.125",
+          "answer": 125
+        },
+        {
+          "option": "0.5",
+          "answer": 500
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWDDY83A0BB7ZY3N0R",
+      "type": "number",
+      "question": "Kubernetes memory request: how many MiB?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "1.5Gi",
+          "answer": 1536
+        },
+        {
+          "option": "256Mi",
+          "answer": 256
+        },
+        {
+          "option": "1Gi",
+          "answer": 1024
+        },
+        {
+          "option": "1Ti",
+          "answer": 1048576
+        },
+        {
+          "option": "1024Ki",
+          "answer": 1
+        },
+        {
+          "option": "64Mi",
+          "answer": 64
+        },
+        {
+          "option": "2Gi",
+          "answer": 2048
+        },
+        {
+          "option": "4Gi",
+          "answer": 4096
+        },
+        {
+          "option": "0.5Gi",
+          "answer": 512
+        },
+        {
+          "option": "8192Ki",
+          "answer": 8
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWJQ5236GJ4S23QQNG",
+      "type": "truth",
+      "question": "Is this a native Kubernetes volume source?",
+      "items": [
+        {
+          "option": "tarball",
+          "answer": false
+        },
+        {
+          "option": "httpFile",
+          "answer": false
+        },
+        {
+          "option": "projected",
+          "answer": true
+        },
+        {
+          "option": "s3Bucket",
+          "answer": false
+        },
+        {
+          "option": "hostPath",
+          "answer": true
+        },
+        {
+          "option": "dockerLayer",
+          "answer": false
+        },
+        {
+          "option": "secret",
+          "answer": true
+        },
+        {
+          "option": "emptyDir",
+          "answer": true
+        },
+        {
+          "option": "nfs",
+          "answer": true
+        },
+        {
+          "option": "configMap",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWD8K1MAC4VPXYD3FA",
+      "type": "truth",
+      "question": "Is this an actual kubectl subcommand?",
+      "items": [
+        {
+          "option": "wait",
+          "answer": true
+        },
+        {
+          "option": "evacuate",
+          "answer": false
+        },
+        {
+          "option": "taint",
+          "answer": true
+        },
+        {
+          "option": "drain",
+          "answer": true
+        },
+        {
+          "option": "cordon",
+          "answer": true
+        },
+        {
+          "option": "rollout",
+          "answer": true
+        },
+        {
+          "option": "explain",
+          "answer": true
+        },
+        {
+          "option": "redeploy",
+          "answer": false
+        },
+        {
+          "option": "unseal",
+          "answer": false
+        },
+        {
+          "option": "recycle",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWTQVF68641NDSYXQG",
+      "type": "open",
+      "question": "Which Dockerfile instruction does this?",
+      "items": [
+        {
+          "option": "Build argument",
+          "answer": "ARG"
+        },
+        {
+          "option": "Image metadata",
+          "answer": "LABEL"
+        },
+        {
+          "option": "Set environment",
+          "answer": "ENV"
+        },
+        {
+          "option": "Document port",
+          "answer": "EXPOSE"
+        },
+        {
+          "option": "Graceful stop signal",
+          "answer": "STOPSIGNAL"
+        },
+        {
+          "option": "Base image",
+          "answer": "FROM"
+        },
+        {
+          "option": "Build-time command",
+          "answer": "RUN"
+        },
+        {
+          "option": "Runtime user",
+          "answer": "USER"
+        },
+        {
+          "option": "Health test",
+          "answer": "HEALTHCHECK"
+        },
+        {
+          "option": "Set working directory",
+          "answer": "WORKDIR"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWK7YRANVK4SMN3ZDG",
+      "type": "truth",
+      "question": "Is this a Dockerfile instruction?",
+      "items": [
+        {
+          "option": "MOUNT",
+          "answer": false
+        },
+        {
+          "option": "COPY",
+          "answer": true
+        },
+        {
+          "option": "ENTRYPOINT",
+          "answer": true
+        },
+        {
+          "option": "SHELL",
+          "answer": true
+        },
+        {
+          "option": "ONBUILD",
+          "answer": true
+        },
+        {
+          "option": "VOLUME",
+          "answer": true
+        },
+        {
+          "option": "PORT",
+          "answer": false
+        },
+        {
+          "option": "INCLUDE",
+          "answer": false
+        },
+        {
+          "option": "EXEC",
+          "answer": false
+        },
+        {
+          "option": "ADD",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW7STPAPWYKFY24Y6Y",
+      "type": "open",
+      "question": "docker run: give the long flag for this shorthand.",
+      "items": [
+        {
+          "option": "-d",
+          "answer": "--detach"
+        },
+        {
+          "option": "-h",
+          "answer": "--hostname"
+        },
+        {
+          "option": "-u",
+          "answer": "--user"
+        },
+        {
+          "option": "-m",
+          "answer": "--memory"
+        },
+        {
+          "option": "-w",
+          "answer": "--workdir"
+        },
+        {
+          "option": "-e",
+          "answer": "--env"
+        },
+        {
+          "option": "-p",
+          "answer": "--publish"
+        },
+        {
+          "option": "-t",
+          "answer": "--tty"
+        },
+        {
+          "option": "-v",
+          "answer": "--volume"
+        },
+        {
+          "option": "-i",
+          "answer": "--interactive"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW3CENWKVXY9896861",
+      "type": "choice",
+      "question": "Docker -p mapping: which host port is published?",
+      "choices": [
+        "80",
+        "443",
+        "8080",
+        "8443"
+      ],
+      "items": [
+        {
+          "option": "8443:443",
+          "answer": "8443"
+        },
+        {
+          "option": "8443:9443",
+          "answer": "8443"
+        },
+        {
+          "option": "80:8080",
+          "answer": "80"
+        },
+        {
+          "option": "8080:443/tcp",
+          "answer": "8080"
+        },
+        {
+          "option": "127.0.0.1:80:81",
+          "answer": "80"
+        },
+        {
+          "option": "80:80/udp",
+          "answer": "80"
+        },
+        {
+          "option": "443:8443",
+          "answer": "443"
+        },
+        {
+          "option": "8080:8081",
+          "answer": "8080"
+        },
+        {
+          "option": "8080:80",
+          "answer": "8080"
+        },
+        {
+          "option": "443:443",
+          "answer": "443"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWVHH97D28XBNA0HMX",
+      "type": "truth",
+      "question": "Is this a top-level key in the Compose Specification?",
+      "items": [
+        {
+          "option": "ports",
+          "answer": false
+        },
+        {
+          "option": "restart",
+          "answer": false
+        },
+        {
+          "option": "volumes",
+          "answer": true
+        },
+        {
+          "option": "name",
+          "answer": true
+        },
+        {
+          "option": "services",
+          "answer": true
+        },
+        {
+          "option": "configs",
+          "answer": true
+        },
+        {
+          "option": "depends_on",
+          "answer": false
+        },
+        {
+          "option": "secrets",
+          "answer": true
+        },
+        {
+          "option": "build",
+          "answer": false
+        },
+        {
+          "option": "networks",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWPA8HP60860Z735D9",
+      "type": "choice",
+      "question": "Which ecosystem defines this file or object?",
+      "choices": [
+        "Docker",
+        "Helm",
+        "Kustomize",
+        "Terraform",
+        "Go"
+      ],
+      "items": [
+        {
+          "option": "Dockerfile",
+          "answer": "Docker"
+        },
+        {
+          "option": "terraform.tfstate",
+          "answer": "Terraform"
+        },
+        {
+          "option": "kustomization.yaml",
+          "answer": "Kustomize"
+        },
+        {
+          "option": "Chart.lock",
+          "answer": "Helm"
+        },
+        {
+          "option": "go.sum",
+          "answer": "Go"
+        },
+        {
+          "option": "Chart.yaml",
+          "answer": "Helm"
+        },
+        {
+          "option": "go.mod",
+          "answer": "Go"
+        },
+        {
+          "option": ".dockerignore",
+          "answer": "Docker"
+        },
+        {
+          "option": "configMapGenerator",
+          "answer": "Kustomize"
+        },
+        {
+          "option": ".terraform.lock.hcl",
+          "answer": "Terraform"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW0WADWAAHSFK239P3",
+      "type": "choice",
+      "question": "Who offers these managed databases?",
+      "choices": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "items": [
+        {
+          "option": "DynamoDB",
+          "answer": "AWS"
+        },
+        {
+          "option": "Redshift",
+          "answer": "AWS"
+        },
+        {
+          "option": "SQL Managed Instance",
+          "answer": "Azure"
+        },
+        {
+          "option": "Cosmos DB",
+          "answer": "Azure"
+        },
+        {
+          "option": "BigQuery",
+          "answer": "GCP"
+        },
+        {
+          "option": "Spanner",
+          "answer": "GCP"
+        },
+        {
+          "option": "Aurora",
+          "answer": "AWS"
+        },
+        {
+          "option": "AlloyDB",
+          "answer": "GCP"
+        },
+        {
+          "option": "Neptune",
+          "answer": "AWS"
+        },
+        {
+          "option": "Firestore",
+          "answer": "GCP"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWQNSF5JEMESJ5RQEP",
+      "type": "choice",
+      "question": "Who offers these compute products?",
+      "choices": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "items": [
+        {
+          "option": "VM Scale Sets",
+          "answer": "Azure"
+        },
+        {
+          "option": "Elastic Beanstalk",
+          "answer": "AWS"
+        },
+        {
+          "option": "Container Instances (ACI)",
+          "answer": "Azure"
+        },
+        {
+          "option": "Lambda",
+          "answer": "AWS"
+        },
+        {
+          "option": "App Engine",
+          "answer": "GCP"
+        },
+        {
+          "option": "Cloud Run",
+          "answer": "GCP"
+        },
+        {
+          "option": "App Service",
+          "answer": "Azure"
+        },
+        {
+          "option": "Compute Engine",
+          "answer": "GCP"
+        },
+        {
+          "option": "Fargate",
+          "answer": "AWS"
+        },
+        {
+          "option": "EC2",
+          "answer": "AWS"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW19XH23T62KNG669A",
+      "type": "choice",
+      "question": "Who offers these storage products?",
+      "choices": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "items": [
+        {
+          "option": "S3",
+          "answer": "AWS"
+        },
+        {
+          "option": "Persistent Disk",
+          "answer": "GCP"
+        },
+        {
+          "option": "Managed Disks",
+          "answer": "Azure"
+        },
+        {
+          "option": "Filestore",
+          "answer": "GCP"
+        },
+        {
+          "option": "EFS",
+          "answer": "AWS"
+        },
+        {
+          "option": "Blob Storage",
+          "answer": "Azure"
+        },
+        {
+          "option": "EBS",
+          "answer": "AWS"
+        },
+        {
+          "option": "S3 Glacier",
+          "answer": "AWS"
+        },
+        {
+          "option": "Cloud Storage (GCS)",
+          "answer": "GCP"
+        },
+        {
+          "option": "Data Lake Storage Gen2",
+          "answer": "Azure"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWC8DCG617HY65H0VT",
+      "type": "choice",
+      "question": "Who offers these network services?",
+      "choices": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "items": [
+        {
+          "option": "CloudFront",
+          "answer": "AWS"
+        },
+        {
+          "option": "Route 53",
+          "answer": "AWS"
+        },
+        {
+          "option": "Cloud Interconnect",
+          "answer": "GCP"
+        },
+        {
+          "option": "Cloud DNS",
+          "answer": "GCP"
+        },
+        {
+          "option": "Cloud CDN",
+          "answer": "GCP"
+        },
+        {
+          "option": "Traffic Manager",
+          "answer": "Azure"
+        },
+        {
+          "option": "ExpressRoute",
+          "answer": "Azure"
+        },
+        {
+          "option": "Direct Connect",
+          "answer": "AWS"
+        },
+        {
+          "option": "Front Door",
+          "answer": "Azure"
+        },
+        {
+          "option": "Global Accelerator",
+          "answer": "AWS"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWZDK2MM6GS3Y77Y64",
+      "type": "open",
+      "question": "Name the GCP service from its function.",
+      "items": [
+        {
+          "option": "Async topics and subscriptions",
+          "answer": "Pub/Sub"
+        },
+        {
+          "option": "Managed Apache Airflow",
+          "answer": "Cloud Composer"
+        },
+        {
+          "option": "Managed Apache Beam",
+          "answer": "Dataflow"
+        },
+        {
+          "option": "Managed Hadoop and Spark",
+          "answer": "Dataproc"
+        },
+        {
+          "option": "Managed Apache HBase-compatible wide columns",
+          "answer": "Bigtable"
+        },
+        {
+          "option": "Managed MySQL, PostgreSQL, SQL Server",
+          "answer": "Cloud SQL"
+        },
+        {
+          "option": "Global relational DB with TrueTime",
+          "answer": "Spanner"
+        },
+        {
+          "option": "Managed Redis / Memcached",
+          "answer": "Memorystore"
+        },
+        {
+          "option": "Serverless data warehouse",
+          "answer": "BigQuery"
+        },
+        {
+          "option": "Managed Kubernetes",
+          "answer": "GKE"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW4NJJH7X9Y67JYHA5",
+      "type": "choice",
+      "question": "GCP Compute Engine: what scope is this resource?",
+      "choices": [
+        "Global",
+        "Regional",
+        "Zonal"
+      ],
+      "items": [
+        {
+          "option": "Cloud Router",
+          "answer": "Regional"
+        },
+        {
+          "option": "Local SSD",
+          "answer": "Zonal"
+        },
+        {
+          "option": "VPC route",
+          "answer": "Global"
+        },
+        {
+          "option": "Subnet",
+          "answer": "Regional"
+        },
+        {
+          "option": "VPC network",
+          "answer": "Global"
+        },
+        {
+          "option": "VM instance",
+          "answer": "Zonal"
+        },
+        {
+          "option": "Cloud NAT gateway",
+          "answer": "Regional"
+        },
+        {
+          "option": "VPC firewall rule",
+          "answer": "Global"
+        },
+        {
+          "option": "Unmanaged instance group",
+          "answer": "Zonal"
+        },
+        {
+          "option": "Custom image",
+          "answer": "Global"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWWCJB2YFFQF3H6CP8",
+      "type": "open",
+      "question": "Expand the AWS abbreviation in English.",
+      "items": [
+        {
+          "option": "SQS",
+          "answer": "Simple Queue Service"
+        },
+        {
+          "option": "EKS",
+          "answer": "Elastic Kubernetes Service"
+        },
+        {
+          "option": "EFS",
+          "answer": "Elastic File System"
+        },
+        {
+          "option": "RDS",
+          "answer": "Relational Database Service"
+        },
+        {
+          "option": "IAM",
+          "answer": "Identity and Access Management"
+        },
+        {
+          "option": "S3",
+          "answer": "Simple Storage Service"
+        },
+        {
+          "option": "ECS",
+          "answer": "Elastic Container Service"
+        },
+        {
+          "option": "EBS",
+          "answer": "Elastic Block Store"
+        },
+        {
+          "option": "SNS",
+          "answer": "Simple Notification Service"
+        },
+        {
+          "option": "EC2",
+          "answer": "Elastic Compute Cloud"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWA4QCY70JY3YY2ACC",
+      "type": "choice",
+      "question": "Which storage interface is this service known for?",
+      "choices": [
+        "Object",
+        "Block",
+        "File"
+      ],
+      "items": [
+        {
+          "option": "Data Lake Storage Gen2",
+          "answer": "File"
+        },
+        {
+          "option": "Amazon S3",
+          "answer": "Object"
+        },
+        {
+          "option": "Azure Blob",
+          "answer": "Object"
+        },
+        {
+          "option": "Filestore",
+          "answer": "File"
+        },
+        {
+          "option": "Managed Disks",
+          "answer": "Block"
+        },
+        {
+          "option": "EBS",
+          "answer": "Block"
+        },
+        {
+          "option": "MinIO",
+          "answer": "Object"
+        },
+        {
+          "option": "Hyperdisk",
+          "answer": "Block"
+        },
+        {
+          "option": "GCS",
+          "answer": "Object"
+        },
+        {
+          "option": "EFS",
+          "answer": "File"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWFTFK4QPZSPSF6GHC",
+      "type": "open",
+      "question": "Name the managed Kubernetes service or acronym.",
+      "items": [
+        {
+          "option": "DigitalOcean",
+          "answer": "DOKS"
+        },
+        {
+          "option": "IBM Cloud",
+          "answer": "IKS"
+        },
+        {
+          "option": "Google Cloud",
+          "answer": "GKE"
+        },
+        {
+          "option": "Huawei Cloud",
+          "answer": "CCE"
+        },
+        {
+          "option": "Linode",
+          "answer": "LKE"
+        },
+        {
+          "option": "Tencent Cloud",
+          "answer": "TKE"
+        },
+        {
+          "option": "Microsoft Azure",
+          "answer": "AKS"
+        },
+        {
+          "option": "AWS",
+          "answer": "EKS"
+        },
+        {
+          "option": "Oracle Cloud",
+          "answer": "OKE"
+        },
+        {
+          "option": "Alibaba Cloud",
+          "answer": "ACK"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWP8YP8XXEM1MT65K6",
+      "type": "truth",
+      "question": "Is this a standard AWS commercial region code?",
+      "items": [
+        {
+          "option": "us-east1",
+          "answer": false
+        },
+        {
+          "option": "eu-south-2",
+          "answer": true
+        },
+        {
+          "option": "eu-west-3",
+          "answer": true
+        },
+        {
+          "option": "ap-northeast-1",
+          "answer": true
+        },
+        {
+          "option": "europe-west1",
+          "answer": false
+        },
+        {
+          "option": "us-east-1a",
+          "answer": false
+        },
+        {
+          "option": "ca-central-1",
+          "answer": true
+        },
+        {
+          "option": "sa-east-1",
+          "answer": true
+        },
+        {
+          "option": "us-east-1",
+          "answer": true
+        },
+        {
+          "option": "eastus2",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWM3DRMG3P6HN9EA10",
+      "type": "truth",
+      "question": "Is this a Google Cloud region ID, not a zone?",
+      "items": [
+        {
+          "option": "eu-central-1",
+          "answer": false
+        },
+        {
+          "option": "europe-southwest1",
+          "answer": true
+        },
+        {
+          "option": "us-central1-a",
+          "answer": false
+        },
+        {
+          "option": "us-central1",
+          "answer": true
+        },
+        {
+          "option": "southamerica-east1",
+          "answer": true
+        },
+        {
+          "option": "europe-west4",
+          "answer": true
+        },
+        {
+          "option": "asia-east1",
+          "answer": true
+        },
+        {
+          "option": "asia-east1-c",
+          "answer": false
+        },
+        {
+          "option": "westus",
+          "answer": false
+        },
+        {
+          "option": "europe-west4-b",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW2AA82YA4KHJ2D5FE",
+      "type": "open",
+      "question": "Which terraform CLI subcommand does this?",
+      "items": [
+        {
+          "option": "Check configuration",
+          "answer": "validate"
+        },
+        {
+          "option": "Mark a tainted resource healthy",
+          "answer": "untaint"
+        },
+        {
+          "option": "Format HCL",
+          "answer": "fmt"
+        },
+        {
+          "option": "Execute plan",
+          "answer": "apply"
+        },
+        {
+          "option": "Initialize directory",
+          "answer": "init"
+        },
+        {
+          "option": "Visualize dependencies as DOT",
+          "answer": "graph"
+        },
+        {
+          "option": "Interactive expression REPL",
+          "answer": "console"
+        },
+        {
+          "option": "Delete managed resources",
+          "answer": "destroy"
+        },
+        {
+          "option": "Preview changes",
+          "answer": "plan"
+        },
+        {
+          "option": "Read output values",
+          "answer": "output"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWJBE8K747PFTT0PR0",
+      "type": "truth",
+      "question": "Is this a top-level Terraform configuration block type?",
+      "items": [
+        {
+          "option": "depends_on",
+          "answer": false
+        },
+        {
+          "option": "backend",
+          "answer": false
+        },
+        {
+          "option": "output",
+          "answer": true
+        },
+        {
+          "option": "module",
+          "answer": true
+        },
+        {
+          "option": "data",
+          "answer": true
+        },
+        {
+          "option": "locals",
+          "answer": true
+        },
+        {
+          "option": "resource",
+          "answer": true
+        },
+        {
+          "option": "lifecycle",
+          "answer": false
+        },
+        {
+          "option": "provisioner",
+          "answer": false
+        },
+        {
+          "option": "variable",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWHC6HTHPWBHHX3M0P",
+      "type": "choice",
+      "question": "Terraform: which namespace does this reference use?",
+      "choices": [
+        "Input",
+        "Local",
+        "Module",
+        "Data source",
+        "Managed resource"
+      ],
+      "items": [
+        {
+          "option": "module.net.id",
+          "answer": "Module"
+        },
+        {
+          "option": "data.google_project.p.name",
+          "answer": "Data source"
+        },
+        {
+          "option": "local.prefix",
+          "answer": "Local"
+        },
+        {
+          "option": "google_compute_network.n.name",
+          "answer": "Managed resource"
+        },
+        {
+          "option": "module.db.host",
+          "answer": "Module"
+        },
+        {
+          "option": "var.env",
+          "answer": "Input"
+        },
+        {
+          "option": "var.zone",
+          "answer": "Input"
+        },
+        {
+          "option": "data.aws_ami.os.id",
+          "answer": "Data source"
+        },
+        {
+          "option": "aws_vpc.main.id",
+          "answer": "Managed resource"
+        },
+        {
+          "option": "local.tags",
+          "answer": "Local"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWHYN1XQEF96TEE2VH",
+      "type": "truth",
+      "question": "Is this a built-in Terraform function?",
+      "items": [
+        {
+          "option": "toset",
+          "answer": true
+        },
+        {
+          "option": "listappend",
+          "answer": false
+        },
+        {
+          "option": "cidrsubnet",
+          "answer": true
+        },
+        {
+          "option": "strcat",
+          "answer": false
+        },
+        {
+          "option": "templatefile",
+          "answer": true
+        },
+        {
+          "option": "flatten",
+          "answer": true
+        },
+        {
+          "option": "coalesce",
+          "answer": true
+        },
+        {
+          "option": "mapValues",
+          "answer": false
+        },
+        {
+          "option": "jsonparse",
+          "answer": false
+        },
+        {
+          "option": "yamldecode",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWHZ056VF985TNK462",
+      "type": "open",
+      "question": "Terraform: evaluate (omit string quotes).",
+      "items": [
+        {
+          "option": "trimprefix(\"dev-a\",\"dev-\")",
+          "answer": "a"
+        },
+        {
+          "option": "lookup({x=9},\"x\")",
+          "answer": "9"
+        },
+        {
+          "option": "length([4,5])",
+          "answer": "2"
+        },
+        {
+          "option": "join(\"-\",[\"a\",\"b\"])",
+          "answer": "a-b"
+        },
+        {
+          "option": "element([1,2],2)",
+          "answer": "1"
+        },
+        {
+          "option": "floor(2.8)",
+          "answer": "2"
+        },
+        {
+          "option": "upper(\"go\")",
+          "answer": "GO"
+        },
+        {
+          "option": "max(8,3)",
+          "answer": "8"
+        },
+        {
+          "option": "ceil(3.1)",
+          "answer": "4"
+        },
+        {
+          "option": "abs(-7)",
+          "answer": "7"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW5ZFD9MZWPVRJ6B3N",
+      "type": "truth",
+      "question": "Is this Terraform lifecycle block syntax?",
+      "items": [
+        {
+          "option": "replace_triggered_by",
+          "answer": true
+        },
+        {
+          "option": "provider",
+          "answer": false
+        },
+        {
+          "option": "for_each",
+          "answer": false
+        },
+        {
+          "option": "prevent_destroy",
+          "answer": true
+        },
+        {
+          "option": "postcondition",
+          "answer": true
+        },
+        {
+          "option": "count",
+          "answer": false
+        },
+        {
+          "option": "depends_on",
+          "answer": false
+        },
+        {
+          "option": "precondition",
+          "answer": true
+        },
+        {
+          "option": "ignore_changes",
+          "answer": true
+        },
+        {
+          "option": "create_before_destroy",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWW0EJHZQJ64MB8941",
+      "type": "choice",
+      "question": "Which infrastructure tool uses this convention?",
+      "choices": [
+        "Terraform",
+        "Ansible",
+        "Pulumi",
+        "Packer",
+        "Vagrant"
+      ],
+      "items": [
+        {
+          "option": "config.vm.box",
+          "answer": "Vagrant"
+        },
+        {
+          "option": "amazon-ebs builder",
+          "answer": "Packer"
+        },
+        {
+          "option": "Pulumi.dev.yaml",
+          "answer": "Pulumi"
+        },
+        {
+          "option": "moved {}",
+          "answer": "Terraform"
+        },
+        {
+          "option": "Vagrantfile",
+          "answer": "Vagrant"
+        },
+        {
+          "option": "*.pkr.hcl",
+          "answer": "Packer"
+        },
+        {
+          "option": "group_vars/",
+          "answer": "Ansible"
+        },
+        {
+          "option": "*.tfvars",
+          "answer": "Terraform"
+        },
+        {
+          "option": "Pulumi.yaml",
+          "answer": "Pulumi"
+        },
+        {
+          "option": "ansible.cfg",
+          "answer": "Ansible"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXAFDH5G8AVH22EEZD",
+      "type": "truth",
+      "question": "Is this a YAML keyword for an Ansible play or task?",
+      "items": [
+        {
+          "option": "runs-on",
+          "answer": false
+        },
+        {
+          "option": "entrypoint",
+          "answer": false
+        },
+        {
+          "option": "replicas",
+          "answer": false
+        },
+        {
+          "option": "when",
+          "answer": true
+        },
+        {
+          "option": "terraform",
+          "answer": false
+        },
+        {
+          "option": "become",
+          "answer": true
+        },
+        {
+          "option": "gather_facts",
+          "answer": true
+        },
+        {
+          "option": "notify",
+          "answer": true
+        },
+        {
+          "option": "hosts",
+          "answer": true
+        },
+        {
+          "option": "register",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXHP9ARBYTWDTEYDMS",
+      "type": "number",
+      "question": "A VM costs $0.24/hour. Cost in dollars for this many hours?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "12",
+          "answer": 2.88
+        },
+        {
+          "option": "8",
+          "answer": 1.92
+        },
+        {
+          "option": "1",
+          "answer": 0.24
+        },
+        {
+          "option": "168",
+          "answer": 40.32
+        },
+        {
+          "option": "48",
+          "answer": 11.52
+        },
+        {
+          "option": "24",
+          "answer": 5.76
+        },
+        {
+          "option": "10",
+          "answer": 2.4
+        },
+        {
+          "option": "5",
+          "answer": 1.2
+        },
+        {
+          "option": "100",
+          "answer": 24
+        },
+        {
+          "option": "720",
+          "answer": 172.8
+        }
+      ]
+    },
+    {
+      "id": "01MA88M39T0KPEW4X855Z6Z9DE",
+      "type": "open",
+      "question": "Logos: identify the infrastructure tool.",
+      "optionType": "svg-image",
+      "origin": "Simple Icons v13.21.0 · https://simpleicons.org/ · CC0-1.0",
+      "items": [
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#0F1689\"><path d=\"M12.337 0c-.475 0-.861 1.016-.861 2.269 0 .527.069 1.011.183 1.396a8.514 8.514 0 0 0-3.961 1.22 5.229 5.229 0 0 0-.595-1.093c-.606-.866-1.34-1.436-1.79-1.43a.381.381 0 0 0-.217.066c-.39.273-.123 1.326.596 2.353.267.381.559.705.84.948a8.683 8.683 0 0 0-1.528 1.716h1.734a7.179 7.179 0 0 1 5.381-2.421 7.18 7.18 0 0 1 5.382 2.42h1.733a8.687 8.687 0 0 0-1.32-1.53c.35-.249.735-.643 1.078-1.133.719-1.027.986-2.08.596-2.353a.382.382 0 0 0-.217-.065c-.45-.007-1.184.563-1.79 1.43a4.897 4.897 0 0 0-.676 1.325 8.52 8.52 0 0 0-3.899-1.42c.12-.39.193-.887.193-1.429 0-1.253-.386-2.269-.862-2.269zM1.624 9.443v5.162h1.358v-1.968h1.64v1.968h1.357V9.443H4.62v1.838H2.98V9.443zm5.912 0v5.162h3.21v-1.108H8.893v-.95h1.64v-1.142h-1.64v-.84h1.853V9.443zm4.698 0v5.162h3.218v-1.362h-1.86v-3.8zm4.706 0v5.162h1.364v-2.643l1.357 1.225 1.35-1.232v2.65h1.365V9.443h-.614l-2.1 1.914-2.109-1.914zm-11.82 7.28a8.688 8.688 0 0 0 1.412 1.548 5.206 5.206 0 0 0-.841.948c-.719 1.027-.985 2.08-.596 2.353.39.273 1.289-.338 2.007-1.364a5.23 5.23 0 0 0 .595-1.092 8.514 8.514 0 0 0 3.961 1.219 5.01 5.01 0 0 0-.183 1.396c0 1.253.386 2.269.861 2.269.476 0 .862-1.016.862-2.269 0-.542-.072-1.04-.193-1.43a8.52 8.52 0 0 0 3.9-1.42c.121.4.352.865.675 1.327.719 1.026 1.617 1.637 2.007 1.364.39-.273.123-1.326-.596-2.353-.343-.49-.727-.885-1.077-1.135a8.69 8.69 0 0 0 1.202-1.36h-1.771a7.174 7.174 0 0 1-5.227 2.252 7.174 7.174 0 0 1-5.226-2.252z\"/></svg>",
+            "alt": "Nautical wheel with letters"
+          },
+          "answer": "Helm"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#EE0000\"><path d=\"M10.617 11.473l4.686 3.695-3.102-7.662zM12 0C5.371 0 0 5.371 0 12s5.371 12 12 12 12-5.371 12-12S18.629 0 12 0zm5.797 17.305c-.011.471-.403.842-.875.83-.236 0-.416-.09-.664-.293l-6.19-5-2.079 5.203H6.191L11.438 5.44c.124-.314.427-.52.764-.506.326-.014.63.189.742.506l4.774 11.494c.045.111.08.234.08.348-.001.009-.001.009-.001.023z\"/></svg>",
+            "alt": "Angular A in a circle"
+          },
+          "answer": "Ansible"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#02A8EF\"><path d=\"M7.844 0v3.38l5.75 3.32v10.148l2.705 1.552c1.676.967 3.045.388 3.045-1.285V9.668c-.014-1.687-1.382-3.832-3.059-4.799L7.844 0zM4.656 2.932v16.574L12.436 24V7.426l-7.78-4.494Z\"/></svg>",
+            "alt": "Geometric P"
+          },
+          "answer": "Packer"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#1868F2\"><path d=\"M3.556 0L.392 1.846V4.11l7.124 17.3L11.998 24l4.523-2.611 7.083-17.345V1.848l.004-.002L20.44 0l-5.274 3.087v2.111l-3.168 7.384-3.164-7.384V3.109l-.017-.008.017-.01z\"/></svg>",
+            "alt": "Angular V"
+          },
+          "answer": "Vagrant"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#466BB0\"><path d=\"M4 21 20 21 10 24zM4 20 10 19 10 8zM11 19 20 20 11 0z\"/></svg>",
+            "alt": "Sailboat"
+          },
+          "answer": "Istio"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#2496ED\"><path d=\"M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z\"/></svg>",
+            "alt": "Whale with containers"
+          },
+          "answer": "Docker"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#326CE5\"><path d=\"M10.204 14.35l.007.01-.999 2.413a5.171 5.171 0 0 1-2.075-2.597l2.578-.437.004.005a.44.44 0 0 1 .484.606zm-.833-2.129a.44.44 0 0 0 .173-.756l.002-.011L7.585 9.7a5.143 5.143 0 0 0-.73 3.255l2.514-.725.002-.009zm1.145-1.98a.44.44 0 0 0 .699-.337l.01-.005.15-2.62a5.144 5.144 0 0 0-3.01 1.442l2.147 1.523.004-.002zm.76 2.75l.723.349.722-.347.18-.78-.5-.623h-.804l-.5.623.179.779zm1.5-3.095a.44.44 0 0 0 .7.336l.008.003 2.134-1.513a5.188 5.188 0 0 0-2.992-1.442l.148 2.615.002.001zm10.876 5.97l-5.773 7.181a1.6 1.6 0 0 1-1.248.594l-9.261.003a1.6 1.6 0 0 1-1.247-.596l-5.776-7.18a1.583 1.583 0 0 1-.307-1.34L2.1 5.573c.108-.47.425-.864.863-1.073L11.305.513a1.606 1.606 0 0 1 1.385 0l8.345 3.985c.438.209.755.604.863 1.073l2.062 8.955c.108.47-.005.963-.308 1.34zm-3.289-2.057c-.042-.01-.103-.026-.145-.034-.174-.033-.315-.025-.479-.038-.35-.037-.638-.067-.895-.148-.105-.04-.18-.165-.216-.216l-.201-.059a6.45 6.45 0 0 0-.105-2.332 6.465 6.465 0 0 0-.936-2.163c.052-.047.15-.133.177-.159.008-.09.001-.183.094-.282.197-.185.444-.338.743-.522.142-.084.273-.137.415-.242.032-.024.076-.062.11-.089.24-.191.295-.52.123-.736-.172-.216-.506-.236-.745-.045-.034.027-.08.062-.111.088-.134.116-.217.23-.33.35-.246.25-.45.458-.673.609-.097.056-.239.037-.303.033l-.19.135a6.545 6.545 0 0 0-4.146-2.003l-.012-.223c-.065-.062-.143-.115-.163-.25-.022-.268.015-.557.057-.905.023-.163.061-.298.068-.475.001-.04-.001-.099-.001-.142 0-.306-.224-.555-.5-.555-.275 0-.499.249-.499.555l.001.014c0 .041-.002.092 0 .128.006.177.044.312.067.475.042.348.078.637.056.906a.545.545 0 0 1-.162.258l-.012.211a6.424 6.424 0 0 0-4.166 2.003 8.373 8.373 0 0 1-.18-.128c-.09.012-.18.04-.297-.029-.223-.15-.427-.358-.673-.608-.113-.12-.195-.234-.329-.349-.03-.026-.077-.062-.111-.088a.594.594 0 0 0-.348-.132.481.481 0 0 0-.398.176c-.172.216-.117.546.123.737l.007.005.104.083c.142.105.272.159.414.242.299.185.546.338.743.522.076.082.09.226.1.288l.16.143a6.462 6.462 0 0 0-1.02 4.506l-.208.06c-.055.072-.133.184-.215.217-.257.081-.546.11-.895.147-.164.014-.305.006-.48.039-.037.007-.09.02-.133.03l-.004.002-.007.002c-.295.071-.484.342-.423.608.061.267.349.429.645.365l.007-.001.01-.003.129-.029c.17-.046.294-.113.448-.172.33-.118.604-.217.87-.256.112-.009.23.069.288.101l.217-.037a6.5 6.5 0 0 0 2.88 3.596l-.09.218c.033.084.069.199.044.282-.097.252-.263.517-.452.813-.091.136-.185.242-.268.399-.02.037-.045.095-.064.134-.128.275-.034.591.213.71.248.12.556-.007.69-.282v-.002c.02-.039.046-.09.062-.127.07-.162.094-.301.144-.458.132-.332.205-.68.387-.897.05-.06.13-.082.215-.105l.113-.205a6.453 6.453 0 0 0 4.609.012l.106.192c.086.028.18.042.256.155.136.232.229.507.342.84.05.156.074.295.145.457.016.037.043.09.062.129.133.276.442.402.69.282.247-.118.341-.435.213-.71-.02-.039-.045-.096-.065-.134-.083-.156-.177-.261-.268-.398-.19-.296-.346-.541-.443-.793-.04-.13.007-.21.038-.294-.018-.022-.059-.144-.083-.202a6.499 6.499 0 0 0 2.88-3.622c.064.01.176.03.213.038.075-.05.144-.114.28-.104.266.039.54.138.87.256.154.06.277.128.448.173.036.01.088.019.13.028l.009.003.007.001c.297.064.584-.098.645-.365.06-.266-.128-.537-.423-.608zM16.4 9.701l-1.95 1.746v.005a.44.44 0 0 0 .173.757l.003.01 2.526.728a5.199 5.199 0 0 0-.108-1.674A5.208 5.208 0 0 0 16.4 9.7zm-4.013 5.325a.437.437 0 0 0-.404-.232.44.44 0 0 0-.372.233h-.002l-1.268 2.292a5.164 5.164 0 0 0 3.326.003l-1.27-2.296h-.01zm1.888-1.293a.44.44 0 0 0-.27.036.44.44 0 0 0-.214.572l-.003.004 1.01 2.438a5.15 5.15 0 0 0 2.081-2.615l-2.6-.44-.004.005z\"/></svg>",
+            "alt": "Ship wheel"
+          },
+          "answer": "Kubernetes"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#EF7B4D\"><path d=\"M12.581 0c.436.037.871.1 1.299.186 1.679.383 3.121 1.213 4.382 2.365 1.161 1.06 1.917 2.372 2.335 3.881.089.321.216.56.586.624.205.035.238.245.239.43.003.646.002 1.294.002 1.94l-.002 1.21c-.001.356-.116.479-.466.474-.211-.003-.293.119-.344.291-.146.489-.33.966-.552 1.426-.818 1.682-2.084 2.938-3.688 3.87-.077.045-.155.088-.233.131-.252.137-.258.146-.155.415.114.299.358.529.664.625.269.096.553.134.827.21a.672.672 0 0 1 .236.094c-.066.082-.156.067-.231.082-.36.073-.713.184-1.086.17a1.275 1.275 0 0 1-.438-.064c-.114-.045-.152-.006-.176.109a5.354 5.354 0 0 0-.084.92c-.015.617-.071 1.23-.112 1.844-.042.598-.018.651.558.842.281.094.563.187.842.286.069.024.15.038.192.117-.04.057-.098.035-.146.035-.493.003-.985.005-1.478.001-.524-.005-.806-.282-.845-.803-.055-.762-.12-1.524-.182-2.286a.947.947 0 0 0-.026-.12c-.079.455-.065.879-.084 1.298-.023.528-.008 1.057-.007 1.584 0 .27.086.388.335.483.359.135.711.295 1.114.262.141-.012.276.062.402.129.032.017.073.033.069.073-.004.043-.049.047-.084.045-.657-.019-1.317.065-1.972-.028-.323-.046-.533-.236-.631-.552-.094-.303-.114-.617-.137-.93-.046-.626-.078-1.253-.116-1.88a.222.222 0 0 0-.061-.171.282.282 0 0 0-.031.193c-.002.956-.002 1.911-.001 2.866 0 .388.123.575.494.708.481.172.976.298 1.47.423.11.028.225.047.242.192h-1.852c-.051-.01-.103-.022-.155-.03-.701-.1-1.001-.372-1.143-1.042l-.067-.331-.226-1.103c-.069.12-.118.25-.144.386-.083.399-.151.802-.243 1.2-.113.493-.444.763-.932.857l-.33.063H8.558c.057-.171.216-.185.355-.221.476-.127.96-.223 1.417-.409a.603.603 0 0 0 .397-.521c.058-.435.002-.865-.013-1.296a1.528 1.528 0 0 0-.078-.315.405.405 0 0 0-.071.207c-.026.296-.049.591-.075.886-.038.432-.273.716-.679.81a1.702 1.702 0 0 1-.37.045c-.557.003-1.115-.001-1.673-.005-.048 0-.109.019-.148-.065.178-.103.377-.168.582-.187a5.67 5.67 0 0 0 .939-.193c.42-.114.522-.249.512-.687-.023-.931-.091-1.86-.069-2.791.004-.184.001-.368.001-.551a2.387 2.387 0 0 0-.05.385 40.299 40.299 0 0 1-.186 2.623c-.052.513-.296.748-.804.805-.446.051-.889.002-1.332-.02-.108-.006-.234.012-.339-.064.043-.066.106-.07.16-.087.362-.115.725-.224 1.086-.344.246-.081.35-.235.355-.492a2.241 2.241 0 0 0-.003-.232 45.315 45.315 0 0 1-.105-2.149 5.487 5.487 0 0 0-.035-.478c-.024-.188-.131-.287-.295-.258-.505.092-.99-.006-1.473-.139-.059-.016-.134-.007-.178-.088a.986.986 0 0 1 .285-.09c.255-.052.507-.121.753-.208.312-.112.564-.347.695-.651.089-.203.056-.317-.112-.398-1.418-.683-2.512-1.73-3.391-3.017a8.152 8.152 0 0 1-1.123-2.447c-.067-.246-.156-.3-.383-.26-.306.053-.401.006-.535-.273v-3.49c.144-.303.205-.341.534-.329.235.01.247-.004.309-.242.396-1.508 1.082-2.861 2.171-3.988C6.9 1.42 8.523.631 10.34.203c.456-.108.922-.15 1.387-.203h.854Zm7.974 8.948a7.34 7.34 0 0 0-.048-.938 8.353 8.353 0 0 0-.099-.65c-.598-2.964-2.344-5.02-5.051-6.268-1.553-.715-3.21-.835-4.878-.511-3.248.633-5.396 2.583-6.539 5.652-.436 1.173-.495 2.406-.37 3.65.087.935.339 1.846.745 2.694.585 1.213 1.444 2.207 2.477 3.058.343.286.719.528 1.121.719.235.111.247.105.245-.146.006-.16.003-.32-.009-.48-.125-1.02-.142-2.045-.169-3.069a.392.392 0 0 0-.184-.353c-.385-.268-.713-.592-.921-1.019-.474-.97-.372-2.361.813-3.215.136-.097.217-.19.198-.373a1.724 1.724 0 0 1 .031-.442c.177-1.187.748-2.138 1.722-2.84.68-.492 1.442-.772 2.286-.782.483-.007.953.11 1.414.244 1.609.467 2.846 2.07 2.845 3.697a.64.64 0 0 0 .268.565c.463.371.821.83.943 1.426.22 1.077-.083 1.982-.979 2.634-.266.194-.347.406-.333.698.002.047 0 .095-.002.142l-.062 1.439c-.025.586-.138 1.165-.117 1.754.008.223.006.226.201.128a7.46 7.46 0 0 0 2.393-1.903c1.32-1.577 2.074-3.372 2.059-5.511ZM9.117 12.102c1.489.021 2.443-1.578 1.716-2.879a1.937 1.937 0 0 0-1.699-.991c-1.094-.004-1.954.822-1.958 1.881-.005 1.148.813 1.985 1.941 1.989Zm5.794 0c1.101.002 1.935-.823 1.935-1.917 0-1.091-.846-1.949-1.92-1.947-1.064.003-1.94.866-1.943 1.915-.003 1.105.831 1.948 1.928 1.949Zm-1.472 1.937c-.208.128-.407.277-.63.384-.536.257-1.063.257-1.579-.048-.158-.094-.308-.201-.464-.298-.047-.028-.092-.103-.15-.062-.044.03-.01.1-.001.151.037.179.064.362.082.544.027.565.293.992.742 1.31a.984.984 0 0 0 .791.186c.565-.119 1.025-.614 1.124-1.218.043-.266.005-.544.109-.803a.133.133 0 0 0-.024-.146Zm-8.78-4.92c-.012-1.102.143-2.055.54-2.961.633-1.443 1.642-2.553 2.98-3.374a.378.378 0 0 1 .459.067c.06.06.036.118.01.178a1.09 1.09 0 0 1-.48.51c-1.079.639-1.829 1.571-2.357 2.688a6.325 6.325 0 0 0-.618 2.986c.055 1.309.439 2.516 1.213 3.588.088.104.148.23.173.365.01.08.059.168-.031.228a.312.312 0 0 1-.288.041.502.502 0 0 1-.234-.185c-.72-.979-1.193-2.056-1.331-3.273-.036-.326-.004-.653-.036-.858ZM8.94 2.34a.373.373 0 0 1 .378-.382c.211.001.409.226.416.473.004.138-.309.39-.476.386-.189-.005-.318-.2-.318-.477Zm-.465 7.48a.609.609 0 0 1 .586-.631c.38-.003.671.271.675.633.004.356-.27.622-.639.621-.38-.002-.621-.241-.622-.623Zm6.496.623c-.381-.002-.625-.255-.621-.646a.635.635 0 0 1 .596-.613.656.656 0 0 1 .669.643c.001.354-.275.618-.644.616Z\"/></svg>",
+            "alt": "Octopus mascot"
+          },
+          "answer": "Argo"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#8A3391\"><path d=\"M11.997 0C10.226 0 8.79.83 8.79 1.856c0 1.025 1.436 1.856 3.207 1.856 1.772 0 3.208-.831 3.208-1.856C15.205.83 13.77 0 11.997 0zM5.95 3.488c-1.772 0-3.208.83-3.208 1.856C2.742 6.369 4.178 7.2 5.95 7.2c1.771 0 3.207-.831 3.207-1.856 0-1.025-1.436-1.856-3.207-1.856zm12.103 0c-1.772 0-3.208.83-3.208 1.856 0 1.025 1.436 1.856 3.208 1.856 1.771 0 3.207-.831 3.207-1.856 0-1.025-1.436-1.856-3.207-1.856zm-6.056 3.495c-1.771 0-3.207.831-3.207 1.856 0 1.025 1.436 1.856 3.207 1.856 1.772 0 3.208-.83 3.208-1.856 0-1.025-1.436-1.856-3.208-1.856zm-10.127.67a1.157 1.157 0 0 0-.55.151c-.888.513-.89 2.172-.004 3.706.886 1.534 2.324 2.362 3.211 1.85.888-.513.89-2.171.003-3.706-.72-1.246-1.803-2.027-2.66-2zm20.257.004c-.857-.026-1.941.754-2.661 2-.886 1.535-.884 3.194.003 3.707.888.512 2.325-.316 3.211-1.85.886-1.534.885-3.193-.003-3.706a1.157 1.157 0 0 0-.55-.15zm-6.048 3.492c-.857-.026-1.94.754-2.66 2-.886 1.535-.885 3.194.003 3.706.887.513 2.325-.316 3.21-1.85.887-1.534.885-3.193-.003-3.706a1.157 1.157 0 0 0-.55-.15zm-8.16.001a1.157 1.157 0 0 0-.55.151c-.888.513-.89 2.172-.004 3.706.886 1.535 2.324 2.363 3.211 1.85.888-.512.89-2.171.003-3.705-.72-1.247-1.803-2.028-2.66-2.002zm-6.047 3.494a1.157 1.157 0 0 0-.55.151c-.888.513-.89 2.172-.004 3.706.886 1.534 2.324 2.362 3.212 1.85.887-.513.888-2.172.003-3.706-.72-1.246-1.804-2.027-2.661-2.001zm20.258.002c-.857-.026-1.941.755-2.66 2.001-.887 1.535-.885 3.193.003 3.706.887.512 2.325-.316 3.21-1.85.886-1.534.885-3.193-.003-3.706a1.157 1.157 0 0 0-.55-.15zm-6.047 3.492c-.858-.026-1.942.754-2.661 2-.886 1.535-.885 3.194.003 3.706.888.513 2.325-.315 3.21-1.85.887-1.533.885-3.193-.002-3.705a1.157 1.157 0 0 0-.55-.151zm-8.163.003a1.157 1.157 0 0 0-.55.151c-.887.513-.889 2.172-.003 3.706.886 1.534 2.323 2.363 3.211 1.85.888-.512.89-2.171.004-3.706-.72-1.246-1.804-2.027-2.662-2z\"/></svg>",
+            "alt": "Grouped cubes"
+          },
+          "answer": "Pulumi"
+        },
+        {
+          "option": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"#844FBA\"><path d=\"M1.44 0v7.575l6.561 3.79V3.787zm21.12 4.227l-6.561 3.791v7.574l6.56-3.787zM8.72 4.23v7.575l6.561 3.787V8.018zm0 8.405v7.575L15.28 24v-7.578z\"/></svg>",
+            "alt": "Four tiles forming a T"
+          },
+          "answer": "Terraform"
+        }
+      ]
+    }
+  ]
+}

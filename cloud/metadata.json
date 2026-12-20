@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "icon": {
+    "alt": "Cloud & Infrastructure",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#70e0ec\"/><path d=\"M18 47C3 47 3 26 17 26C20 7 45 8 47 27C60 27 61 47 47 47ZM32 47V26M24 34L32 26L40 34\" fill=\"none\" stroke=\"#191827\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "tags": {
+    "en": [
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Terraform",
+      "Ansible",
+      "DevOps",
+      "Containers"
+    ],
+    "es": [
+      "Cloud",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Terraform",
+      "Ansible",
+      "DevOps",
+      "Contenedores"
+    ]
+  }
+}
