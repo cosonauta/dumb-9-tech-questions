@@ -6,1059 +6,150 @@
   },
   "questions": [
     {
-      "id": "01MA88M2ZX6TN6C16Z3589AHT8",
-      "type": "truth",
-      "question": "Is this a Go keyword?",
-      "items": [
-        {
-          "option": "defer",
-          "answer": true
-        },
-        {
-          "option": "append",
-          "answer": false
-        },
-        {
-          "option": "iota",
-          "answer": false
-        },
-        {
-          "option": "fallthrough",
-          "answer": true
-        },
-        {
-          "option": "nil",
-          "answer": false
-        },
-        {
-          "option": "chan",
-          "answer": true
-        },
-        {
-          "option": "range",
-          "answer": true
-        },
-        {
-          "option": "any",
-          "answer": false
-        },
-        {
-          "option": "select",
-          "answer": true
-        },
-        {
-          "option": "go",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXPSFDDT76PVTZNFJ2",
-      "type": "truth",
-      "question": "Is this a predeclared Go function (Go 1.22)?",
-      "items": [
-        {
-          "option": "panicf",
-          "answer": false
-        },
-        {
-          "option": "clear",
-          "answer": true
-        },
-        {
-          "option": "min",
-          "answer": true
-        },
-        {
-          "option": "sort",
-          "answer": false
-        },
-        {
-          "option": "copy",
-          "answer": true
-        },
-        {
-          "option": "recover",
-          "answer": true
-        },
-        {
-          "option": "closeAll",
-          "answer": false
-        },
-        {
-          "option": "cap",
-          "answer": true
-        },
-        {
-          "option": "len",
-          "answer": true
-        },
-        {
-          "option": "clone",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXFPCEN9DPDH4N8BKB",
+      "id": "01MADVF33FJ17VVEQ4N4T997H4",
       "type": "open",
-      "question": "Go: what is the zero value? Use nil where applicable.",
+      "question": "Which programming language did this person help create?",
       "items": [
         {
-          "option": "chan int",
-          "answer": "nil"
+          "option": "Yukihiro Matsumoto",
+          "answer": "Ruby"
         },
         {
-          "option": "bool",
-          "answer": "false"
+          "option": "James Gosling",
+          "answer": "Java"
         },
         {
-          "option": "*byte",
-          "answer": "nil"
+          "option": "Graydon Hoare",
+          "answer": "Rust"
         },
         {
-          "option": "[]int",
-          "answer": "nil"
+          "option": "Rasmus Lerdorf",
+          "answer": "PHP"
         },
         {
-          "option": "func()",
-          "answer": "nil"
+          "option": "Dennis Ritchie",
+          "answer": "C"
         },
         {
-          "option": "float64",
-          "answer": "0"
+          "option": "Larry Wall",
+          "answer": "Perl"
         },
         {
-          "option": "int",
-          "answer": "0"
+          "option": "Niklaus Wirth (1970)",
+          "answer": "Pascal"
         },
         {
-          "option": "error",
-          "answer": "nil"
+          "option": "Guido van Rossum",
+          "answer": "Python"
         },
         {
-          "option": "map[int]int",
-          "answer": "nil"
+          "option": "John McCarthy (1958)",
+          "answer": "Lisp"
         },
         {
-          "option": "string",
-          "answer": "\"\""
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXS4SMBD7VPTSDZ105",
-      "type": "open",
-      "question": "Go: which standard package commonly provides this?",
-      "items": [
-        {
-          "option": "GOMAXPROCS",
-          "answer": "runtime"
-        },
-        {
-          "option": "NewTicker",
-          "answer": "time"
-        },
-        {
-          "option": "Getenv",
-          "answer": "os"
-        },
-        {
-          "option": "Atoi",
-          "answer": "strconv"
-        },
-        {
-          "option": "NewReader (buffered I/O)",
-          "answer": "bufio"
-        },
-        {
-          "option": "Printf",
-          "answer": "fmt"
-        },
-        {
-          "option": "WithCancel",
-          "answer": "context"
-        },
-        {
-          "option": "Marshal (JSON)",
-          "answer": "encoding/json"
-        },
-        {
-          "option": "WaitGroup",
-          "answer": "sync"
-        },
-        {
-          "option": "ListenAndServe",
-          "answer": "net/http"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXEJR284N8S8VHHXZH",
-      "type": "truth",
-      "question": "Go: does this block indefinitely if channel c is nil?",
-      "items": [
-        {
-          "option": "close(c)",
-          "answer": false
-        },
-        {
-          "option": "select {case c <- 1:}",
-          "answer": true
-        },
-        {
-          "option": "c == nil",
-          "answer": false
-        },
-        {
-          "option": "for range c {}",
-          "answer": true
-        },
-        {
-          "option": "select {case <-c:}",
-          "answer": true
-        },
-        {
-          "option": "len(c)",
-          "answer": false
-        },
-        {
-          "option": "<-c",
-          "answer": true
-        },
-        {
-          "option": "select {case <-c: default:}",
-          "answer": false
-        },
-        {
-          "option": "cap(c)",
-          "answer": false
-        },
-        {
-          "option": "c <- 1",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXMZRTDRKZGYHE7HZR",
-      "type": "number",
-      "question": "Go: evaluate this integer expression.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "len([]rune(\"🐳\"))",
-          "answer": 1
-        },
-        {
-          "option": "5 ^ 3",
-          "answer": 6
-        },
-        {
-          "option": "9 & 3",
-          "answer": 1
-        },
-        {
-          "option": "-7%3",
-          "answer": -1
-        },
-        {
-          "option": "7/2",
-          "answer": 3
-        },
-        {
-          "option": "-7/2",
-          "answer": -3
-        },
-        {
-          "option": "len(\"é\")",
-          "answer": 2
-        },
-        {
-          "option": "6 &^ 2",
-          "answer": 4
-        },
-        {
-          "option": "1<<5",
-          "answer": 32
-        },
-        {
-          "option": "8 >> 2",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXBAA5Q09ZV2DRQYS4",
-      "type": "number",
-      "question": "Go: s := make([]int, 4, 8). Evaluate.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "cap(s[1:])",
-          "answer": 7
-        },
-        {
-          "option": "len(s[4:])",
-          "answer": 0
-        },
-        {
-          "option": "len(append(s,1))",
-          "answer": 5
-        },
-        {
-          "option": "cap(s[2:3:5])",
-          "answer": 3
-        },
-        {
-          "option": "len(s[1:])",
-          "answer": 3
-        },
-        {
-          "option": "cap(s)",
-          "answer": 8
-        },
-        {
-          "option": "len(s)",
-          "answer": 4
-        },
-        {
-          "option": "cap(s[:2])",
-          "answer": 8
-        },
-        {
-          "option": "len(s[:2])",
-          "answer": 2
-        },
-        {
-          "option": "len(s[:7])",
-          "answer": 7
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXB7PQHD7SF3JZ76AH",
-      "type": "choice",
-      "question": "Go: classify the type.",
-      "choices": [
-        "Signed integer",
-        "Unsigned integer",
-        "Neither"
-      ],
-      "items": [
-        {
-          "option": "uint16",
-          "answer": "Unsigned integer"
-        },
-        {
-          "option": "uint",
-          "answer": "Unsigned integer"
-        },
-        {
-          "option": "float32",
-          "answer": "Neither"
-        },
-        {
-          "option": "bool",
-          "answer": "Neither"
-        },
-        {
-          "option": "rune",
-          "answer": "Signed integer"
-        },
-        {
-          "option": "int8",
-          "answer": "Signed integer"
-        },
-        {
-          "option": "complex64",
-          "answer": "Neither"
-        },
-        {
-          "option": "uintptr",
-          "answer": "Unsigned integer"
-        },
-        {
-          "option": "byte",
-          "answer": "Unsigned integer"
-        },
-        {
-          "option": "int64",
-          "answer": "Signed integer"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXZ0PJ46JP8XMPA5G5",
-      "type": "truth",
-      "question": "Is this a Go standard library import path (Go 1.23)?",
-      "items": [
-        {
-          "option": "slices",
-          "answer": true
-        },
-        {
-          "option": "embed",
-          "answer": true
-        },
-        {
-          "option": "log/slog",
-          "answer": true
-        },
-        {
-          "option": "io/stream",
-          "answer": false
-        },
-        {
-          "option": "maps",
-          "answer": true
-        },
-        {
-          "option": "encoding/yaml",
-          "answer": false
-        },
-        {
-          "option": "testing",
-          "answer": true
-        },
-        {
-          "option": "sync/errgroup",
-          "answer": false
-        },
-        {
-          "option": "net/grpc",
-          "answer": false
-        },
-        {
-          "option": "net/http",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZX1H79HBSQ9XZXMTZX",
-      "type": "open",
-      "question": "go command: which subcommand performs this task?",
-      "items": [
-        {
-          "option": "Check suspicious constructs",
-          "answer": "vet"
-        },
-        {
-          "option": "Execute main",
-          "answer": "run"
-        },
-        {
-          "option": "Compile packages",
-          "answer": "build"
-        },
-        {
-          "option": "Run tests",
-          "answer": "test"
-        },
-        {
-          "option": "Clean build artifacts",
-          "answer": "clean"
-        },
-        {
-          "option": "Print Go environment",
-          "answer": "env"
-        },
-        {
-          "option": "List packages",
-          "answer": "list"
-        },
-        {
-          "option": "Execute generator directives",
-          "answer": "generate"
-        },
-        {
-          "option": "Run gofmt on packages",
-          "answer": "fmt"
-        },
-        {
-          "option": "Show documentation",
-          "answer": "doc"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXKDCVBGYY9KFCR7TZ",
-      "type": "number",
-      "question": "Python 3: evaluate the arithmetic.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "7//2",
-          "answer": 3
-        },
-        {
-          "option": "-7//2",
-          "answer": -4
-        },
-        {
-          "option": "1<<4",
-          "answer": 16
-        },
-        {
-          "option": "-2**2",
-          "answer": -4
-        },
-        {
-          "option": "2**3**2",
-          "answer": 512
-        },
-        {
-          "option": "0b101",
-          "answer": 5
-        },
-        {
-          "option": "0x10",
-          "answer": 16
-        },
-        {
-          "option": "-7%3",
-          "answer": 2
-        },
-        {
-          "option": "3*2+1",
-          "answer": 7
-        },
-        {
-          "option": "round(2.5)",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZX0MNJHYPHE61W0ABJ",
-      "type": "open",
-      "question": "Python 3: what string results?",
-      "items": [
-        {
-          "option": "'abc'[-1]",
-          "answer": "'c'"
-        },
-        {
-          "option": "'a'.zfill(3)",
-          "answer": "'00a'"
-        },
-        {
-          "option": "'hello'[::2]",
-          "answer": "'hlo'"
-        },
-        {
-          "option": "'Go'*2",
-          "answer": "'GoGo'"
-        },
-        {
-          "option": "'abc'[::-1]",
-          "answer": "'cba'"
-        },
-        {
-          "option": "'docker'[1:4]",
-          "answer": "'ock'"
-        },
-        {
-          "option": "'a,b'.split(',')[1]",
-          "answer": "'b'"
-        },
-        {
-          "option": "'py'.upper()",
-          "answer": "'PY'"
-        },
-        {
-          "option": "'abc'[:0]",
-          "answer": "''"
-        },
-        {
-          "option": "'aaab'.strip('a')",
-          "answer": "'b'"
+          "option": "Bjarne Stroustrup",
+          "answer": "C++"
         }
       ]
     },
     {
       "id": "01MA88M2ZXVS35A3311T6GD8A9",
       "type": "truth",
-      "question": "Python 3: does this evaluate to True?",
+      "question": "In Python 3, does the body of this if statement run?",
       "items": [
         {
-          "option": "bool('0')",
-          "answer": true
-        },
-        {
-          "option": "all([])",
-          "answer": true
-        },
-        {
-          "option": "'a' in {'a':0}",
-          "answer": true
-        },
-        {
-          "option": "None == False",
+          "option": "if range(5, 5):",
           "answer": false
         },
         {
-          "option": "[1] == (1,)",
+          "option": "if \"  \".strip():",
           "answer": false
         },
         {
-          "option": "1 == True",
-          "answer": true
-        },
-        {
-          "option": "any([])",
+          "option": "if set():",
           "answer": false
         },
         {
-          "option": "3 in range(3)",
+          "option": "if 0.0:",
           "answer": false
         },
         {
-          "option": "bool([])",
-          "answer": false
-        },
-        {
-          "option": "2 < 3 < 4",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYVN5TP1MZD6BGVKJD",
-      "type": "number",
-      "question": "Python 3: what is the length? Evaluate len(...).",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "len('🐍')",
-          "answer": 1
-        },
-        {
-          "option": "len([[]])",
-          "answer": 1
-        },
-        {
-          "option": "len(range(5,1,-1))",
-          "answer": 4
-        },
-        {
-          "option": "len('é'.encode())",
-          "answer": 2
-        },
-        {
-          "option": "len((1,))",
-          "answer": 1
-        },
-        {
-          "option": "len('a b c'.split())",
-          "answer": 3
-        },
-        {
-          "option": "len({1,1,2})",
-          "answer": 2
-        },
-        {
-          "option": "len(range(2,10,2))",
-          "answer": 4
-        },
-        {
-          "option": "len([0]*7)",
-          "answer": 7
-        },
-        {
-          "option": "len({})",
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYXP71RES3NYXMQ6FH",
-      "type": "truth",
-      "question": "Is this built-in Python type immutable?",
-      "items": [
-        {
-          "option": "set",
-          "answer": false
-        },
-        {
-          "option": "bool",
+          "option": "if iter([]):",
           "answer": true
         },
         {
-          "option": "int",
+          "option": "if [None]:",
           "answer": true
         },
         {
-          "option": "float",
+          "option": "if -1:",
           "answer": true
         },
         {
-          "option": "dict",
-          "answer": false
-        },
-        {
-          "option": "bytes",
+          "option": "if \"False\":",
           "answer": true
         },
         {
-          "option": "str",
+          "option": "if {0: False}:",
           "answer": true
         },
         {
-          "option": "list",
-          "answer": false
-        },
-        {
-          "option": "bytearray",
-          "answer": false
-        },
-        {
-          "option": "frozenset",
+          "option": "if (0,):",
           "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYE0JMMCA2TVH5Y4NC",
-      "type": "open",
-      "question": "Python: name the built-in exception raised.",
-      "items": [
-        {
-          "option": "{}[\"x\"]",
-          "answer": "KeyError"
-        },
-        {
-          "option": "import definitely_missing_module",
-          "answer": "ModuleNotFoundError"
-        },
-        {
-          "option": "next(iter([]))",
-          "answer": "StopIteration"
-        },
-        {
-          "option": "1+\"1\"",
-          "answer": "TypeError"
-        },
-        {
-          "option": "int(\"x\")",
-          "answer": "ValueError"
-        },
-        {
-          "option": "None.xyz",
-          "answer": "AttributeError"
-        },
-        {
-          "option": "[][1]",
-          "answer": "IndexError"
-        },
-        {
-          "option": "1/0",
-          "answer": "ZeroDivisionError"
-        },
-        {
-          "option": "assert False",
-          "answer": "AssertionError"
-        },
-        {
-          "option": "missing_name (undefined)",
-          "answer": "NameError"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZY1QER84EMCMXQ50SP",
-      "type": "open",
-      "question": "Python: which standard module provides this symbol?",
-      "items": [
-        {
-          "option": "urlparse",
-          "answer": "urllib.parse"
-        },
-        {
-          "option": "lru_cache",
-          "answer": "functools"
-        },
-        {
-          "option": "ArgumentParser",
-          "answer": "argparse"
-        },
-        {
-          "option": "Path",
-          "answer": "pathlib"
-        },
-        {
-          "option": "combinations",
-          "answer": "itertools"
-        },
-        {
-          "option": "ThreadPoolExecutor",
-          "answer": "concurrent.futures"
-        },
-        {
-          "option": "contextmanager",
-          "answer": "contextlib"
-        },
-        {
-          "option": "dataclass",
-          "answer": "dataclasses"
-        },
-        {
-          "option": "Counter",
-          "answer": "collections"
-        },
-        {
-          "option": "StringIO",
-          "answer": "io"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYTMWG3A1ABG4H0NPC",
-      "type": "truth",
-      "question": "Python 3.12: is this a hard keyword?",
-      "items": [
-        {
-          "option": "self",
-          "answer": false
-        },
-        {
-          "option": "yield",
-          "answer": true
-        },
-        {
-          "option": "case",
-          "answer": false
-        },
-        {
-          "option": "finally",
-          "answer": true
-        },
-        {
-          "option": "nonlocal",
-          "answer": true
-        },
-        {
-          "option": "match",
-          "answer": false
-        },
-        {
-          "option": "lambda",
-          "answer": true
-        },
-        {
-          "option": "async",
-          "answer": true
-        },
-        {
-          "option": "await",
-          "answer": true
-        },
-        {
-          "option": "type",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYQW5NQJW1P4KXMJKJ",
-      "type": "choice",
-      "question": "Python: what type does this expression return?",
-      "choices": [
-        "list",
-        "tuple",
-        "set",
-        "dict",
-        "str"
-      ],
-      "items": [
-        {
-          "option": "sorted((3,1))",
-          "answer": "list"
-        },
-        {
-          "option": "{x for x in range(3)}",
-          "answer": "set"
-        },
-        {
-          "option": "'a b'.split()",
-          "answer": "list"
-        },
-        {
-          "option": "'-'.join(['a','b'])",
-          "answer": "str"
-        },
-        {
-          "option": "{1:'a'}",
-          "answer": "dict"
-        },
-        {
-          "option": "1, 2",
-          "answer": "tuple"
-        },
-        {
-          "option": "{1}",
-          "answer": "set"
-        },
-        {
-          "option": "'x'",
-          "answer": "str"
-        },
-        {
-          "option": "(2,)",
-          "answer": "tuple"
-        },
-        {
-          "option": "{}",
-          "answer": "dict"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYV8ETSS8XC59WSCNH",
-      "type": "open",
-      "question": "Python: name the special method for this operation.",
-      "items": [
-        {
-          "option": "x[key]",
-          "answer": "__getitem__"
-        },
-        {
-          "option": "repr(x)",
-          "answer": "__repr__"
-        },
-        {
-          "option": "next(x)",
-          "answer": "__next__"
-        },
-        {
-          "option": "x + y (left operand)",
-          "answer": "__add__"
-        },
-        {
-          "option": "len(x)",
-          "answer": "__len__"
-        },
-        {
-          "option": "abs(x)",
-          "answer": "__abs__"
-        },
-        {
-          "option": "str(x)",
-          "answer": "__str__"
-        },
-        {
-          "option": "hash(x)",
-          "answer": "__hash__"
-        },
-        {
-          "option": "iter(x)",
-          "answer": "__iter__"
-        },
-        {
-          "option": "x()",
-          "answer": "__call__"
         }
       ]
     },
     {
       "id": "01MA88M31YZPSD3DY275GNVKY7",
       "type": "open",
-      "question": "Git: which subcommand does this?",
+      "question": "Which Git command fits the situation? Give the word after git.",
       "items": [
         {
-          "option": "Record staged snapshot",
-          "answer": "commit"
+          "option": "Summarize commits by author",
+          "answer": "shortlog"
         },
         {
-          "option": "Upload local refs",
-          "answer": "push"
-        },
-        {
-          "option": "Copy repository",
-          "answer": "clone"
-        },
-        {
-          "option": "Apply chosen commit",
-          "answer": "cherry-pick"
-        },
-        {
-          "option": "Find first bad commit by binary search",
-          "answer": "bisect"
-        },
-        {
-          "option": "Fetch without integrating",
-          "answer": "fetch"
-        },
-        {
-          "option": "Show last change per line",
-          "answer": "blame"
-        },
-        {
-          "option": "Create inverse commit",
+          "option": "I need a new commit that undoes a previous one",
           "answer": "revert"
         },
         {
-          "option": "Temporarily shelve changes",
+          "option": "Park my edits while I fix an urgent bug",
           "answer": "stash"
         },
         {
-          "option": "Stage paths",
-          "answer": "add"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31YDV3H3093M3C7BKS4",
-      "type": "truth",
-      "question": "Is this a built-in Git command rather than a common alias?",
-      "items": [
-        {
-          "option": "show",
-          "answer": true
+          "option": "Find the first bad commit by halving the search",
+          "answer": "bisect"
         },
         {
-          "option": "unstage",
-          "answer": false
+          "option": "Replay my branch on a new base",
+          "answer": "rebase"
         },
         {
-          "option": "restore",
-          "answer": true
+          "option": "Who last touched each line of this file?",
+          "answer": "blame"
         },
         {
-          "option": "switch",
-          "answer": true
+          "option": "Get remote updates without merging them",
+          "answer": "fetch"
         },
         {
-          "option": "br",
-          "answer": false
+          "option": "Where did HEAD point before my last reset?",
+          "answer": "reflog"
         },
         {
-          "option": "shortlog",
-          "answer": true
+          "option": "Make a zip of the files at a tagged release",
+          "answer": "archive"
         },
         {
-          "option": "reflog",
-          "answer": true
-        },
-        {
-          "option": "worktree",
-          "answer": true
-        },
-        {
-          "option": "co",
-          "answer": false
-        },
-        {
-          "option": "st",
-          "answer": false
+          "option": "Apply just one commit from another branch",
+          "answer": "cherry-pick"
         }
       ]
     },
     {
       "id": "01MA88M31YTMDDZ5QA3KDGJWC1",
       "type": "choice",
-      "question": "SemVer 2.0: minimum bump after 1.0.0?",
+      "question": "SemVer 2.0: minimum bump from 3.4.2 for this public API change? Assume no other changes.",
       "choices": [
         "Major",
         "Minor",
@@ -1066,402 +157,186 @@
       ],
       "items": [
         {
-          "option": "Compatible bug fix",
+          "option": "Fix a leak when closing a file",
           "answer": "Patch"
         },
         {
-          "option": "Remove supported argument",
-          "answer": "Major"
-        },
-        {
-          "option": "Break wire format",
-          "answer": "Major"
-        },
-        {
-          "option": "Deprecate public feature",
-          "answer": "Minor"
-        },
-        {
-          "option": "Incompatible return type",
-          "answer": "Major"
-        },
-        {
-          "option": "Remove public method",
-          "answer": "Major"
-        },
-        {
-          "option": "Add optional feature",
-          "answer": "Minor"
-        },
-        {
-          "option": "Fix crash on valid input",
+          "option": "Correct a rounding error in totals",
           "answer": "Patch"
         },
         {
-          "option": "New compatible API",
+          "option": "Rename a method with no alias for the old name",
+          "answer": "Major"
+        },
+        {
+          "option": "A required argument becomes optional",
           "answer": "Minor"
         },
         {
-          "option": "Fix internal memory leak",
+          "option": "Mark a function as deprecated but keep it working",
+          "answer": "Minor"
+        },
+        {
+          "option": "Stop accepting a documented date format",
+          "answer": "Major"
+        },
+        {
+          "option": "Add a new utility class",
+          "answer": "Minor"
+        },
+        {
+          "option": "Fix a crash on valid input",
           "answer": "Patch"
+        },
+        {
+          "option": "Remove a deprecated function",
+          "answer": "Major"
+        },
+        {
+          "option": "A new required argument",
+          "answer": "Major"
         }
       ]
     },
     {
-      "id": "01MA88M31ZRNKDE2ZYV2KADCYP",
+      "id": "01MADVF33FW92PJTVJ9X771VVT",
+      "type": "open",
+      "question": "Which code smell would a reviewer flag here? Use the English name.",
+      "items": [
+        {
+          "option": "Every new currency forces edits in 20 classes",
+          "answer": "Shotgun Surgery"
+        },
+        {
+          "option": "A subclass rejects most of what it inherits",
+          "answer": "Refused Bequest"
+        },
+        {
+          "option": "A framework for future features nobody has requested",
+          "answer": "Speculative Generality"
+        },
+        {
+          "option": "A method uses another object’s data more than its own",
+          "answer": "Feature Envy"
+        },
+        {
+          "option": "Six copies of the same tax calculation",
+          "answer": "Duplicate Code"
+        },
+        {
+          "option": "A field only matters during one calculation",
+          "answer": "Temporary Field"
+        },
+        {
+          "option": "A 900-line function with a dozen phases",
+          "answer": "Long Method"
+        },
+        {
+          "option": "A constructor takes 18 arguments",
+          "answer": "Long Parameter List"
+        },
+        {
+          "option": "A class just forwards every call to its neighbor",
+          "answer": "Middle Man"
+        },
+        {
+          "option": "Dates travel as three loose integers everywhere",
+          "answer": "Data Clumps"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZX6TN6C16Z3589AHT8",
+      "type": "truth",
+      "question": "Would Go 1.23 reject this variable name because it’s a reserved keyword?",
+      "items": [
+        {
+          "option": "interface",
+          "answer": true
+        },
+        {
+          "option": "map",
+          "answer": true
+        },
+        {
+          "option": "string",
+          "answer": false
+        },
+        {
+          "option": "default",
+          "answer": true
+        },
+        {
+          "option": "make",
+          "answer": false
+        },
+        {
+          "option": "int",
+          "answer": false
+        },
+        {
+          "option": "type",
+          "answer": true
+        },
+        {
+          "option": "panic",
+          "answer": false
+        },
+        {
+          "option": "error",
+          "answer": false
+        },
+        {
+          "option": "struct",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33F05NAFJJVJ8CE769Q",
       "type": "order",
-      "question": "SemVer: order by increasing precedence.",
+      "question": "Rank these Python 3 operators by precedence (1 = binds most tightly).",
       "answerType": "number",
       "items": [
         {
-          "option": "1.0.0-beta",
-          "answer": 5
+          "option": "or",
+          "answer": 10
         },
         {
-          "option": "1.0.0-beta.2",
-          "answer": 6
-        },
-        {
-          "option": "1.0.0-rc.1",
-          "answer": 8
-        },
-        {
-          "option": "1.0.0-alpha.beta",
-          "answer": 4
-        },
-        {
-          "option": "1.0.0-alpha",
-          "answer": 2
-        },
-        {
-          "option": "1.0.0-beta.11",
-          "answer": 7
-        },
-        {
-          "option": "1.0.0-alpha.1",
-          "answer": 3
-        },
-        {
-          "option": "1.0.0",
-          "answer": 9
-        },
-        {
-          "option": "0.9.9",
+          "option": "**",
           "answer": 1
         },
         {
-          "option": "1.0.1",
-          "answer": 10
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZE2XS1MXRPHDDNRTE",
-      "type": "choice",
-      "question": "Which testing technique is described?",
-      "choices": [
-        "Unit",
-        "Integration",
-        "End-to-end",
-        "Load",
-        "Mutation"
-      ],
-      "items": [
-        {
-          "option": "Delete statements to see if tests fail",
-          "answer": "Mutation"
+          "option": "&",
+          "answer": 5
         },
         {
-          "option": "Service plus real queue",
-          "answer": "Integration"
+          "option": "*",
+          "answer": 2
         },
         {
-          "option": "500 concurrent users",
-          "answer": "Load"
+          "option": "and",
+          "answer": 9
         },
         {
-          "option": "Full checkout via browser",
-          "answer": "End-to-end"
+          "option": "+ (addition)",
+          "answer": 3
         },
         {
-          "option": "One method with all dependencies mocked",
-          "answer": "Unit"
+          "option": "not",
+          "answer": 8
         },
         {
-          "option": "Sustained 1,000 requests/s",
-          "answer": "Load"
+          "option": "^",
+          "answer": 6
         },
         {
-          "option": "Pure function in isolation",
-          "answer": "Unit"
+          "option": "==",
+          "answer": 7
         },
         {
-          "option": "Repository with real database",
-          "answer": "Integration"
-        },
-        {
-          "option": "Whole signup flow on deployed stack",
-          "answer": "End-to-end"
-        },
-        {
-          "option": "Change operators to test suite strength",
-          "answer": "Mutation"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZTSHRGXZ8ZG837G7F",
-      "type": "open",
-      "question": "Expand the software engineering acronym in English.",
-      "items": [
-        {
-          "option": "TDD",
-          "answer": "Test-Driven Development"
-        },
-        {
-          "option": "ADR",
-          "answer": "Architecture Decision Record"
-        },
-        {
-          "option": "BDD",
-          "answer": "Behavior-Driven Development"
-        },
-        {
-          "option": "RFC",
-          "answer": "Request for Comments"
-        },
-        {
-          "option": "DDD",
-          "answer": "Domain-Driven Design"
-        },
-        {
-          "option": "CI",
-          "answer": "Continuous Integration"
-        },
-        {
-          "option": "PR (GitHub)",
-          "answer": "Pull Request"
-        },
-        {
-          "option": "DRY",
-          "answer": "Don’t Repeat Yourself"
-        },
-        {
-          "option": "IaC",
-          "answer": "Infrastructure as Code"
-        },
-        {
-          "option": "YAGNI",
-          "answer": "You Aren’t Gonna Need It"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZV25J8W036S9GKY2Z",
-      "type": "choice",
-      "question": "Which SOLID principle fits this advice?",
-      "choices": [
-        "S",
-        "O",
-        "L",
-        "I",
-        "D"
-      ],
-      "items": [
-        {
-          "option": "High-level policy independent of details",
-          "answer": "D"
-        },
-        {
-          "option": "One reason to change",
-          "answer": "S"
-        },
-        {
-          "option": "Split oversized interfaces by client",
-          "answer": "I"
-        },
-        {
-          "option": "Keep subtype contracts compatible",
-          "answer": "L"
-        },
-        {
-          "option": "Extend without modifying",
-          "answer": "O"
-        },
-        {
-          "option": "Avoid forcing unused methods",
-          "answer": "I"
-        },
-        {
-          "option": "Open for extension",
-          "answer": "O"
-        },
-        {
-          "option": "Subtypes must substitute base types",
-          "answer": "L"
-        },
-        {
-          "option": "Separate unrelated responsibilities",
-          "answer": "S"
-        },
-        {
-          "option": "Depend on abstractions",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZVWYXNVE69PAMKS5F",
-      "type": "choice",
-      "question": "Which design pattern matches?",
-      "choices": [
-        "Adapter",
-        "Observer",
-        "Strategy",
-        "Decorator",
-        "Singleton"
-      ],
-      "items": [
-        {
-          "option": "Layer optional behavior with wrappers",
-          "answer": "Decorator"
-        },
-        {
-          "option": "Wrap object to add behavior",
-          "answer": "Decorator"
-        },
-        {
-          "option": "Broadcast state changes to listeners",
-          "answer": "Observer"
-        },
-        {
-          "option": "Translate legacy API for client",
-          "answer": "Adapter"
-        },
-        {
-          "option": "Convert incompatible interface",
-          "answer": "Adapter"
-        },
-        {
-          "option": "Enforce one instance",
-          "answer": "Singleton"
-        },
-        {
-          "option": "Swap algorithm at runtime",
-          "answer": "Strategy"
-        },
-        {
-          "option": "Inject interchangeable sorting policies",
-          "answer": "Strategy"
-        },
-        {
-          "option": "Notify subscribers",
-          "answer": "Observer"
-        },
-        {
-          "option": "Single globally accessible instance",
-          "answer": "Singleton"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZG8FTKZ1RYFSEYSWN",
-      "type": "choice",
-      "question": "Asymptotic time under standard textbook assumptions?",
-      "choices": [
-        "Θ(1)",
-        "Θ(log n)",
-        "Θ(n)",
-        "Θ(n log n)",
-        "Θ(n²)"
-      ],
-      "items": [
-        {
-          "option": "Unsorted scan worst case",
-          "answer": "Θ(n)"
-        },
-        {
-          "option": "Heapsort worst case",
-          "answer": "Θ(n log n)"
-        },
-        {
-          "option": "Binary search worst case",
-          "answer": "Θ(log n)"
-        },
-        {
-          "option": "Visit every ordered pair",
-          "answer": "Θ(n²)"
-        },
-        {
-          "option": "Linked stack pop",
-          "answer": "Θ(1)"
-        },
-        {
-          "option": "Balanced BST lookup worst case",
-          "answer": "Θ(log n)"
-        },
-        {
-          "option": "Sum n numbers",
-          "answer": "Θ(n)"
-        },
-        {
-          "option": "Bubble sort worst case",
-          "answer": "Θ(n²)"
-        },
-        {
-          "option": "Merge sort worst case",
-          "answer": "Θ(n log n)"
-        },
-        {
-          "option": "Array index",
-          "answer": "Θ(1)"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZAM37DEVWG5DVY25J",
-      "type": "open",
-      "question": "Which CI system uses this default configuration file?",
-      "items": [
-        {
-          "option": "azure-pipelines.yml",
-          "answer": "Azure Pipelines"
-        },
-        {
-          "option": "Jenkinsfile",
-          "answer": "Jenkins"
-        },
-        {
-          "option": ".travis.yml",
-          "answer": "Travis CI"
-        },
-        {
-          "option": ".gitlab-ci.yml",
-          "answer": "GitLab CI"
-        },
-        {
-          "option": ".github/workflows/test.yml",
-          "answer": "GitHub Actions"
-        },
-        {
-          "option": "bitbucket-pipelines.yml",
-          "answer": "Bitbucket Pipelines"
-        },
-        {
-          "option": ".circleci/config.yml",
-          "answer": "CircleCI"
-        },
-        {
-          "option": "appveyor.yml",
-          "answer": "AppVeyor"
-        },
-        {
-          "option": ".buildkite/pipeline.yml",
-          "answer": "Buildkite"
-        },
-        {
-          "option": ".drone.yml",
-          "answer": "Drone"
+          "option": "<<",
+          "answer": 4
         }
       ]
     },
@@ -1545,6 +420,772 @@
       ]
     },
     {
+      "id": "01MA88M31ZE2XS1MXRPHDDNRTE",
+      "type": "open",
+      "question": "What kind of software testing is this?",
+      "items": [
+        {
+          "option": "Make sure a fix hasn’t broken existing features",
+          "answer": "Regression"
+        },
+        {
+          "option": "Follow an order from cart to delivery confirmation",
+          "answer": "End-to-end"
+        },
+        {
+          "option": "Change + to − to see if the suite catches it",
+          "answer": "Mutation"
+        },
+        {
+          "option": "Watch real users try to find the save button",
+          "answer": "Usability"
+        },
+        {
+          "option": "Keep a normal workload running for a week",
+          "answer": "Endurance"
+        },
+        {
+          "option": "Bombard a parser with random malformed files",
+          "answer": "Fuzzing"
+        },
+        {
+          "option": "Learn, design and run tests at the same time",
+          "answer": "Exploratory"
+        },
+        {
+          "option": "Push past capacity to find the breaking point",
+          "answer": "Stress"
+        },
+        {
+          "option": "Check the handoff between two real modules",
+          "answer": "Integration"
+        },
+        {
+          "option": "Check one function with all dependencies mocked",
+          "answer": "Unit"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GN24CT1PQN9H6NE3B",
+      "type": "truth",
+      "question": "Is this a valid version string under SemVer 2.0, exactly as written?",
+      "items": [
+        {
+          "option": "4.5.6+linux-x64",
+          "answer": true
+        },
+        {
+          "option": "0.0.0",
+          "answer": true
+        },
+        {
+          "option": "v1.2.3",
+          "answer": false
+        },
+        {
+          "option": "1.0.0+build.01",
+          "answer": true
+        },
+        {
+          "option": "2.3",
+          "answer": false
+        },
+        {
+          "option": "1.0.0-x.y+7",
+          "answer": true
+        },
+        {
+          "option": "3.0.0-beta-2",
+          "answer": true
+        },
+        {
+          "option": "1.0.0-rc.01",
+          "answer": false
+        },
+        {
+          "option": "1.02.3",
+          "answer": false
+        },
+        {
+          "option": "2.0.0-0",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G0MRW2997D2P81193",
+      "type": "open",
+      "question": "A tour of Rust: what’s the name of each of these?",
+      "items": [
+        {
+          "option": "The tool that manages Rust toolchains",
+          "answer": "rustup"
+        },
+        {
+          "option": "The unofficial crab mascot’s name",
+          "answer": "Ferris"
+        },
+        {
+          "option": "The file that lists a package’s dependencies",
+          "answer": "Cargo.toml"
+        },
+        {
+          "option": "Keyword that lets you reassign a variable",
+          "answer": "mut"
+        },
+        {
+          "option": "Keyword that selects an arm by pattern",
+          "answer": "match"
+        },
+        {
+          "option": "The compiler executable",
+          "answer": "rustc"
+        },
+        {
+          "option": "The enum with Some and None variants",
+          "answer": "Option"
+        },
+        {
+          "option": "The macro that prints a line to standard output",
+          "answer": "println!"
+        },
+        {
+          "option": "The trait that runs cleanup code at scope exit",
+          "answer": "Drop"
+        },
+        {
+          "option": "The official package manager",
+          "answer": "Cargo"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G8N6W9P2WMR6VTPF5",
+      "type": "truth",
+      "question": "With only /out/ and *.tmp in the root .gitignore, would Git ignore this untracked file?",
+      "items": [
+        {
+          "option": "work.tmp/readme.md",
+          "answer": true
+        },
+        {
+          "option": "cache/data.tmp",
+          "answer": true
+        },
+        {
+          "option": "tmp/config",
+          "answer": false
+        },
+        {
+          "option": "logs/old.tmp.gz",
+          "answer": false
+        },
+        {
+          "option": "out/report.txt",
+          "answer": true
+        },
+        {
+          "option": "out/lib/main.c",
+          "answer": true
+        },
+        {
+          "option": "src/.tmp",
+          "answer": true
+        },
+        {
+          "option": "out.txt",
+          "answer": false
+        },
+        {
+          "option": "notes.tmp",
+          "answer": true
+        },
+        {
+          "option": "src/out/report.txt",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYE0JMMCA2TVH5Y4NC",
+      "type": "open",
+      "question": "Which Python 3 exception explains this failure? Give its class name.",
+      "items": [
+        {
+          "option": "I ask int() to convert the word “five”",
+          "answer": "ValueError"
+        },
+        {
+          "option": "My function exceeds the recursion limit",
+          "answer": "RecursionError"
+        },
+        {
+          "option": "I decode the byte 0xFF as strict UTF-8",
+          "answer": "UnicodeDecodeError"
+        },
+        {
+          "option": "I call append on a tuple",
+          "answer": "AttributeError"
+        },
+        {
+          "option": "I divide an integer by zero",
+          "answer": "ZeroDivisionError"
+        },
+        {
+          "option": "I read a missing dict key with brackets",
+          "answer": "KeyError"
+        },
+        {
+          "option": "A list has three items and I read item [3]",
+          "answer": "IndexError"
+        },
+        {
+          "option": "I use a global name that was never defined",
+          "answer": "NameError"
+        },
+        {
+          "option": "I call a string as if it were a function",
+          "answer": "TypeError"
+        },
+        {
+          "option": "I open a nonexistent file for reading",
+          "answer": "FileNotFoundError"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G6ABS8SMFC1NCWS6N",
+      "type": "choice",
+      "question": "Which language uses this syntax: Go, Python 3 or Rust?",
+      "choices": [
+        "Go",
+        "Python 3",
+        "Rust"
+      ],
+      "items": [
+        {
+          "option": "func main() {}",
+          "answer": "Go"
+        },
+        {
+          "option": "ch := make(chan int)",
+          "answer": "Go"
+        },
+        {
+          "option": "if let Some(x) = item {}",
+          "answer": "Rust"
+        },
+        {
+          "option": "[x*x for x in xs]",
+          "answer": "Python 3"
+        },
+        {
+          "option": "defer file.Close()",
+          "answer": "Go"
+        },
+        {
+          "option": "with open(path) as f:",
+          "answer": "Python 3"
+        },
+        {
+          "option": "pub struct Point { x: i32 }",
+          "answer": "Rust"
+        },
+        {
+          "option": "from math import pi",
+          "answer": "Python 3"
+        },
+        {
+          "option": "for i := range jobs {}",
+          "answer": "Go"
+        },
+        {
+          "option": "let mut score = 0;",
+          "answer": "Rust"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXS4SMBD7VPTSDZ105",
+      "type": "open",
+      "question": "Which Go standard library package provides this symbol? Give its import path.",
+      "items": [
+        {
+          "option": "Sprintf(\"%d\", n)",
+          "answer": "fmt"
+        },
+        {
+          "option": "Getwd()",
+          "answer": "os"
+        },
+        {
+          "option": "Is(err, target)",
+          "answer": "errors"
+        },
+        {
+          "option": "Background()",
+          "answer": "context"
+        },
+        {
+          "option": "MarshalIndent(v, \"\", \"  \") → JSON",
+          "answer": "encoding/json"
+        },
+        {
+          "option": "MustCompile(`^ab+$`)",
+          "answer": "regexp"
+        },
+        {
+          "option": "NewReader(s) (s is a string)",
+          "answer": "strings"
+        },
+        {
+          "option": "WaitGroup{}",
+          "answer": "sync"
+        },
+        {
+          "option": "Atoi(\"42\")",
+          "answer": "strconv"
+        },
+        {
+          "option": "Now().Unix()",
+          "answer": "time"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G5SSWEWDB533HTSH0",
+      "type": "truth",
+      "question": "In standard C11, is this statement about sizeof true?",
+      "items": [
+        {
+          "option": "sizeof(int) is always 4",
+          "answer": false
+        },
+        {
+          "option": "sizeof is a library function",
+          "answer": false
+        },
+        {
+          "option": "sizeof(float) must equal sizeof(int)",
+          "answer": false
+        },
+        {
+          "option": "The result has type size_t",
+          "answer": true
+        },
+        {
+          "option": "For char a[5], sizeof a is 5 in its declaring block",
+          "answer": true
+        },
+        {
+          "option": "sizeof(\"hi\") includes the final null byte",
+          "answer": true
+        },
+        {
+          "option": "For int i = 0, sizeof(i++) increments i",
+          "answer": false
+        },
+        {
+          "option": "sizeof(char) is always 1",
+          "answer": true
+        },
+        {
+          "option": "sizeof(void) is valid",
+          "answer": false
+        },
+        {
+          "option": "Struct padding counts toward the size",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZRNKDE2ZYV2KADCYP",
+      "type": "order",
+      "question": "Rank these SemVer 2.0 versions by precedence (1 = lowest).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "2.0.0-rc.1",
+          "answer": 7
+        },
+        {
+          "option": "2.0.0-alpha.10",
+          "answer": 5
+        },
+        {
+          "option": "1.12.0",
+          "answer": 1
+        },
+        {
+          "option": "2.0.0",
+          "answer": 8
+        },
+        {
+          "option": "2.0.1-beta",
+          "answer": 9
+        },
+        {
+          "option": "2.0.0-alpha.x",
+          "answer": 6
+        },
+        {
+          "option": "2.0.0-alpha.2",
+          "answer": 4
+        },
+        {
+          "option": "2.0.0-1",
+          "answer": 2
+        },
+        {
+          "option": "2.0.0-alpha",
+          "answer": 3
+        },
+        {
+          "option": "2.1.0",
+          "answer": 10
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZTSHRGXZ8ZG837G7F",
+      "type": "open",
+      "question": "Which English word is missing from this software acronym’s expansion?",
+      "items": [
+        {
+          "option": "IDE: Integrated Development …",
+          "answer": "Environment"
+        },
+        {
+          "option": "OOP: …-Oriented Programming",
+          "answer": "Object"
+        },
+        {
+          "option": "API: Application Programming …",
+          "answer": "Interface"
+        },
+        {
+          "option": "CI: Continuous …",
+          "answer": "Integration"
+        },
+        {
+          "option": "DRY: Don’t … Yourself",
+          "answer": "Repeat"
+        },
+        {
+          "option": "POC: Proof of …",
+          "answer": "Concept"
+        },
+        {
+          "option": "YAGNI: You Aren’t … Need It",
+          "answer": "Gonna"
+        },
+        {
+          "option": "REPL: Read–Eval–… Loop",
+          "answer": "Print"
+        },
+        {
+          "option": "TDD: Test-… Development",
+          "answer": "Driven"
+        },
+        {
+          "option": "SDK: Software Development …",
+          "answer": "Kit"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYVN5TP1MZD6BGVKJD",
+      "type": "number",
+      "question": "In Python 3, how many items does the for loop visit? No early exits.",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "for x in range(10, 0, -3):",
+          "answer": 4
+        },
+        {
+          "option": "for x in [[], [1, 2]]:",
+          "answer": 2
+        },
+        {
+          "option": "for x in range(1, 16, 2):",
+          "answer": 8
+        },
+        {
+          "option": "for x in range(5, 2):",
+          "answer": 0
+        },
+        {
+          "option": "for x in \"banana\":",
+          "answer": 6
+        },
+        {
+          "option": "for x in b\"abc\" * 3:",
+          "answer": 9
+        },
+        {
+          "option": "for x in set(\"banana\"):",
+          "answer": 3
+        },
+        {
+          "option": "for x in \"a,,b,c,\".split(\",\"):",
+          "answer": 5
+        },
+        {
+          "option": "for x in zip(\"abc\", \"x\"):",
+          "answer": 1
+        },
+        {
+          "option": "for x in \"🐍\".encode(\"utf-8\"):",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31YDV3H3093M3C7BKS4",
+      "type": "truth",
+      "question": "Does Git 2.51 ship with this command? Assume no aliases or add-ons.",
+      "items": [
+        {
+          "option": "git clean",
+          "answer": true
+        },
+        {
+          "option": "git switch",
+          "answer": true
+        },
+        {
+          "option": "git restore",
+          "answer": true
+        },
+        {
+          "option": "git unstage",
+          "answer": false
+        },
+        {
+          "option": "git undo",
+          "answer": false
+        },
+        {
+          "option": "git move",
+          "answer": false
+        },
+        {
+          "option": "git squash",
+          "answer": false
+        },
+        {
+          "option": "git cherry",
+          "answer": true
+        },
+        {
+          "option": "git amend",
+          "answer": false
+        },
+        {
+          "option": "git stage",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZVWYXNVE69PAMKS5F",
+      "type": "open",
+      "question": "Which Gang of Four design pattern solves this problem? Give its English name.",
+      "items": [
+        {
+          "option": "Swap route algorithms without changing the planner",
+          "answer": "Strategy"
+        },
+        {
+          "option": "Make an old printer fit a new interface",
+          "answer": "Adapter"
+        },
+        {
+          "option": "Create objects by cloning a sample",
+          "answer": "Prototype"
+        },
+        {
+          "option": "Save private state for later without exposing it",
+          "answer": "Memento"
+        },
+        {
+          "option": "Treat a folder and a file alike in a tree",
+          "answer": "Composite"
+        },
+        {
+          "option": "Give everyone access to one guaranteed instance",
+          "answer": "Singleton"
+        },
+        {
+          "option": "Offer a simple front door to a complex subsystem",
+          "answer": "Facade"
+        },
+        {
+          "option": "Notify all subscribers when a price changes",
+          "answer": "Observer"
+        },
+        {
+          "option": "Stack optional wrappers to add features to a stream",
+          "answer": "Decorator"
+        },
+        {
+          "option": "Turn each edit into a request object for undo",
+          "answer": "Command"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZV25J8W036S9GKY2Z",
+      "type": "choice",
+      "question": "Which letter of SOLID best matches this design advice?",
+      "choices": [
+        "S",
+        "O",
+        "L",
+        "I",
+        "D"
+      ],
+      "items": [
+        {
+          "option": "Add a file format via a plug-in, no core edits",
+          "answer": "O"
+        },
+        {
+          "option": "Don’t make a basic printer implement scan()",
+          "answer": "I"
+        },
+        {
+          "option": "Give read-only clients a contract without writes",
+          "answer": "I"
+        },
+        {
+          "option": "Support new discounts without editing the checkout",
+          "answer": "O"
+        },
+        {
+          "option": "Separate payroll rules from payslip layout",
+          "answer": "S"
+        },
+        {
+          "option": "Keep logging out of the invoice calculator",
+          "answer": "S"
+        },
+        {
+          "option": "Let the caller define the interface its driver uses",
+          "answer": "D"
+        },
+        {
+          "option": "A subclass must keep its parent’s guarantees",
+          "answer": "L"
+        },
+        {
+          "option": "A subtype must not demand stricter inputs",
+          "answer": "L"
+        },
+        {
+          "option": "Have business rules depend on a storage abstraction",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY1QER84EMCMXQ50SP",
+      "type": "open",
+      "question": "In Python 3.12, which standard module belongs in the blank after from?",
+      "items": [
+        {
+          "option": "from … import gcd, isqrt",
+          "answer": "math"
+        },
+        {
+          "option": "from … import StringIO, BytesIO",
+          "answer": "io"
+        },
+        {
+          "option": "from … import choice, shuffle",
+          "answer": "random"
+        },
+        {
+          "option": "from … import lru_cache, partial",
+          "answer": "functools"
+        },
+        {
+          "option": "from … import Path, PurePath",
+          "answer": "pathlib"
+        },
+        {
+          "option": "from … import mean, median",
+          "answer": "statistics"
+        },
+        {
+          "option": "from … import ArgumentParser",
+          "answer": "argparse"
+        },
+        {
+          "option": "from … import compile, findall",
+          "answer": "re"
+        },
+        {
+          "option": "from … import permutations, product",
+          "answer": "itertools"
+        },
+        {
+          "option": "from … import deque, Counter",
+          "answer": "collections"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXEJR284N8S8VHHXZH",
+      "type": "truth",
+      "question": "In Go, c is a nil chan int. Is this claim true?",
+      "items": [
+        {
+          "option": "A select waiting only to send on c blocks",
+          "answer": true
+        },
+        {
+          "option": "Reading from c immediately yields zero",
+          "answer": false
+        },
+        {
+          "option": "A select with only <-c and default runs default",
+          "answer": true
+        },
+        {
+          "option": "Closing c causes a panic",
+          "answer": true
+        },
+        {
+          "option": "A range loop over c ends immediately",
+          "answer": false
+        },
+        {
+          "option": "A select can skip c and choose a ready channel",
+          "answer": true
+        },
+        {
+          "option": "A two-value receive immediately reports ok=false",
+          "answer": false
+        },
+        {
+          "option": "len(c) returns zero",
+          "answer": true
+        },
+        {
+          "option": "Sending to c blocks the sender",
+          "answer": true
+        },
+        {
+          "option": "cap(c) causes a panic",
+          "answer": false
+        }
+      ]
+    },
+    {
       "id": "01MA88M3R5DGGWQWM4G29NSVPE",
       "type": "open",
       "question": "Logos: identify the development tool.",
@@ -1620,6 +1261,337 @@
             "alt": "Connected workflow nodes"
           },
           "answer": "GitHub Actions"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GS6HR38VPXFXB25D6",
+      "type": "open",
+      "question": "Inside Git: what name does Git give this object, file or reference?",
+      "items": [
+        {
+          "option": "File that declares submodule paths and URLs",
+          "answer": ".gitmodules"
+        },
+        {
+          "option": "Default repository settings file inside .git",
+          "answer": "config"
+        },
+        {
+          "option": "Root file for sharing ignore rules with the team",
+          "answer": ".gitignore"
+        },
+        {
+          "option": "Object listing names, modes and child objects",
+          "answer": "tree"
+        },
+        {
+          "option": "Object linking a snapshot to its parents and author",
+          "answer": "commit"
+        },
+        {
+          "option": "Reference normally pointing to the current branch",
+          "answer": "HEAD"
+        },
+        {
+          "option": "File listing the refs just fetched",
+          "answer": "FETCH_HEAD"
+        },
+        {
+          "option": "File listing other heads in an ongoing merge",
+          "answer": "MERGE_HEAD"
+        },
+        {
+          "option": "Staging file in .git, by default",
+          "answer": "index"
+        },
+        {
+          "option": "Object containing raw file data without a filename",
+          "answer": "blob"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZG8FTKZ1RYFSEYSWN",
+      "type": "order",
+      "question": "Rank these operation counts by growth as n tends to infinity (1 = slowest growth).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "√n",
+          "answer": 4
+        },
+        {
+          "option": "n!",
+          "answer": 10
+        },
+        {
+          "option": "2ⁿ",
+          "answer": 9
+        },
+        {
+          "option": "n³",
+          "answer": 8
+        },
+        {
+          "option": "n²",
+          "answer": 7
+        },
+        {
+          "option": "n log₂ n",
+          "answer": 6
+        },
+        {
+          "option": "(log₂ n)²",
+          "answer": 3
+        },
+        {
+          "option": "42",
+          "answer": 1
+        },
+        {
+          "option": "n",
+          "answer": 5
+        },
+        {
+          "option": "log₂ n",
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GST09A3201ZBH9T9A",
+      "type": "open",
+      "question": "Name the refactoring in English, using Martin Fowler’s catalog.",
+      "items": [
+        {
+          "option": "Split one class into two by moving out a role",
+          "answer": "Extract Class"
+        },
+        {
+          "option": "Move identical sibling methods to the parent",
+          "answer": "Pull Up Method"
+        },
+        {
+          "option": "Replace a boolean switch with two explicit methods",
+          "answer": "Remove Flag Argument"
+        },
+        {
+          "option": "Give a complex expression a named local variable",
+          "answer": "Extract Variable"
+        },
+        {
+          "option": "Change a local name from d to daysElapsed",
+          "answer": "Rename Variable"
+        },
+        {
+          "option": "Replace calls with the function’s body",
+          "answer": "Inline Function"
+        },
+        {
+          "option": "Move a field from a parent to just one subclass",
+          "answer": "Push Down Field"
+        },
+        {
+          "option": "Bundle several arguments into a single new object",
+          "answer": "Introduce Parameter Object"
+        },
+        {
+          "option": "Turn a block of statements into a new function",
+          "answer": "Extract Function"
+        },
+        {
+          "option": "Delete unreachable statements",
+          "answer": "Remove Dead Code"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GXAYQ017XH4J02DSY",
+      "type": "truth",
+      "question": "Is this true of arrays in Java 21?",
+      "items": [
+        {
+          "option": "Cloning an int[][] shares its row arrays",
+          "answer": true
+        },
+        {
+          "option": "Array length is fixed at creation",
+          "answer": true
+        },
+        {
+          "option": "The first element has index 1",
+          "answer": false
+        },
+        {
+          "option": "Rows in an int[][] can have different lengths",
+          "answer": true
+        },
+        {
+          "option": "A negative index counts from the end",
+          "answer": false
+        },
+        {
+          "option": "An int[] can be assigned to an Object variable",
+          "answer": true
+        },
+        {
+          "option": "An array can have length zero",
+          "answer": true
+        },
+        {
+          "option": "An array is an object",
+          "answer": true
+        },
+        {
+          "option": "You read its size with length()",
+          "answer": false
+        },
+        {
+          "option": "A new int[4] starts with four zeros",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZX1H79HBSQ9XZXMTZX",
+      "type": "open",
+      "question": "Which Go command completes the line? Supply just the missing word.",
+      "items": [
+        {
+          "option": "go … init ./lib ./app — link local projects",
+          "answer": "work"
+        },
+        {
+          "option": "go … -m all — show all modules in the build",
+          "answer": "list"
+        },
+        {
+          "option": "go … fmt.Printf — show signature and usage",
+          "answer": "doc"
+        },
+        {
+          "option": "go … -o app ./cmd/app — produce a binary",
+          "answer": "build"
+        },
+        {
+          "option": "go … ./cmd/app — compile and launch",
+          "answer": "run"
+        },
+        {
+          "option": "go … -cover ./... — measure code coverage",
+          "answer": "test"
+        },
+        {
+          "option": "go … tidy — remove unused requirements",
+          "answer": "mod"
+        },
+        {
+          "option": "go … ./... — flag suspicious Printf calls",
+          "answer": "vet"
+        },
+        {
+          "option": "go … -cache — clear the build cache",
+          "answer": "clean"
+        },
+        {
+          "option": "go … GOROOT — print the toolchain root",
+          "answer": "env"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G7DS8QPB3WWTT0VR0",
+      "type": "number",
+      "question": "Git: ten commits in a line, HEAD at the tip. How many commits does git rev-list count here?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "--count HEAD",
+          "answer": 10
+        },
+        {
+          "option": "--count HEAD~5..HEAD",
+          "answer": 5
+        },
+        {
+          "option": "--count --max-count=4 HEAD",
+          "answer": 4
+        },
+        {
+          "option": "--count --skip=3 HEAD",
+          "answer": 7
+        },
+        {
+          "option": "--count HEAD~3...HEAD",
+          "answer": 3
+        },
+        {
+          "option": "--count HEAD^",
+          "answer": 9
+        },
+        {
+          "option": "--count HEAD~8..HEAD~2",
+          "answer": 6
+        },
+        {
+          "option": "--count HEAD..HEAD~3",
+          "answer": 0
+        },
+        {
+          "option": "--count HEAD~2",
+          "answer": 8
+        },
+        {
+          "option": "--count HEAD~9",
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GDWNXF6B6DR4XZ34J",
+      "type": "open",
+      "question": "Which programming language do these two file extensions have in common?",
+      "items": [
+        {
+          "option": ".fs + .fsx",
+          "answer": "F#"
+        },
+        {
+          "option": ".hs + .hs-boot",
+          "answer": "Haskell"
+        },
+        {
+          "option": ".py + .pyi",
+          "answer": "Python"
+        },
+        {
+          "option": ".rb + .gemspec",
+          "answer": "Ruby"
+        },
+        {
+          "option": ".erl + .hrl",
+          "answer": "Erlang"
+        },
+        {
+          "option": ".kt + .kts",
+          "answer": "Kotlin"
+        },
+        {
+          "option": ".rs + .rs.in",
+          "answer": "Rust"
+        },
+        {
+          "option": ".clj + .cljc",
+          "answer": "Clojure"
+        },
+        {
+          "option": ".ex + .exs",
+          "answer": "Elixir"
+        },
+        {
+          "option": ".ml + .mli",
+          "answer": "OCaml"
         }
       ]
     }

@@ -6,864 +6,198 @@
   },
   "questions": [
     {
-      "id": "01MA88M2ZY3DGDAGX9VCKXKDCJ",
-      "type": "number",
-      "question": "Raft: minimum majority votes in a cluster of N voters?",
-      "answerType": "number",
+      "id": "01MADVPCV2SWDYJP60ABJJW9EH",
+      "type": "open",
+      "question": "What does Apache Kafka call it?",
       "items": [
         {
-          "option": "9",
-          "answer": 5
+          "option": "Server that stores partitions",
+          "answer": "Broker"
         },
         {
-          "option": "10",
-          "answer": 6
+          "option": "Cleanup that keeps the latest value per key",
+          "answer": "Log compaction"
         },
         {
-          "option": "5",
-          "answer": 3
+          "option": "Replica that handles writes",
+          "answer": "Leader"
         },
         {
-          "option": "4",
-          "answer": 3
+          "option": "Ordered subdivision of a topic",
+          "answer": "Partition"
         },
         {
-          "option": "6",
-          "answer": 4
+          "option": "Named stream that clients subscribe to",
+          "answer": "Topic"
         },
         {
-          "option": "7",
-          "answer": 4
+          "option": "Team of readers sharing partition assignments",
+          "answer": "Consumer group"
         },
         {
-          "option": "8",
-          "answer": 5
+          "option": "Position of a record within a partition",
+          "answer": "Offset"
         },
         {
-          "option": "3",
-          "answer": 2
+          "option": "Redistribution of partitions among readers",
+          "answer": "Rebalance"
         },
         {
-          "option": "1",
-          "answer": 1
+          "option": "Client that publishes records",
+          "answer": "Producer"
         },
         {
-          "option": "2",
-          "answer": 2
+          "option": "Built-in framework for source and sink connectors",
+          "answer": "Kafka Connect"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYMB1NVTVQTYV00ZDE",
-      "type": "number",
-      "question": "Raft: N voters. Max failures retaining majority?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "5",
-          "answer": 2
-        },
-        {
-          "option": "13",
-          "answer": 6
-        },
-        {
-          "option": "11",
-          "answer": 5
-        },
-        {
-          "option": "15",
-          "answer": 7
-        },
-        {
-          "option": "3",
-          "answer": 1
-        },
-        {
-          "option": "19",
-          "answer": 9
-        },
-        {
-          "option": "9",
-          "answer": 4
-        },
-        {
-          "option": "21",
-          "answer": 10
-        },
-        {
-          "option": "7",
-          "answer": 3
-        },
-        {
-          "option": "17",
-          "answer": 8
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYRTD4FCS4ZF9QNRAC",
-      "type": "number",
-      "question": "PBFT: minimum replicas for F Byzantine faults?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "5",
-          "answer": 16
-        },
-        {
-          "option": "10",
-          "answer": 31
-        },
-        {
-          "option": "4",
-          "answer": 13
-        },
-        {
-          "option": "8",
-          "answer": 25
-        },
-        {
-          "option": "3",
-          "answer": 10
-        },
-        {
-          "option": "9",
-          "answer": 28
-        },
-        {
-          "option": "6",
-          "answer": 19
-        },
-        {
-          "option": "7",
-          "answer": 22
-        },
-        {
-          "option": "1",
-          "answer": 4
-        },
-        {
-          "option": "2",
-          "answer": 7
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYM3ZAQA8RVNJ547YR",
+      "id": "01MADVPCV3RHRJ4RRAPYS8W854",
       "type": "truth",
-      "question": "N / R / W: must every read set intersect every write set?",
+      "question": "PostgreSQL: does 'banana' LIKE this pattern?",
       "items": [
         {
-          "option": "4 / 2 / 2",
+          "option": "'%ana_ana'",
           "answer": false
         },
         {
-          "option": "3 / 2 / 2",
-          "answer": true
-        },
-        {
-          "option": "7 / 4 / 4",
-          "answer": true
-        },
-        {
-          "option": "5 / 3 / 3",
-          "answer": true
-        },
-        {
-          "option": "5 / 1 / 3",
+          "option": "'__ana%'",
           "answer": false
         },
         {
-          "option": "3 / 3 / 1",
+          "option": "'%nan%'",
           "answer": true
         },
         {
-          "option": "3 / 1 / 2",
+          "option": "'%ana'",
+          "answer": true
+        },
+        {
+          "option": "'ban__'",
           "answer": false
         },
         {
-          "option": "4 / 3 / 2",
+          "option": "'ba%na'",
           "answer": true
         },
         {
-          "option": "5 / 2 / 3",
-          "answer": false
-        },
-        {
-          "option": "7 / 2 / 4",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYGEYT96D7DHBF4K6B",
-      "type": "truth",
-      "question": "Is this a Raft role, RPC or state variable (paper, Fig. 2)?",
-      "items": [
-        {
-          "option": "Prepare",
-          "answer": false
-        },
-        {
-          "option": "Candidate",
+          "option": "'b%n_'",
           "answer": true
         },
         {
-          "option": "Acceptor",
-          "answer": false
-        },
-        {
-          "option": "Leader",
+          "option": "'banana%'",
           "answer": true
         },
         {
-          "option": "commitIndex",
+          "option": "'%a_a_a'",
           "answer": true
         },
         {
-          "option": "AppendEntries",
+          "option": "'b_n_n_'",
           "answer": true
-        },
-        {
-          "option": "Proposer",
-          "answer": false
-        },
-        {
-          "option": "RequestVote",
-          "answer": true
-        },
-        {
-          "option": "Follower",
-          "answer": true
-        },
-        {
-          "option": "Learner",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZY7PGS6H3YBG3B9PW7",
-      "type": "choice",
-      "question": "Which CAP property does this describe?",
-      "choices": [
-        "Consistency",
-        "Availability",
-        "Partition tolerance"
-      ],
-      "items": [
-        {
-          "option": "Atomic register semantics",
-          "answer": "Consistency"
-        },
-        {
-          "option": "Reads obey completed writes",
-          "answer": "Consistency"
-        },
-        {
-          "option": "Single-copy illusion in real time",
-          "answer": "Consistency"
-        },
-        {
-          "option": "Every valid request completes successfully",
-          "answer": "Availability"
-        },
-        {
-          "option": "Operate across network splits",
-          "answer": "Partition tolerance"
-        },
-        {
-          "option": "Every nonfailed node returns a response",
-          "answer": "Availability"
-        },
-        {
-          "option": "No waiting forever on healthy nodes",
-          "answer": "Availability"
-        },
-        {
-          "option": "Handle isolated node groups",
-          "answer": "Partition tolerance"
-        },
-        {
-          "option": "Survive dropped intergroup messages",
-          "answer": "Partition tolerance"
-        },
-        {
-          "option": "Linearizability",
-          "answer": "Consistency"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZY28TC9WH0YBR5FHHF",
-      "type": "choice",
-      "question": "Vector clocks A / B: how does A relate to B?",
-      "choices": [
-        "Before",
-        "After",
-        "Concurrent",
-        "Equal"
-      ],
-      "items": [
-        {
-          "option": "(3,1)/(3,2)",
-          "answer": "Before"
-        },
-        {
-          "option": "(0,5)/(5,0)",
-          "answer": "Concurrent"
-        },
-        {
-          "option": "(1,1)/(2,3)",
-          "answer": "Before"
-        },
-        {
-          "option": "(0,0)/(0,0)",
-          "answer": "Equal"
-        },
-        {
-          "option": "(1,0)/(2,0)",
-          "answer": "Before"
-        },
-        {
-          "option": "(3,4)/(1,2)",
-          "answer": "After"
-        },
-        {
-          "option": "(4,3)/(1,6)",
-          "answer": "Concurrent"
-        },
-        {
-          "option": "(3,1)/(2,1)",
-          "answer": "After"
-        },
-        {
-          "option": "(1,2)/(2,1)",
-          "answer": "Concurrent"
-        },
-        {
-          "option": "(2,2)/(2,2)",
-          "answer": "Equal"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYZ0SV7WH20ACK34SE",
-      "type": "number",
-      "question": "Lamport clock: local / received. New value on receive?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "2 / 1",
-          "answer": 3
-        },
-        {
-          "option": "0 / 0",
-          "answer": 1
-        },
-        {
-          "option": "3 / 3",
-          "answer": 4
-        },
-        {
-          "option": "20 / 13",
-          "answer": 21
-        },
-        {
-          "option": "3 / 9",
-          "answer": 10
-        },
-        {
-          "option": "11 / 12",
-          "answer": 13
-        },
-        {
-          "option": "15 / 15",
-          "answer": 16
-        },
-        {
-          "option": "10 / 9",
-          "answer": 11
-        },
-        {
-          "option": "2 / 4",
-          "answer": 5
-        },
-        {
-          "option": "7 / 2",
-          "answer": 8
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYJBR844VYSD8RE3GV",
-      "type": "choice",
-      "question": "Which delivery guarantee matches?",
-      "choices": [
-        "At most once",
-        "At least once",
-        "Exactly once"
-      ],
-      "items": [
-        {
-          "option": "Always exactly 1",
-          "answer": "Exactly once"
-        },
-        {
-          "option": "Loss possible, duplicates excluded",
-          "answer": "At most once"
-        },
-        {
-          "option": "Never twice, possibly never",
-          "answer": "At most once"
-        },
-        {
-          "option": "Once and only once",
-          "answer": "Exactly once"
-        },
-        {
-          "option": "Retry until delivered, duplicates allowed",
-          "answer": "At least once"
-        },
-        {
-          "option": "0 or 1",
-          "answer": "At most once"
-        },
-        {
-          "option": "Best effort, no repeats",
-          "answer": "At most once"
-        },
-        {
-          "option": "No loss or duplicates",
-          "answer": "Exactly once"
-        },
-        {
-          "option": "1 or more",
-          "answer": "At least once"
-        },
-        {
-          "option": "No loss, may repeat",
-          "answer": "At least once"
         }
       ]
     },
     {
       "id": "01MA88M2ZYX2ZHKJ5DF52TWEC6",
-      "type": "choice",
-      "question": "Name the distributed architecture pattern.",
-      "choices": [
-        "Saga",
-        "Two-phase commit",
-        "Transactional outbox",
-        "Event sourcing",
-        "CQRS"
-      ],
+      "type": "open",
+      "question": "Which distributed systems pattern or protocol is at work?",
       "items": [
         {
-          "option": "Coordinator collects prepared votes",
+          "option": "A handler safely processes the same message twice",
+          "answer": "Idempotent consumer"
+        },
+        {
+          "option": "All services read and write one common database",
+          "answer": "Shared database"
+        },
+        {
+          "option": "Participants vote before a global commit decision",
           "answer": "Two-phase commit"
         },
         {
-          "option": "Chain of compensable local transactions",
-          "answer": "Saga"
-        },
-        {
-          "option": "Relay publishes committed message rows",
+          "option": "Save an event with an order for a relay to send",
           "answer": "Transactional outbox"
         },
         {
-          "option": "Rebuild state by replay",
-          "answer": "Event sourcing"
-        },
-        {
-          "option": "Store message with business row",
-          "answer": "Transactional outbox"
-        },
-        {
-          "option": "Command/query responsibility segregation",
+          "option": "Commands and queries use separate models",
           "answer": "CQRS"
         },
         {
-          "option": "Prepare then commit",
-          "answer": "Two-phase commit"
+          "option": "Each service owns a private database",
+          "answer": "Database per service"
         },
         {
-          "option": "Separate read and write models",
-          "answer": "CQRS"
+          "option": "Tail the database log to publish committed changes",
+          "answer": "Transaction log tailing"
         },
         {
-          "option": "Compensating actions",
+          "option": "Booking fails; earlier local transactions are offset",
           "answer": "Saga"
         },
         {
-          "option": "Events are source of truth",
+          "option": "Replay a ledger of changes to rebuild an account",
           "answer": "Event sourcing"
+        },
+        {
+          "option": "A publisher checks a message table periodically",
+          "answer": "Polling publisher"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYZF4VZ6HE9A7FMHZ7",
-      "type": "choice",
-      "question": "Which cache eviction policy picks this victim?",
-      "choices": [
-        "LRU",
-        "LFU",
-        "FIFO",
-        "MRU",
-        "Random"
-      ],
-      "items": [
-        {
-          "option": "Lowest use count",
-          "answer": "LFU"
-        },
-        {
-          "option": "Most recent access",
-          "answer": "MRU"
-        },
-        {
-          "option": "Uniform lottery",
-          "answer": "Random"
-        },
-        {
-          "option": "Just touched",
-          "answer": "MRU"
-        },
-        {
-          "option": "Earliest insertion",
-          "answer": "FIFO"
-        },
-        {
-          "option": "Pick by dice roll",
-          "answer": "Random"
-        },
-        {
-          "option": "Fewest hits",
-          "answer": "LFU"
-        },
-        {
-          "option": "Oldest last access",
-          "answer": "LRU"
-        },
-        {
-          "option": "Unused longest",
-          "answer": "LRU"
-        },
-        {
-          "option": "First enqueued",
-          "answer": "FIFO"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ76K8B0ZWT6CRKRKY",
-      "type": "choice",
-      "question": "Which caching strategy matches this behavior?",
-      "choices": [
-        "Cache-aside",
-        "Read-through",
-        "Write-through",
-        "Write-back",
-        "Write-around"
-      ],
-      "items": [
-        {
-          "option": "Write directly to DB, skip cache",
-          "answer": "Write-around"
-        },
-        {
-          "option": "Wait for store before cache write ACK",
-          "answer": "Write-through"
-        },
-        {
-          "option": "App loads on miss",
-          "answer": "Cache-aside"
-        },
-        {
-          "option": "Cache loads on miss",
-          "answer": "Read-through"
-        },
-        {
-          "option": "Bypass cache on write",
-          "answer": "Write-around"
-        },
-        {
-          "option": "Cache transparently fetches data",
-          "answer": "Read-through"
-        },
-        {
-          "option": "Acknowledge before persistence",
-          "answer": "Write-back"
-        },
-        {
-          "option": "Sync write via cache to DB",
-          "answer": "Write-through"
-        },
-        {
-          "option": "Flush dirty entries later",
-          "answer": "Write-back"
-        },
-        {
-          "option": "App populates after DB read",
-          "answer": "Cache-aside"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ3BD60WMZ200XCHFZ",
-      "type": "choice",
-      "question": "Which load balancing algorithm?",
-      "choices": [
-        "Round robin",
-        "Least connections",
-        "Consistent hashing",
-        "Random",
-        "Weighted round robin"
-      ],
-      "items": [
-        {
-          "option": "First node clockwise on ring",
-          "answer": "Consistent hashing"
-        },
-        {
-          "option": "A A B A A B",
-          "answer": "Weighted round robin"
-        },
-        {
-          "option": "Uniform coin toss",
-          "answer": "Random"
-        },
-        {
-          "option": "Roll a die per request",
-          "answer": "Random"
-        },
-        {
-          "option": "Map key to virtual ring",
-          "answer": "Consistent hashing"
-        },
-        {
-          "option": "Minimum active sessions",
-          "answer": "Least connections"
-        },
-        {
-          "option": "A B C A B C",
-          "answer": "Round robin"
-        },
-        {
-          "option": "Rotate equally in sequence",
-          "answer": "Round robin"
-        },
-        {
-          "option": "Repeat fixed 3:1 cycle",
-          "answer": "Weighted round robin"
-        },
-        {
-          "option": "Fewest open sockets",
-          "answer": "Least connections"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ8KWYD7Y99SD26THW",
-      "type": "choice",
-      "question": "Which rate limiter model?",
-      "choices": [
-        "Token bucket",
-        "Leaky bucket (queue)",
-        "Fixed window",
-        "Sliding log"
-      ],
-      "items": [
-        {
-          "option": "Evict individual expired timestamps",
-          "answer": "Sliding log"
-        },
-        {
-          "option": "Store recent request timestamps",
-          "answer": "Sliding log"
-        },
-        {
-          "option": "Spend accumulated credits",
-          "answer": "Token bucket"
-        },
-        {
-          "option": "Bucket capacity caps saved credits",
-          "answer": "Token bucket"
-        },
-        {
-          "option": "Drain queue at constant rate",
-          "answer": "Leaky bucket (queue)"
-        },
-        {
-          "option": "Reset on the hour",
-          "answer": "Fixed window"
-        },
-        {
-          "option": "Refill tokens per second",
-          "answer": "Token bucket"
-        },
-        {
-          "option": "Smooth bursts via steady drain",
-          "answer": "Leaky bucket (queue)"
-        },
-        {
-          "option": "Reset count at minute boundary",
-          "answer": "Fixed window"
-        },
-        {
-          "option": "Count in aligned intervals",
-          "answer": "Fixed window"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ7PCW0DEV2MFAHNMB",
-      "type": "number",
-      "question": "10k reads/s: origin reads/s at this cache hit rate?",
+      "id": "01MADVPCV26CHKAB95XDX5E58A",
+      "type": "order",
+      "question": "Rank PostgreSQL 17 operators by precedence (1 = binds tightest).",
       "answerType": "number",
       "items": [
         {
-          "option": "50%",
-          "answer": 5000
+          "option": "AND",
+          "answer": 9
         },
         {
-          "option": "25%",
-          "answer": 7500
-        },
-        {
-          "option": "80%",
-          "answer": 2000
-        },
-        {
-          "option": "99.9%",
-          "answer": 10
-        },
-        {
-          "option": "0%",
-          "answer": 10000
-        },
-        {
-          "option": "99%",
-          "answer": 100
-        },
-        {
-          "option": "10%",
-          "answer": 9000
-        },
-        {
-          "option": "90%",
-          "answer": 1000
-        },
-        {
-          "option": "75%",
-          "answer": 2500
-        },
-        {
-          "option": "95%",
-          "answer": 500
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ13F76WQME5RG8C8D",
-      "type": "number",
-      "question": "Kafka: 8 partitions, N consumers in one group. Min idle?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "12",
-          "answer": 4
-        },
-        {
-          "option": "32",
-          "answer": 24
-        },
-        {
-          "option": "24",
-          "answer": 16
-        },
-        {
-          "option": "10",
-          "answer": 2
-        },
-        {
-          "option": "8",
-          "answer": 0
-        },
-        {
-          "option": "20",
-          "answer": 12
-        },
-        {
-          "option": "16",
+          "option": "NOT",
           "answer": 8
         },
         {
-          "option": "1",
-          "answer": 0
+          "option": "*",
+          "answer": 3
         },
         {
-          "option": "9",
+          "option": "OR",
+          "answer": 10
+        },
+        {
+          "option": "=",
+          "answer": 6
+        },
+        {
+          "option": "BETWEEN",
+          "answer": 5
+        },
+        {
+          "option": "Binary +",
+          "answer": 4
+        },
+        {
+          "option": "::",
           "answer": 1
         },
         {
-          "option": "4",
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZM1Q7WDWPC3TQ7TJP",
-      "type": "truth",
-      "question": "Is this a standard Apache Kafka concept or API?",
-      "items": [
-        {
-          "option": "Log compaction",
-          "answer": true
+          "option": "IS NULL",
+          "answer": 7
         },
         {
-          "option": "Visibility timeout",
-          "answer": false
-        },
-        {
-          "option": "Offset",
-          "answer": true
-        },
-        {
-          "option": "Consumer group",
-          "answer": true
-        },
-        {
-          "option": "AMQP fanout exchange",
-          "answer": false
-        },
-        {
-          "option": "Redis slot",
-          "answer": false
-        },
-        {
-          "option": "Partition",
-          "answer": true
-        },
-        {
-          "option": "ISR",
-          "answer": true
-        },
-        {
-          "option": "Exchange binding",
-          "answer": false
-        },
-        {
-          "option": "Producer",
-          "answer": true
+          "option": "^",
+          "answer": 2
         }
       ]
     },
     {
       "id": "01MA88M2ZZ5ZZF9BX1ZA0EQ4AH",
       "type": "choice",
-      "question": "Which RabbitMQ exchange type routes this way?",
+      "question": "Which RabbitMQ exchange type has this routing rule?",
       "choices": [
         "direct",
         "fanout",
@@ -872,149 +206,623 @@
       ],
       "items": [
         {
-          "option": "x-match = any",
+          "option": "x-match=any accepts one matching attribute",
           "answer": "headers"
         },
         {
-          "option": "All bound queues",
-          "answer": "fanout"
-        },
-        {
-          "option": "Key equality",
+          "option": "The empty-name exchange uses this type",
           "answer": "direct"
         },
         {
-          "option": "Broadcast ignoring key",
-          "answer": "fanout"
-        },
-        {
-          "option": "Match message attributes",
+          "option": "x-match=all requires every listed field",
           "answer": "headers"
         },
         {
-          "option": "Pattern logs.#",
+          "option": "orders.* is a pattern for two-word keys",
           "answer": "topic"
         },
         {
-          "option": "x-match = all",
-          "answer": "headers"
-        },
-        {
-          "option": "Pattern *.*.error",
+          "option": "A # wildcard can absorb several words",
           "answer": "topic"
         },
         {
-          "option": "Exact routing key",
+          "option": "The key must equal the binding key exactly",
           "answer": "direct"
         },
         {
-          "option": "Pattern orders.*",
+          "option": "Every bound queue gets a copy, whatever the key",
+          "answer": "fanout"
+        },
+        {
+          "option": "Message attributes decide, not the routing key",
+          "answer": "headers"
+        },
+        {
+          "option": "A star in the pattern stands for one word",
           "answer": "topic"
+        },
+        {
+          "option": "Binding keys play no part in this broadcast",
+          "answer": "fanout"
         }
       ]
     },
     {
-      "id": "01MA88M2ZZZAQXQ9CQ34B22KPD",
+      "id": "01MA88M2ZZEHBJPSDEFY5NFMS2",
       "type": "open",
-      "question": "Give the abbreviation for each system design term.",
+      "question": "What does this psql shortcut list or display?",
       "items": [
         {
-          "option": "Write Ahead Log",
-          "answer": "WAL"
+          "option": "\\dT",
+          "answer": "Data types"
         },
         {
-          "option": "First In First Out",
-          "answer": "FIFO"
+          "option": "\\dx",
+          "answer": "Installed extensions"
         },
         {
-          "option": "Time To Live",
-          "answer": "TTL"
+          "option": "\\dy",
+          "answer": "Event triggers"
         },
         {
-          "option": "Remote Procedure Call",
-          "answer": "RPC"
+          "option": "\\dA",
+          "answer": "Access methods"
         },
         {
-          "option": "Conflict-free Replicated Data Type",
-          "answer": "CRDT"
+          "option": "\\conninfo",
+          "answer": "Current connection details"
         },
         {
-          "option": "Queries Per Second",
-          "answer": "QPS"
+          "option": "\\dL",
+          "answer": "Procedural languages"
         },
         {
-          "option": "Requests Per Second",
-          "answer": "RPS"
+          "option": "\\di",
+          "answer": "Indexes"
         },
         {
-          "option": "Content Delivery Network",
-          "answer": "CDN"
+          "option": "\\do",
+          "answer": "Operators"
         },
         {
-          "option": "Load Balancer",
-          "answer": "LB"
+          "option": "\\dD",
+          "answer": "Domains"
         },
         {
-          "option": "Dead Letter Queue",
-          "answer": "DLQ"
+          "option": "\\dm",
+          "answer": "Materialized views"
         }
       ]
     },
     {
-      "id": "01MA88M2ZZAYNV51M9B7P4N0NC",
+      "id": "01MADVPCV2X7539D9MPB2AMVBV",
+      "type": "truth",
+      "question": "Is this an MQTT 3.1.1 Control Packet type?",
+      "items": [
+        {
+          "option": "UNPUBLISH",
+          "answer": false
+        },
+        {
+          "option": "CONNACK",
+          "answer": true
+        },
+        {
+          "option": "PUBREL",
+          "answer": true
+        },
+        {
+          "option": "UNSUBSCRIBE",
+          "answer": true
+        },
+        {
+          "option": "DISCONNACK",
+          "answer": false
+        },
+        {
+          "option": "PUBCOMP",
+          "answer": true
+        },
+        {
+          "option": "PINGRESP",
+          "answer": true
+        },
+        {
+          "option": "NACK",
+          "answer": false
+        },
+        {
+          "option": "AUTH",
+          "answer": false
+        },
+        {
+          "option": "SUBACK",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZHCYDTS0R022YQ6F9",
       "type": "choice",
-      "question": "Which scaling action is this?",
+      "choices": ["Atomicity", "Consistency", "Isolation", "Durability"],
+      "question": "Which ACID property would this bug violate most directly?",
+      "items": [
+        {
+          "option": "A full rollback leaves one of two inserts intact",
+          "answer": "Atomicity"
+        },
+        {
+          "option": "A confirmed payment disappears on reboot",
+          "answer": "Durability"
+        },
+        {
+          "option": "A crash erases yesterday’s committed orders",
+          "answer": "Durability"
+        },
+        {
+          "option": "An order commits despite a broken foreign key",
+          "answer": "Consistency"
+        },
+        {
+          "option": "A committed table vanishes after a power cut",
+          "answer": "Durability"
+        },
+        {
+          "option": "Only three of four writes in one commit take effect",
+          "answer": "Atomicity"
+        },
+        {
+          "option": "Two simultaneous increments overwrite each other",
+          "answer": "Isolation"
+        },
+        {
+          "option": "A NOT NULL column accepts a committed null",
+          "answer": "Consistency"
+        },
+        {
+          "option": "Half a transfer survives after the other half fails",
+          "answer": "Atomicity"
+        },
+        {
+          "option": "A reader sees another user’s uncommitted edits",
+          "answer": "Isolation"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M30003KVDBZ2R8R20TF7",
+      "type": "open",
+      "question": "Which Redis command group does this belong to?",
+      "items": [
+        {
+          "option": "GEOSEARCH",
+          "answer": "Geospatial"
+        },
+        {
+          "option": "SINTER",
+          "answer": "Set"
+        },
+        {
+          "option": "XACK",
+          "answer": "Stream"
+        },
+        {
+          "option": "GETRANGE",
+          "answer": "String"
+        },
+        {
+          "option": "RPUSH",
+          "answer": "List"
+        },
+        {
+          "option": "APPEND",
+          "answer": "String"
+        },
+        {
+          "option": "ZRANGEBYSCORE",
+          "answer": "Sorted set"
+        },
+        {
+          "option": "PFCOUNT",
+          "answer": "HyperLogLog"
+        },
+        {
+          "option": "HINCRBY",
+          "answer": "Hash"
+        },
+        {
+          "option": "LREM",
+          "answer": "List"
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2BJHGV63K3TTD410A",
+      "type": "order",
+      "question": "Rank these PostgreSQL debuts (1 = earliest release).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "JSON_TABLE",
+          "answer": 10
+        },
+        {
+          "option": "MERGE",
+          "answer": 8
+        },
+        {
+          "option": "Multirange types",
+          "answer": 7
+        },
+        {
+          "option": "INSERT … ON CONFLICT",
+          "answer": 1
+        },
+        {
+          "option": "Generated columns",
+          "answer": 5
+        },
+        {
+          "option": "Declarative partitioning",
+          "answer": 3
+        },
+        {
+          "option": "SQL stored procedures (CALL)",
+          "answer": 4
+        },
+        {
+          "option": "Parallel queries",
+          "answer": 2
+        },
+        {
+          "option": "Logical replication from standby servers",
+          "answer": 9
+        },
+        {
+          "option": "B-tree deduplication",
+          "answer": 6
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYJBR844VYSD8RE3GV",
+      "type": "choice",
+      "question": "Which delivery guarantee does this courier promise for each message?",
       "choices": [
-        "Horizontal",
-        "Vertical"
+        "At most once",
+        "At least once",
+        "Exactly once"
       ],
       "items": [
         {
-          "option": "Double CPU per node",
-          "answer": "Vertical"
+          "option": "A lost receipt may mean a second copy, never zero.",
+          "answer": "At least once"
         },
         {
-          "option": "Remove workers from pool",
-          "answer": "Horizontal"
+          "option": "A repeat is acceptable. A missing letter isn’t.",
+          "answer": "At least once"
         },
         {
-          "option": "Upgrade single server CPU",
-          "answer": "Vertical"
+          "option": "I rule out both gaps and duplicates.",
+          "answer": "Exactly once"
         },
         {
-          "option": "Give pod more memory",
-          "answer": "Vertical"
+          "option": "I may lose a letter, but I never deliver it twice.",
+          "answer": "At most once"
         },
         {
-          "option": "Resize VM to smaller type",
-          "answer": "Vertical"
+          "option": "I prevent repeats even if a letter goes missing.",
+          "answer": "At most once"
         },
         {
-          "option": "Add cache nodes",
-          "answer": "Horizontal"
+          "option": "Zero deliveries is fine. Two is a breach.",
+          "answer": "At most once"
         },
         {
-          "option": "Add instances",
-          "answer": "Horizontal"
+          "option": "Every letter arrives and nobody gets a second copy.",
+          "answer": "Exactly once"
         },
         {
-          "option": "Increase replicas",
-          "answer": "Horizontal"
+          "option": "One delivery per letter, no more and no less.",
+          "answer": "Exactly once"
         },
         {
-          "option": "More RAM per VM",
-          "answer": "Vertical"
+          "option": "I always deliver, sometimes more than once.",
+          "answer": "At least once"
         },
         {
-          "option": "Add database shards on new nodes",
-          "answer": "Horizontal"
+          "option": "Everyone gets a copy. Some get a spare.",
+          "answer": "At least once"
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2WE7NYB82N2XS60T1",
+      "type": "open",
+      "question": "Which PostgreSQL aggregate fits the job?",
+      "items": [
+        {
+          "option": "Combine integers by bitwise exclusive OR",
+          "answer": "BIT_XOR"
+        },
+        {
+          "option": "Collect values into a PostgreSQL array",
+          "answer": "ARRAY_AGG"
+        },
+        {
+          "option": "Join names into text with a chosen separator",
+          "answer": "STRING_AGG"
+        },
+        {
+          "option": "Compute the population standard deviation",
+          "answer": "STDDEV_POP"
+        },
+        {
+          "option": "Add up invoice amounts",
+          "answer": "SUM"
+        },
+        {
+          "option": "Count all rows, even those with missing data",
+          "answer": "COUNT(*)"
+        },
+        {
+          "option": "Find the arithmetic mean of test scores",
+          "answer": "AVG"
+        },
+        {
+          "option": "Find the earliest timestamp",
+          "answer": "MIN"
+        },
+        {
+          "option": "Test whether any non-null input is true",
+          "answer": "BOOL_OR"
+        },
+        {
+          "option": "Find the highest bid",
+          "answer": "MAX"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYGEYT96D7DHBF4K6B",
+      "type": "truth",
+      "question": "Does this name appear as a state variable in Figure 2 of the Raft paper?",
+      "items": [
+        {
+          "option": "leaderCommit",
+          "answer": false
+        },
+        {
+          "option": "nextIndex",
+          "answer": true
+        },
+        {
+          "option": "candidateId",
+          "answer": false
+        },
+        {
+          "option": "log",
+          "answer": true
+        },
+        {
+          "option": "prevLogTerm",
+          "answer": false
+        },
+        {
+          "option": "votedFor",
+          "answer": true
+        },
+        {
+          "option": "matchIndex",
+          "answer": true
+        },
+        {
+          "option": "commitIndex",
+          "answer": true
+        },
+        {
+          "option": "lastApplied",
+          "answer": true
+        },
+        {
+          "option": "currentTerm",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZ76K8B0ZWT6CRKRKY",
+      "type": "open",
+      "question": "What caching technique or phenomenon does this describe?",
+      "items": [
+        {
+          "option": "Cache writes synchronously to backing storage",
+          "answer": "Write-through"
+        },
+        {
+          "option": "Store a “not found” result for later requests",
+          "answer": "Negative caching"
+        },
+        {
+          "option": "The requested value is already in the cache",
+          "answer": "Cache hit"
+        },
+        {
+          "option": "Writes bypass the cache altogether",
+          "answer": "Write-around"
+        },
+        {
+          "option": "App checks cache, then fills it on a miss",
+          "answer": "Cache-aside"
+        },
+        {
+          "option": "Refresh a popular entry just before it expires",
+          "answer": "Refresh-ahead"
+        },
+        {
+          "option": "Cache fetches missing data on the caller’s behalf",
+          "answer": "Read-through"
+        },
+        {
+          "option": "Cache acknowledges now and flushes changes later",
+          "answer": "Write-back"
+        },
+        {
+          "option": "A hot key expires; readers flood the database",
+          "answer": "Cache stampede"
+        },
+        {
+          "option": "The requested key is absent from the cache",
+          "answer": "Cache miss"
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2J39S0RHGK955RM4W",
+      "type": "number",
+      "question": "A.id = [1,2,2], B.id = [2,2,3,4]. How many rows does this SQL join return?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "A FULL JOIN B USING (id)",
+          "answer": 7
+        },
+        {
+          "option": "A JOIN B ON A.id < B.id",
+          "answer": 8
+        },
+        {
+          "option": "A LEFT JOIN B USING (id)",
+          "answer": 5
+        },
+        {
+          "option": "A JOIN B ON A.id <> B.id",
+          "answer": 8
+        },
+        {
+          "option": "A JOIN B ON A.id + 1 = B.id",
+          "answer": 4
+        },
+        {
+          "option": "A JOIN B ON A.id > B.id",
+          "answer": 0
+        },
+        {
+          "option": "A CROSS JOIN B",
+          "answer": 12
+        },
+        {
+          "option": "A JOIN B USING (id)",
+          "answer": 4
+        },
+        {
+          "option": "A RIGHT JOIN B USING (id)",
+          "answer": 6
+        },
+        {
+          "option": "A LEFT JOIN B ON FALSE",
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV23CHK3HWWRXK9CYHT",
+      "type": "open",
+      "question": "Fill the gap in each Apache Kafka 4.0 client setting.",
+      "items": [
+        {
+          "option": "enable.___ (avoid duplicates on producer retry)",
+          "answer": "idempotence"
+        },
+        {
+          "option": "bootstrap.___ (broker addresses)",
+          "answer": "servers"
+        },
+        {
+          "option": "group.___ (consumer group name)",
+          "answer": "id"
+        },
+        {
+          "option": "batch.___ (bytes per batch)",
+          "answer": "size"
+        },
+        {
+          "option": "enable.auto.___ (save offsets)",
+          "answer": "commit"
+        },
+        {
+          "option": "value.___ (decode incoming bytes)",
+          "answer": "deserializer"
+        },
+        {
+          "option": "key.___ (turn a key into bytes)",
+          "answer": "serializer"
+        },
+        {
+          "option": "compression.___ (e.g. gzip)",
+          "answer": "type"
+        },
+        {
+          "option": "auto.offset.___ (e.g. earliest)",
+          "answer": "reset"
+        },
+        {
+          "option": "max.poll.___ (limit per poll)",
+          "answer": "records"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZY41500EATRA5YC0C",
+      "type": "truth",
+      "question": "Is this a built-in type name in PostgreSQL 17 without extensions?",
+      "items": [
+        {
+          "option": "jsonpath",
+          "answer": true
+        },
+        {
+          "option": "money",
+          "answer": true
+        },
+        {
+          "option": "xml",
+          "answer": true
+        },
+        {
+          "option": "tsquery",
+          "answer": true
+        },
+        {
+          "option": "citext",
+          "answer": false
+        },
+        {
+          "option": "macaddr8",
+          "answer": true
+        },
+        {
+          "option": "box",
+          "answer": true
+        },
+        {
+          "option": "cube",
+          "answer": false
+        },
+        {
+          "option": "ltree",
+          "answer": false
+        },
+        {
+          "option": "int8multirange",
+          "answer": true
         }
       ]
     },
     {
       "id": "01MA88M2ZZT55MJJS1EZ47SGBQ",
       "type": "choice",
-      "question": "Which primary data model is this product known for?",
+      "question": "Which data model is each of these systems best known for?",
       "choices": [
         "Relational",
         "Document",
@@ -1024,891 +832,181 @@
       ],
       "items": [
         {
-          "option": "CouchDB",
-          "answer": "Document"
-        },
-        {
-          "option": "InfluxDB",
-          "answer": "Time series"
-        },
-        {
-          "option": "MongoDB",
-          "answer": "Document"
-        },
-        {
-          "option": "Cassandra",
-          "answer": "Wide-column"
-        },
-        {
-          "option": "MariaDB",
-          "answer": "Relational"
-        },
-        {
-          "option": "PostgreSQL",
-          "answer": "Relational"
-        },
-        {
-          "option": "HBase",
-          "answer": "Wide-column"
-        },
-        {
-          "option": "Neo4j",
+          "option": "JanusGraph · Gremlin",
           "answer": "Graph"
         },
         {
-          "option": "VictoriaMetrics",
+          "option": "Apache CouchDB · Mango",
+          "answer": "Document"
+        },
+        {
+          "option": "InfluxDB · InfluxQL",
           "answer": "Time series"
         },
         {
-          "option": "JanusGraph",
+          "option": "MySQL · InnoDB",
+          "answer": "Relational"
+        },
+        {
+          "option": "Neo4j · relationships",
           "answer": "Graph"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZHCYDTS0R022YQ6F9",
-      "type": "choice",
-      "question": "Which ACID property is described?",
-      "choices": [
-        "Atomicity",
-        "Consistency",
-        "Isolation",
-        "Durability"
-      ],
-      "items": [
-        {
-          "option": "Valid state to valid state",
-          "answer": "Consistency"
-        },
-        {
-          "option": "Persist after power loss",
-          "answer": "Durability"
-        },
-        {
-          "option": "Rollback whole failed transaction",
-          "answer": "Atomicity"
-        },
-        {
-          "option": "All or nothing",
-          "answer": "Atomicity"
-        },
-        {
-          "option": "Preserve invariants",
-          "answer": "Consistency"
-        },
-        {
-          "option": "Committed data survives crash",
-          "answer": "Durability"
-        },
-        {
-          "option": "Concurrent transactions appear serial",
-          "answer": "Isolation"
-        },
-        {
-          "option": "Prevent dirty reads",
-          "answer": "Isolation"
-        },
-        {
-          "option": "Limit visibility across transactions",
-          "answer": "Isolation"
-        },
-        {
-          "option": "No partial commits",
-          "answer": "Atomicity"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZS1KMRB437WRGVPNR",
-      "type": "choice",
-      "question": "Which SQL clause performs this job?",
-      "choices": [
-        "WHERE",
-        "HAVING",
-        "ORDER BY",
-        "GROUP BY",
-        "LIMIT"
-      ],
-      "items": [
-        {
-          "option": "Restrict before grouping",
-          "answer": "WHERE"
-        },
-        {
-          "option": "Sort output",
-          "answer": "ORDER BY"
-        },
-        {
-          "option": "Sort newest first",
-          "answer": "ORDER BY"
-        },
-        {
-          "option": "Require COUNT(*) > 5 per group",
-          "answer": "HAVING"
-        },
-        {
-          "option": "Group equal keys",
-          "answer": "GROUP BY"
-        },
-        {
-          "option": "Cap row count",
-          "answer": "LIMIT"
-        },
-        {
-          "option": "Filter input rows",
-          "answer": "WHERE"
-        },
-        {
-          "option": "Filter aggregate groups",
-          "answer": "HAVING"
-        },
-        {
-          "option": "One total per region",
-          "answer": "GROUP BY"
-        },
-        {
-          "option": "Return at most 10 rows",
-          "answer": "LIMIT"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZQ30MDW5616K14TEW",
-      "type": "choice",
-      "question": "Which SQL join keeps these rows?",
-      "choices": [
-        "INNER",
-        "LEFT",
-        "RIGHT",
-        "FULL OUTER",
-        "CROSS"
-      ],
-      "items": [
-        {
-          "option": "Keep unmatched on each side",
-          "answer": "FULL OUTER"
-        },
-        {
-          "option": "Discard unmatched both sides",
-          "answer": "INNER"
-        },
-        {
-          "option": "All right plus matches",
-          "answer": "RIGHT"
-        },
-        {
-          "option": "Guarantee every right row only",
-          "answer": "RIGHT"
-        },
-        {
-          "option": "All left plus matches",
-          "answer": "LEFT"
-        },
-        {
-          "option": "Preserve every left row only by guarantee",
-          "answer": "LEFT"
-        },
-        {
-          "option": "Matches only",
-          "answer": "INNER"
-        },
-        {
-          "option": "All unmatched from both plus matches",
-          "answer": "FULL OUTER"
-        },
-        {
-          "option": "Every possible pair",
-          "answer": "CROSS"
-        },
-        {
-          "option": "Cartesian product",
-          "answer": "CROSS"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZ85Q15MET16WTM1R4",
-      "type": "number",
-      "question": "SQL: x = [1,2,2,5,NULL]. Evaluate the aggregate.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "SUM(x)",
-          "answer": 10
-        },
-        {
-          "option": "COUNT(x)",
-          "answer": 4
-        },
-        {
-          "option": "AVG(x)",
-          "answer": 2.5
-        },
-        {
-          "option": "COUNT(DISTINCT x)",
-          "answer": 3
-        },
-        {
-          "option": "COUNT(*)",
-          "answer": 5
-        },
-        {
-          "option": "SUM(DISTINCT x)",
-          "answer": 8
-        },
-        {
-          "option": "MAX(x)-MIN(x)",
-          "answer": 4
-        },
-        {
-          "option": "COUNT(*)-COUNT(x)",
-          "answer": 1
-        },
-        {
-          "option": "MAX(x)",
-          "answer": 5
-        },
-        {
-          "option": "MIN(x)",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZY3SD9BQG17WTCDQT",
-      "type": "number",
-      "question": "SQL: x = [1,2,2,5,NULL]. How many rows pass WHERE …?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "x > 1",
-          "answer": 3
-        },
-        {
-          "option": "x BETWEEN 1 AND 2",
-          "answer": 3
-        },
-        {
-          "option": "x <> 2",
-          "answer": 2
-        },
-        {
-          "option": "x < 5 OR x IS NULL",
-          "answer": 4
-        },
-        {
-          "option": "x IN (1,5)",
-          "answer": 2
-        },
-        {
-          "option": "x NOT IN (2,NULL)",
-          "answer": 0
-        },
-        {
-          "option": "x IS NULL",
-          "answer": 1
-        },
-        {
-          "option": "x = 2",
-          "answer": 2
-        },
-        {
-          "option": "x IS NOT NULL",
-          "answer": 4
-        },
-        {
-          "option": "x = NULL",
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZXZB2XVHZZZC3JHVF",
-      "type": "choice",
-      "question": "SQL: evaluate with three-valued logic.",
-      "choices": [
-        "TRUE",
-        "FALSE",
-        "UNKNOWN"
-      ],
-      "items": [
-        {
-          "option": "NOT NULL",
-          "answer": "UNKNOWN"
-        },
-        {
-          "option": "1 IN (1,NULL)",
-          "answer": "TRUE"
-        },
-        {
-          "option": "NULL IS NULL",
-          "answer": "TRUE"
-        },
-        {
-          "option": "NULL = NULL",
-          "answer": "UNKNOWN"
-        },
-        {
-          "option": "NULL IS NOT NULL",
-          "answer": "FALSE"
-        },
-        {
-          "option": "FALSE OR NULL",
-          "answer": "UNKNOWN"
-        },
-        {
-          "option": "TRUE OR NULL",
-          "answer": "TRUE"
-        },
-        {
-          "option": "1 <> 1",
-          "answer": "FALSE"
-        },
-        {
-          "option": "TRUE AND NULL",
-          "answer": "UNKNOWN"
-        },
-        {
-          "option": "FALSE AND NULL",
-          "answer": "FALSE"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZW4AD884QVZ637SGB",
-      "type": "truth",
-      "question": "Is this a built-in PostgreSQL index access method?",
-      "items": [
-        {
-          "option": "Bitmap index",
-          "answer": false
-        },
-        {
-          "option": "SP-GiST",
-          "answer": true
-        },
-        {
-          "option": "GIN",
-          "answer": true
-        },
-        {
-          "option": "BRIN",
-          "answer": true
-        },
-        {
-          "option": "Hash",
-          "answer": true
-        },
-        {
-          "option": "GiST",
-          "answer": true
-        },
-        {
-          "option": "LSM",
-          "answer": false
-        },
-        {
-          "option": "B-tree",
-          "answer": true
-        },
-        {
-          "option": "Skip list",
-          "answer": false
-        },
-        {
-          "option": "Radix tree",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZY41500EATRA5YC0C",
-      "type": "truth",
-      "question": "Is this a built-in PostgreSQL data type without extensions?",
-      "items": [
-        {
-          "option": "jsonb",
-          "answer": true
-        },
-        {
-          "option": "inet",
-          "answer": true
-        },
-        {
-          "option": "vector",
-          "answer": false
-        },
-        {
-          "option": "int4range",
-          "answer": true
-        },
-        {
-          "option": "citext",
-          "answer": false
-        },
-        {
-          "option": "geometry",
-          "answer": false
-        },
-        {
-          "option": "tsvector",
-          "answer": true
-        },
-        {
-          "option": "uuid",
-          "answer": true
-        },
-        {
-          "option": "hstore",
-          "answer": false
-        },
-        {
-          "option": "bytea",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZZEHBJPSDEFY5NFMS2",
-      "type": "open",
-      "question": "psql: what does this backslash command list or show?",
-      "items": [
-        {
-          "option": "\\df",
-          "answer": "Functions"
-        },
-        {
-          "option": "\\conninfo",
-          "answer": "Connection info"
-        },
-        {
-          "option": "\\du",
-          "answer": "Roles"
-        },
-        {
-          "option": "\\dn",
-          "answer": "Schemas"
-        },
-        {
-          "option": "\\dx",
-          "answer": "Extensions"
-        },
-        {
-          "option": "\\di",
-          "answer": "Indexes"
-        },
-        {
-          "option": "\\ds",
-          "answer": "Sequences"
-        },
-        {
-          "option": "\\dt",
-          "answer": "Tables"
-        },
-        {
-          "option": "\\l",
-          "answer": "Databases"
-        },
-        {
-          "option": "\\dv",
-          "answer": "Views"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300ZB8TR9K988B4N5P0",
-      "type": "choice",
-      "question": "PostgreSQL: what kind of command is this?",
-      "choices": [
-        "Schema",
-        "Data changes",
-        "Permissions",
-        "Transaction"
-      ],
-      "items": [
-        {
-          "option": "DROP VIEW",
-          "answer": "Schema"
-        },
-        {
-          "option": "ROLLBACK",
-          "answer": "Transaction"
-        },
-        {
-          "option": "REVOKE",
-          "answer": "Permissions"
-        },
-        {
-          "option": "INSERT",
-          "answer": "Data changes"
-        },
-        {
-          "option": "DELETE",
-          "answer": "Data changes"
         },
         {
-          "option": "CREATE TABLE",
-          "answer": "Schema"
+          "option": "PostgreSQL · table inheritance",
+          "answer": "Relational"
         },
         {
-          "option": "UPDATE",
-          "answer": "Data changes"
+          "option": "Apache HBase · RegionServer",
+          "answer": "Wide-column"
         },
         {
-          "option": "GRANT",
-          "answer": "Permissions"
+          "option": "MongoDB · BSON",
+          "answer": "Document"
         },
         {
-          "option": "ALTER TABLE",
-          "answer": "Schema"
+          "option": "TimescaleDB · hypertables",
+          "answer": "Time series"
         },
         {
-          "option": "BEGIN",
-          "answer": "Transaction"
+          "option": "Apache Cassandra · CQL",
+          "answer": "Wide-column"
         }
       ]
     },
     {
       "id": "01MA88M300Q54FNF2JC4YBXV9N",
-      "type": "choice",
-      "question": "Identify the concurrency anomaly.",
-      "choices": [
-        "Dirty read",
-        "Nonrepeatable read",
-        "Phantom",
-        "Lost update"
-      ],
-      "items": [
-        {
-          "option": "Same ID, changed price on reread",
-          "answer": "Nonrepeatable read"
-        },
-        {
-          "option": "New insert changes range count",
-          "answer": "Phantom"
-        },
-        {
-          "option": "Read later rolled-back change",
-          "answer": "Dirty read"
-        },
-        {
-          "option": "More rows after concurrent insert",
-          "answer": "Phantom"
-        },
-        {
-          "option": "Two increments yield only +1",
-          "answer": "Lost update"
-        },
-        {
-          "option": "Same row new committed value",
-          "answer": "Nonrepeatable read"
-        },
-        {
-          "option": "Stale write overwrites increment",
-          "answer": "Lost update"
-        },
-        {
-          "option": "Read uncommitted value",
-          "answer": "Dirty read"
-        },
-        {
-          "option": "See another open transaction’s write",
-          "answer": "Dirty read"
-        },
-        {
-          "option": "New matching row on rescan",
-          "answer": "Phantom"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300DC3QYHVGEBFNYMWR",
-      "type": "truth",
-      "question": "Is this a SQL window function name in PostgreSQL?",
-      "items": [
-        {
-          "option": "ntile",
-          "answer": true
-        },
-        {
-          "option": "row_index",
-          "answer": false
-        },
-        {
-          "option": "dense_rank",
-          "answer": true
-        },
-        {
-          "option": "lead",
-          "answer": true
-        },
-        {
-          "option": "running_total",
-          "answer": false
-        },
-        {
-          "option": "previous_value",
-          "answer": false
-        },
-        {
-          "option": "row_number",
-          "answer": true
-        },
-        {
-          "option": "next_row",
-          "answer": false
-        },
-        {
-          "option": "lag",
-          "answer": true
-        },
-        {
-          "option": "first_value",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M30003KVDBZ2R8R20TF7",
-      "type": "choice",
-      "question": "Which Redis data type does the command target?",
-      "choices": [
-        "String",
-        "List",
-        "Set",
-        "Sorted set",
-        "Hash"
-      ],
-      "items": [
-        {
-          "option": "HGET",
-          "answer": "Hash"
-        },
-        {
-          "option": "ZRANK",
-          "answer": "Sorted set"
-        },
-        {
-          "option": "GET",
-          "answer": "String"
-        },
-        {
-          "option": "INCR",
-          "answer": "String"
-        },
-        {
-          "option": "LPOP",
-          "answer": "List"
-        },
-        {
-          "option": "SADD",
-          "answer": "Set"
-        },
-        {
-          "option": "SMEMBERS",
-          "answer": "Set"
-        },
-        {
-          "option": "LPUSH",
-          "answer": "List"
-        },
-        {
-          "option": "ZADD",
-          "answer": "Sorted set"
-        },
-        {
-          "option": "HSET",
-          "answer": "Hash"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300DQSBPSNMT05AGCW1",
-      "type": "truth",
-      "question": "Is this a Redis command?",
-      "items": [
-        {
-          "option": "ZSORT",
-          "answer": false
-        },
-        {
-          "option": "GETALLKEYS",
-          "answer": false
-        },
-        {
-          "option": "REMOVEKEY",
-          "answer": false
-        },
-        {
-          "option": "MGET",
-          "answer": true
-        },
-        {
-          "option": "EXPIRE",
-          "answer": true
-        },
-        {
-          "option": "MULTI",
-          "answer": true
-        },
-        {
-          "option": "XREAD",
-          "answer": true
-        },
-        {
-          "option": "RESETTTL",
-          "answer": false
-        },
-        {
-          "option": "SCAN",
-          "answer": true
-        },
-        {
-          "option": "PERSIST",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3008GK0813AS6W8S6NS",
       "type": "open",
-      "question": "MongoDB aggregation: which $stage does this?",
+      "question": "Which concurrency anomaly left this trace?",
       "items": [
         {
-          "option": "Sort documents",
-          "answer": "$sort"
+          "option": "A reread of one record reveals a committed rename",
+          "answer": "Nonrepeatable read"
         },
         {
-          "option": "Parallel subpipelines",
-          "answer": "$facet"
+          "option": "Read one balance before a transfer, one after",
+          "answer": "Read skew"
         },
         {
-          "option": "Limit document count",
-          "answer": "$limit"
+          "option": "Both read 5 and add 1, but the result is 6",
+          "answer": "Lost update"
         },
         {
-          "option": "Filter documents",
-          "answer": "$match"
+          "option": "Same row, new committed balance on the second read",
+          "answer": "Nonrepeatable read"
         },
         {
-          "option": "Skip first n",
-          "answer": "$skip"
+          "option": "A concurrent insert adds a row to a repeated search",
+          "answer": "Phantom read"
         },
         {
-          "option": "Count documents",
-          "answer": "$count"
+          "option": "A new order appears when the same range is scanned",
+          "answer": "Phantom read"
         },
         {
-          "option": "Expand array elements",
-          "answer": "$unwind"
+          "option": "A query returns another writer’s uncommitted row",
+          "answer": "Dirty read"
         },
         {
-          "option": "Group by key",
-          "answer": "$group"
+          "option": "A reader sees a price that later rolls back",
+          "answer": "Dirty read"
         },
         {
-          "option": "Left outer join",
-          "answer": "$lookup"
+          "option": "A stale save overwrites a colleague’s changes",
+          "answer": "Lost update"
         },
         {
-          "option": "Random sample",
-          "answer": "$sample"
+          "option": "Both doctors see a backup and go off duty at once",
+          "answer": "Write skew"
         }
       ]
     },
     {
-      "id": "01MA88M30099KXD5J17YXQEFYF",
-      "type": "choice",
-      "question": "Which SQL set operator?",
-      "choices": [
-        "UNION",
-        "UNION ALL",
-        "INTERSECT",
-        "EXCEPT"
-      ],
+      "id": "01MADVPCV2N5GXMYV0QJC8TZMC",
+      "type": "truth",
+      "question": "RabbitMQ topic exchange: does the binding shop.*.paid.# match this routing key?",
       "items": [
         {
-          "option": "Deduplicated A ∪ B",
-          "answer": "UNION"
+          "option": "shop.paid.paid",
+          "answer": true
         },
         {
-          "option": "Both outputs, remove duplicates",
-          "answer": "UNION"
+          "option": "shop.eu.paid",
+          "answer": true
         },
         {
-          "option": "Concatenate with duplicates",
-          "answer": "UNION ALL"
+          "option": "store.eu.paid",
+          "answer": false
         },
         {
-          "option": "Distinct rows from either",
-          "answer": "UNION"
+          "option": "shop.app.unpaid.card",
+          "answer": false
         },
         {
-          "option": "Distinct left minus right",
-          "answer": "EXCEPT"
+          "option": "shop.42.paid.refund",
+          "answer": true
         },
         {
-          "option": "A ∩ B",
-          "answer": "INTERSECT"
+          "option": "shop.us.paid.card",
+          "answer": true
         },
         {
-          "option": "Append preserving multiplicity",
-          "answer": "UNION ALL"
+          "option": "shop.eu.web.paid",
+          "answer": false
         },
         {
-          "option": "Keep every copy in both outputs",
-          "answer": "UNION ALL"
+          "option": "shop.web.paid.card.usd",
+          "answer": true
         },
         {
-          "option": "A ∖ B",
-          "answer": "EXCEPT"
+          "option": "shop.es.paid.cash.today",
+          "answer": true
         },
         {
-          "option": "Distinct common rows",
-          "answer": "INTERSECT"
+          "option": "shop.paid",
+          "answer": false
         }
       ]
     },
     {
       "id": "01MA88M300519T0J8BXJXYSP3R",
       "type": "open",
-      "question": "Expand this database term in English.",
+      "question": "In PostgreSQL terminology, what does this abbreviation stand for?",
       "items": [
         {
-          "option": "DDL",
-          "answer": "Data Definition Language"
+          "option": "HBA",
+          "answer": "Host-Based Authentication"
         },
         {
-          "option": "MVCC",
-          "answer": "Multiversion Concurrency Control"
+          "option": "OID",
+          "answer": "Object Identifier"
+        },
+        {
+          "option": "TID",
+          "answer": "Tuple Identifier"
         },
         {
           "option": "CTE",
           "answer": "Common Table Expression"
         },
         {
-          "option": "CDC",
-          "answer": "Change Data Capture"
+          "option": "GIN",
+          "answer": "Generalized Inverted Index"
         },
         {
-          "option": "SQL",
-          "answer": "Structured Query Language"
+          "option": "JDBC",
+          "answer": "Java Database Connectivity"
         },
         {
-          "option": "DBMS",
-          "answer": "Database Management System"
+          "option": "GiST",
+          "answer": "Generalized Search Tree"
         },
         {
-          "option": "OLTP",
-          "answer": "Online Transaction Processing"
+          "option": "SRF",
+          "answer": "Set-Returning Function"
         },
         {
-          "option": "DML",
-          "answer": "Data Manipulation Language"
-        },
-        {
-          "option": "ORM",
-          "answer": "Object Relational Mapping"
+          "option": "DDL",
+          "answer": "Data Definition Language"
         },
         {
           "option": "OLAP",
@@ -1917,91 +1015,855 @@
       ]
     },
     {
-      "id": "01MA88M300Z308QNYY77KKJCKM",
+      "id": "01MADVPCV2YMXYDDY7TKDVHJBN",
+      "type": "open",
+      "question": "How do elections work in Raft?",
+      "items": [
+        {
+          "option": "Whose vote does a contender get first?",
+          "answer": "Its own"
+        },
+        {
+          "option": "RPC used to ask peers for support",
+          "answer": "RequestVote"
+        },
+        {
+          "option": "RPC sent with no log entries as a heartbeat",
+          "answer": "AppendEntries"
+        },
+        {
+          "option": "Role awarded to the winner",
+          "answer": "Leader"
+        },
+        {
+          "option": "How does Raft vary election timeouts to avoid ties?",
+          "answer": "Randomization"
+        },
+        {
+          "option": "Logical time unit that starts with an election",
+          "answer": "Term"
+        },
+        {
+          "option": "What share of all servers must vote for the winner?",
+          "answer": "A majority"
+        },
+        {
+          "option": "Role of a server seeking votes",
+          "answer": "Candidate"
+        },
+        {
+          "option": "Timer that triggers a new race",
+          "answer": "Election timeout"
+        },
+        {
+          "option": "Role of a server at startup",
+          "answer": "Follower"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZXZB2XVHZZZC3JHVF",
+      "type": "choice",
+      "question": "In PostgreSQL, what truth value does this expression yield?",
+      "choices": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN"
+      ],
+      "items": [
+        {
+          "option": "COALESCE(NULL, FALSE)",
+          "answer": "FALSE"
+        },
+        {
+          "option": "NULL IS UNKNOWN",
+          "answer": "TRUE"
+        },
+        {
+          "option": "NOT (NULL = 0)",
+          "answer": "UNKNOWN"
+        },
+        {
+          "option": "3 NOT IN (1, 2, NULL)",
+          "answer": "UNKNOWN"
+        },
+        {
+          "option": "NULL BETWEEN 1 AND 5",
+          "answer": "UNKNOWN"
+        },
+        {
+          "option": "TRUE OR (7 < NULL)",
+          "answer": "TRUE"
+        },
+        {
+          "option": "NULL IS NOT TRUE",
+          "answer": "TRUE"
+        },
+        {
+          "option": "(2 = 3) AND NULL",
+          "answer": "FALSE"
+        },
+        {
+          "option": "42 IN (NULL, 42)",
+          "answer": "TRUE"
+        },
+        {
+          "option": "NULL IS DISTINCT FROM NULL",
+          "answer": "FALSE"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M3008GK0813AS6W8S6NS",
+      "type": "open",
+      "question": "Which MongoDB aggregation stage would you use to…",
+      "items": [
+        {
+          "option": "merge results into an existing collection by key?",
+          "answer": "$merge"
+        },
+        {
+          "option": "join another collection into an array field?",
+          "answer": "$lookup"
+        },
+        {
+          "option": "pass on only the first ten documents?",
+          "answer": "$limit"
+        },
+        {
+          "option": "split an array into one document per element?",
+          "answer": "$unwind"
+        },
+        {
+          "option": "walk a hierarchy with a recursive join?",
+          "answer": "$graphLookup"
+        },
+        {
+          "option": "run several subpipelines on the same input?",
+          "answer": "$facet"
+        },
+        {
+          "option": "keep only documents meeting a condition?",
+          "answer": "$match"
+        },
+        {
+          "option": "draw a random sample of documents?",
+          "answer": "$sample"
+        },
+        {
+          "option": "add fields using window functions?",
+          "answer": "$setWindowFields"
+        },
+        {
+          "option": "form groups with explicit range boundaries?",
+          "answer": "$bucket"
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2D1PGJ29R044NY81T",
+      "type": "truth",
+      "question": "In SQLite, does this declared column type give INTEGER affinity in an ordinary non-STRICT table?",
+      "items": [
+        {
+          "option": "BIGINT",
+          "answer": true
+        },
+        {
+          "option": "BOOLEAN",
+          "answer": false
+        },
+        {
+          "option": "FLOATING POINT",
+          "answer": true
+        },
+        {
+          "option": "DOUBLE PRECISION",
+          "answer": false
+        },
+        {
+          "option": "DECIMAL(10,0)",
+          "answer": false
+        },
+        {
+          "option": "NUMBER",
+          "answer": false
+        },
+        {
+          "option": "TINYINT",
+          "answer": true
+        },
+        {
+          "option": "MEDIUMINT",
+          "answer": true
+        },
+        {
+          "option": "INT8",
+          "answer": true
+        },
+        {
+          "option": "UNSIGNED BIG INT",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZZAQXQ9CQ34B22KPD",
+      "type": "open",
+      "question": "Give the usual English abbreviation for this backend term.",
+      "items": [
+        {
+          "option": "Write-ahead log",
+          "answer": "WAL"
+        },
+        {
+          "option": "Universally unique identifier",
+          "answer": "UUID"
+        },
+        {
+          "option": "First in, first out",
+          "answer": "FIFO"
+        },
+        {
+          "option": "Database administrator",
+          "answer": "DBA"
+        },
+        {
+          "option": "Log sequence number",
+          "answer": "LSN"
+        },
+        {
+          "option": "Dead-letter queue",
+          "answer": "DLQ"
+        },
+        {
+          "option": "Remote procedure call",
+          "answer": "RPC"
+        },
+        {
+          "option": "Open Database Connectivity",
+          "answer": "ODBC"
+        },
+        {
+          "option": "Point-in-time recovery",
+          "answer": "PITR"
+        },
+        {
+          "option": "Time to live",
+          "answer": "TTL"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYZF4VZ6HE9A7FMHZ7",
+      "type": "choice",
+      "question": "Which cache eviction rule explains the choice of victim?",
+      "choices": [
+        "FIFO",
+        "LRU",
+        "LFU",
+        "MRU",
+        "Random"
+      ],
+      "items": [
+        {
+          "option": "A hundred old hits beat a single recent one",
+          "answer": "LFU"
+        },
+        {
+          "option": "A die roll settles it, regardless of history",
+          "answer": "Random"
+        },
+        {
+          "option": "The first entry admitted goes first",
+          "answer": "FIFO"
+        },
+        {
+          "option": "The newest access timestamp marks the victim",
+          "answer": "MRU"
+        },
+        {
+          "option": "The smallest access counter loses",
+          "answer": "LFU"
+        },
+        {
+          "option": "One hit today outweighs a hundred yesterday",
+          "answer": "LRU"
+        },
+        {
+          "option": "Every entry has the same chance in a draw",
+          "answer": "Random"
+        },
+        {
+          "option": "The last entry touched goes straight back out",
+          "answer": "MRU"
+        },
+        {
+          "option": "The entry untouched the longest goes",
+          "answer": "LRU"
+        },
+        {
+          "option": "Hits never change the order of arrival",
+          "answer": "FIFO"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300ZB8TR9K988B4N5P0",
+      "type": "open",
+      "question": "Which SQL command starts this PostgreSQL instruction?",
+      "items": [
+        {
+          "option": "___ books SET price = 3",
+          "answer": "UPDATE"
+        },
+        {
+          "option": "___ UPDATE ON books FROM ana",
+          "answer": "REVOKE"
+        },
+        {
+          "option": "___ FROM books WHERE id = 4 RETURNING id",
+          "answer": "DELETE"
+        },
+        {
+          "option": "___ INTO books (id) VALUES (9)",
+          "answer": "INSERT"
+        },
+        {
+          "option": "___ TO SAVEPOINT before_edit",
+          "answer": "ROLLBACK"
+        },
+        {
+          "option": "___ SAVEPOINT before_edit",
+          "answer": "RELEASE"
+        },
+        {
+          "option": "___ SELECT ON books TO ana",
+          "answer": "GRANT"
+        },
+        {
+          "option": "___ TABLE books ADD COLUMN isbn text",
+          "answer": "ALTER"
+        },
+        {
+          "option": "___ VIEW IF EXISTS old_books",
+          "answer": "DROP"
+        },
+        {
+          "option": "___ TABLE IF NOT EXISTS books (id int)",
+          "answer": "CREATE"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZM1Q7WDWPC3TQ7TJP",
+      "type": "truth",
+      "question": "Does the Kafka Streams 4.0 KStream interface declare this method?",
+      "items": [
+        {
+          "option": "selectKey",
+          "answer": true
+        },
+        {
+          "option": "mapPartitions",
+          "answer": false
+        },
+        {
+          "option": "flatMapValues",
+          "answer": true
+        },
+        {
+          "option": "peek",
+          "answer": true
+        },
+        {
+          "option": "aggregate",
+          "answer": false
+        },
+        {
+          "option": "repartition",
+          "answer": true
+        },
+        {
+          "option": "split",
+          "answer": true
+        },
+        {
+          "option": "reduceByKey",
+          "answer": false
+        },
+        {
+          "option": "windowedBy",
+          "answer": false
+        },
+        {
+          "option": "collect",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV39HMG6RZ26A6CBR7S",
       "type": "number",
-      "question": "PostgreSQL: KiB for N pages of 8 KiB?",
+      "question": "How many bytes does this fixed-size PostgreSQL 17 type use, excluding padding?",
       "answerType": "number",
       "items": [
         {
-          "option": "2",
-          "answer": 16
-        },
-        {
-          "option": "64",
-          "answer": 512
-        },
-        {
-          "option": "1",
+          "option": "bigint",
           "answer": 8
         },
         {
-          "option": "100",
-          "answer": 800
+          "option": "uuid",
+          "answer": 16
         },
         {
-          "option": "128",
-          "answer": 1024
+          "option": "boolean",
+          "answer": 1
         },
         {
-          "option": "10",
-          "answer": 80
+          "option": "integer",
+          "answer": 4
         },
         {
-          "option": "4",
-          "answer": 32
+          "option": "circle",
+          "answer": 24
         },
         {
-          "option": "16",
-          "answer": 128
+          "option": "smallint",
+          "answer": 2
         },
         {
-          "option": "8",
-          "answer": 64
+          "option": "real",
+          "answer": 4
         },
         {
-          "option": "32",
-          "answer": 256
+          "option": "macaddr",
+          "answer": 6
+        },
+        {
+          "option": "double precision",
+          "answer": 8
+        },
+        {
+          "option": "interval",
+          "answer": 16
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY7PGS6H3YBG3B9PW7",
+      "type": "choice",
+      "choices": ["C", "A", "P"],
+      "question": "Which letter of CAP fits the clue?",
+      "items": [
+        {
+          "option": "Every request at a healthy node gets a result",
+          "answer": "A"
+        },
+        {
+          "option": "Reads behave as if there were one atomic copy",
+          "answer": "C"
+        },
+        {
+          "option": "Progress at every nonfailed node",
+          "answer": "A"
+        },
+        {
+          "option": "Operations respect real-time order",
+          "answer": "C"
+        },
+        {
+          "option": "Coping with unlimited message loss",
+          "answer": "P"
+        },
+        {
+          "option": "Returning stale data after a write violates it",
+          "answer": "C"
+        },
+        {
+          "option": "A healthy replica waiting forever violates it",
+          "answer": "A"
+        },
+        {
+          "option": "Linearizability",
+          "answer": "C"
+        },
+        {
+          "option": "Tolerance of a split between data centers",
+          "answer": "P"
+        },
+        {
+          "option": "Resilience to isolated groups of replicas",
+          "answer": "P"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZW4AD884QVZ637SGB",
+      "type": "truth",
+      "question": "Can this name follow USING in CREATE INDEX on a stock PostgreSQL 17 installation?",
+      "items": [
+        {
+          "option": "bloom",
+          "answer": false
+        },
+        {
+          "option": "brin",
+          "answer": true
+        },
+        {
+          "option": "ivfflat",
+          "answer": false
+        },
+        {
+          "option": "gin",
+          "answer": true
+        },
+        {
+          "option": "gist",
+          "answer": true
+        },
+        {
+          "option": "hnsw",
+          "answer": false
+        },
+        {
+          "option": "bitmap",
+          "answer": false
+        },
+        {
+          "option": "btree",
+          "answer": true
+        },
+        {
+          "option": "spgist",
+          "answer": true
+        },
+        {
+          "option": "hash",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2CMW137F3479EQRVJ",
+      "type": "open",
+      "question": "In the SQLite shell, which dot command would you use to…",
+      "items": [
+        {
+          "option": "print CREATE statements for the schema?",
+          "answer": ".schema"
+        },
+        {
+          "option": "load CSV rows into a table?",
+          "answer": ".import"
+        },
+        {
+          "option": "run a file full of SQL commands?",
+          "answer": ".read"
+        },
+        {
+          "option": "list tables?",
+          "answer": ".tables"
+        },
+        {
+          "option": "send just the next query’s output to a file?",
+          "answer": ".once"
+        },
+        {
+          "option": "see a summary of available dot commands?",
+          "answer": ".help"
+        },
+        {
+          "option": "choose a display format such as box or csv?",
+          "answer": ".mode"
+        },
+        {
+          "option": "turn column names on or off?",
+          "answer": ".headers"
+        },
+        {
+          "option": "list attached databases and their files?",
+          "answer": ".databases"
+        },
+        {
+          "option": "export the database as an SQL script?",
+          "answer": ".dump"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M30099KXD5J17YXQEFYF",
+      "type": "open",
+      "question": "A = [1,1,2,2], B = [1,1,3,3]. Fill in the SQL set operator. Ignore order.",
+      "items": [
+        {
+          "option": "B ___ A → [3]",
+          "answer": "EXCEPT"
+        },
+        {
+          "option": "A ___ B → [1]",
+          "answer": "INTERSECT"
+        },
+        {
+          "option": "B ___ B → [1,1,3,3]",
+          "answer": "INTERSECT ALL"
+        },
+        {
+          "option": "A ___ B → [2,2]",
+          "answer": "EXCEPT ALL"
+        },
+        {
+          "option": "A ___ B → [1,1,1,1,2,2,3,3]",
+          "answer": "UNION ALL"
+        },
+        {
+          "option": "A ___ A → [1,1,1,1,2,2,2,2]",
+          "answer": "UNION ALL"
+        },
+        {
+          "option": "A ___ B → [1,2,3]",
+          "answer": "UNION"
+        },
+        {
+          "option": "A ___ B → [2]",
+          "answer": "EXCEPT"
+        },
+        {
+          "option": "B ___ A → [3,3]",
+          "answer": "EXCEPT ALL"
+        },
+        {
+          "option": "A ___ B → [1,1]",
+          "answer": "INTERSECT ALL"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300DQSBPSNMT05AGCW1",
+      "type": "truth",
+      "question": "Does Redis 7.2 recognize this command without any modules?",
+      "items": [
+        {
+          "option": "GETDEL",
+          "answer": true
+        },
+        {
+          "option": "EXPIRETIME",
+          "answer": true
+        },
+        {
+          "option": "ZPOPMIN",
+          "answer": true
+        },
+        {
+          "option": "UNLINK",
+          "answer": true
+        },
+        {
+          "option": "GETTTL",
+          "answer": false
+        },
+        {
+          "option": "LPEEK",
+          "answer": false
+        },
+        {
+          "option": "HPOP",
+          "answer": false
+        },
+        {
+          "option": "GETEX",
+          "answer": true
+        },
+        {
+          "option": "TOUCH",
+          "answer": true
+        },
+        {
+          "option": "COPY",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV2HRG5Q2665PR9PNRH",
+      "type": "order",
+      "question": "In a PostgreSQL SELECT, rank these by written order (1 = first).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "WINDOW",
+          "answer": 8
+        },
+        {
+          "option": "HAVING",
+          "answer": 7
+        },
+        {
+          "option": "FROM",
+          "answer": 4
+        },
+        {
+          "option": "LIMIT",
+          "answer": 10
+        },
+        {
+          "option": "GROUP BY",
+          "answer": 6
+        },
+        {
+          "option": "WITH",
+          "answer": 1
+        },
+        {
+          "option": "SELECT",
+          "answer": 2
+        },
+        {
+          "option": "WHERE",
+          "answer": 5
+        },
+        {
+          "option": "ORDER BY",
+          "answer": 9
+        },
+        {
+          "option": "DISTINCT",
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "01MADVPCV252MJYX94E83KF749",
+      "type": "open",
+      "question": "MongoDB: which string alias does $type use for this BSON type?",
+      "items": [
+        {
+          "option": "128-bit base-10 floating point",
+          "answer": "decimal"
+        },
+        {
+          "option": "Embedded document",
+          "answer": "object"
+        },
+        {
+          "option": "Ordered list of values",
+          "answer": "array"
+        },
+        {
+          "option": "Regular expression",
+          "answer": "regex"
+        },
+        {
+          "option": "64-bit binary floating point",
+          "answer": "double"
+        },
+        {
+          "option": "True or false",
+          "answer": "bool"
+        },
+        {
+          "option": "64-bit integer",
+          "answer": "long"
+        },
+        {
+          "option": "32-bit integer",
+          "answer": "int"
+        },
+        {
+          "option": "UTF-8 text",
+          "answer": "string"
+        },
+        {
+          "option": "Binary data",
+          "answer": "binData"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300DC3QYHVGEBFNYMWR",
+      "type": "truth",
+      "question": "Is this a built-in PostgreSQL 17 window function that requires OVER?",
+      "items": [
+        {
+          "option": "nth_value",
+          "answer": true
+        },
+        {
+          "option": "next_value",
+          "answer": false
+        },
+        {
+          "option": "ratio_to_report",
+          "answer": false
+        },
+        {
+          "option": "percentile_cont",
+          "answer": false
+        },
+        {
+          "option": "row_index",
+          "answer": false
+        },
+        {
+          "option": "row_number",
+          "answer": true
+        },
+        {
+          "option": "ntile",
+          "answer": true
+        },
+        {
+          "option": "last_value",
+          "answer": true
+        },
+        {
+          "option": "lag",
+          "answer": true
+        },
+        {
+          "option": "lead",
+          "answer": true
         }
       ]
     },
     {
       "id": "01MA88M300HVP7QD1T3PNXM83M",
       "type": "choice",
-      "question": "Which database or engine uses this vocabulary?",
-      "choices": [
-        "PostgreSQL",
-        "MySQL",
-        "SQLite",
-        "Redis",
-        "MongoDB"
-      ],
+      "choices": ["SQLite", "MySQL", "Redis", "MongoDB", "PostgreSQL"],
+      "question": "Which database system is behind this tool, file or feature?",
       "items": [
         {
-          "option": "pg_stat_activity",
+          "option": "pg_hba.conf",
           "answer": "PostgreSQL"
         },
         {
-          "option": "BSON documents",
-          "answer": "MongoDB"
-        },
-        {
-          "option": "InnoDB",
-          "answer": "MySQL"
-        },
-        {
-          "option": "RDB snapshot",
+          "option": "BGREWRITEAOF",
           "answer": "Redis"
         },
         {
-          "option": "PRAGMA user_version",
+          "option": "PRAGMA journal_mode",
           "answer": "SQLite"
         },
         {
-          "option": "mysqldump",
+          "option": "local.oplog.rs",
+          "answer": "MongoDB"
+        },
+        {
+          "option": "pg_stat_database",
+          "answer": "PostgreSQL"
+        },
+        {
+          "option": "SHOW ENGINE INNODB STATUS",
           "answer": "MySQL"
         },
         {
-          "option": "AOF rewrite",
+          "option": "InnoDB doublewrite buffer",
+          "answer": "MySQL"
+        },
+        {
+          "option": "dump.rdb",
           "answer": "Redis"
         },
         {
@@ -2009,12 +1871,55 @@
           "answer": "MongoDB"
         },
         {
-          "option": "pg_dump",
-          "answer": "PostgreSQL"
+          "option": "PRAGMA user_version",
+          "answer": "SQLite"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZZS1KMRB437WRGVPNR",
+      "type": "open",
+      "question": "Which PostgreSQL SELECT clause would you use to…",
+      "items": [
+        {
+          "option": "make one group per store and month?",
+          "answer": "GROUP BY"
         },
         {
-          "option": "sqlite_master",
-          "answer": "SQLite"
+          "option": "lock selected rows for an upcoming update?",
+          "answer": "FOR UPDATE"
+        },
+        {
+          "option": "name a reusable PARTITION BY definition?",
+          "answer": "WINDOW"
+        },
+        {
+          "option": "exclude canceled orders before grouping?",
+          "answer": "WHERE"
+        },
+        {
+          "option": "name the source table?",
+          "answer": "FROM"
+        },
+        {
+          "option": "skip the first twenty results?",
+          "answer": "OFFSET"
+        },
+        {
+          "option": "define a common table expression?",
+          "answer": "WITH"
+        },
+        {
+          "option": "keep only groups with at least ten sales?",
+          "answer": "HAVING"
+        },
+        {
+          "option": "sort by surname and then by first name?",
+          "answer": "ORDER BY"
+        },
+        {
+          "option": "cap the output at five rows using one keyword?",
+          "answer": "LIMIT"
         }
       ]
     },

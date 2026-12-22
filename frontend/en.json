@@ -6,197 +6,221 @@
   },
   "questions": [
     {
-      "id": "01MA88M3000CX7DW4RJG8QS0A0",
+      "id": "01MADVCG8N71HKXV1TGH11WACP",
       "type": "open",
-      "question": "HTTP: name the standard reason phrase in English.",
+      "question": "Which HTML element am I? Give the tag name.",
       "items": [
         {
-          "option": "403",
-          "answer": "Forbidden"
+          "option": "I group form controls under a legend",
+          "answer": "fieldset"
         },
         {
-          "option": "302",
-          "answer": "Found"
+          "option": "I label a table, not a figure",
+          "answer": "caption"
         },
         {
-          "option": "202",
-          "answer": "Accepted"
+          "option": "I hold one item of an ordered list",
+          "answer": "li"
         },
         {
-          "option": "304",
-          "answer": "Not Modified"
+          "option": "I show how much of a task is complete",
+          "answer": "progress"
         },
         {
-          "option": "201",
-          "answer": "Created"
+          "option": "I provide the visible label of a details widget",
+          "answer": "summary"
         },
         {
-          "option": "301",
-          "answer": "Moved Permanently"
+          "option": "I mark a line break, not a new paragraph",
+          "answer": "br"
         },
         {
-          "option": "400",
-          "answer": "Bad Request"
+          "option": "I link to another page with href around text",
+          "answer": "a"
         },
         {
-          "option": "204",
-          "answer": "No Content"
+          "option": "I offer suggestions to an input via its list ID",
+          "answer": "datalist"
         },
         {
-          "option": "200",
-          "answer": "OK"
+          "option": "I embed a page inside another page",
+          "answer": "iframe"
         },
         {
-          "option": "404",
-          "answer": "Not Found"
+          "option": "My text appears on the browser tab",
+          "answer": "title"
         }
       ]
     },
     {
       "id": "01MA88M300A325DCZ12FNR9BGE",
       "type": "number",
-      "question": "HTTP: which status code?",
+      "question": "Which HTTP status code belongs in this response?",
       "answerType": "number",
       "items": [
         {
-          "option": "Bad Gateway",
-          "answer": 502
+          "option": "Resource not found",
+          "answer": 404
         },
         {
-          "option": "Unauthorized",
-          "answer": 401
-        },
-        {
-          "option": "Gone",
-          "answer": 410
-        },
-        {
-          "option": "Internal Server Error",
-          "answer": 500
-        },
-        {
-          "option": "Request Timeout",
-          "answer": 408
-        },
-        {
-          "option": "Too Many Requests",
+          "option": "Too many requests",
           "answer": 429
         },
         {
-          "option": "Method Not Allowed",
+          "option": "Bad gateway",
+          "answer": 502
+        },
+        {
+          "option": "Not modified since the cached copy",
+          "answer": 304
+        },
+        {
+          "option": "Request accepted for later processing",
+          "answer": 202
+        },
+        {
+          "option": "New resource created",
+          "answer": 201
+        },
+        {
+          "option": "Method not allowed for this resource",
           "answer": 405
         },
         {
-          "option": "Gateway Timeout",
-          "answer": 504
+          "option": "Moved permanently (classic code, not 308)",
+          "answer": 301
         },
         {
-          "option": "Conflict",
-          "answer": 409
+          "option": "Internal server error",
+          "answer": 500
         },
         {
-          "option": "Service Unavailable",
-          "answer": 503
+          "option": "Success, with no content",
+          "answer": 204
         }
       ]
     },
     {
-      "id": "01MA88M300H4BX20C9NPMNH0PC",
-      "type": "choice",
-      "question": "HTTP: classify the status code.",
-      "choices": [
-        "Informational",
-        "Success",
-        "Redirection",
-        "Client error",
-        "Server error"
-      ],
+      "id": "01MADVCG8N2JXJJ4HBK845P6A9",
+      "type": "color",
+      "question": "Which CSS color is this? Give its English keyword.",
+      "answerType": "svg-image",
       "items": [
         {
-          "option": "422",
-          "answer": "Client error"
+          "option": "#0000FF",
+          "answer": {
+            "alt": "blue",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#0000FF\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "103",
-          "answer": "Informational"
+          "option": "#FFD700",
+          "answer": {
+            "alt": "gold",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FFD700\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "507",
-          "answer": "Server error"
+          "option": "#663399",
+          "answer": {
+            "alt": "rebeccapurple",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#663399\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "101",
-          "answer": "Informational"
+          "option": "#800000",
+          "answer": {
+            "alt": "maroon",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#800000\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "503",
-          "answer": "Server error"
+          "option": "#FFA500",
+          "answer": {
+            "alt": "orange",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FFA500\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "308",
-          "answer": "Redirection"
+          "option": "#FF6347",
+          "answer": {
+            "alt": "tomato",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FF6347\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "451",
-          "answer": "Client error"
+          "option": "#FFC0CB",
+          "answer": {
+            "alt": "pink",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FFC0CB\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "207",
-          "answer": "Success"
+          "option": "#FFFFFF",
+          "answer": {
+            "alt": "white",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "307",
-          "answer": "Redirection"
+          "option": "#FF0000",
+          "answer": {
+            "alt": "red",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#FF0000\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         },
         {
-          "option": "206",
-          "answer": "Success"
+          "option": "#00FF00",
+          "answer": {
+            "alt": "lime",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#00FF00\" stroke=\"#777\" stroke-width=\"1\"/></svg>"
+          }
         }
       ]
     },
     {
-      "id": "01MA88M300BAGEFWNJWXS34ZA8",
+      "id": "01MADVCG8N6DPEAYR420WRSS6J",
       "type": "truth",
-      "question": "Is this HTTP method idempotent by definition?",
+      "question": "Is this a standard value of the type attribute on an HTML input?",
       "items": [
         {
-          "option": "CONNECT",
+          "option": "dropdown",
           "answer": false
         },
         {
-          "option": "DELETE",
-          "answer": true
-        },
-        {
-          "option": "PATCH",
+          "option": "phone",
           "answer": false
         },
         {
-          "option": "PROPFIND",
+          "option": "hidden",
           "answer": true
         },
         {
-          "option": "POST",
+          "option": "currency",
           "answer": false
         },
         {
-          "option": "PUT",
+          "option": "color",
           "answer": true
         },
         {
-          "option": "HEAD",
+          "option": "range",
           "answer": true
         },
         {
-          "option": "TRACE",
+          "option": "month",
           "answer": true
         },
         {
-          "option": "GET",
+          "option": "date",
           "answer": true
         },
         {
-          "option": "OPTIONS",
+          "option": "slider",
+          "answer": false
+        },
+        {
+          "option": "email",
           "answer": true
         }
       ]
@@ -204,135 +228,121 @@
     {
       "id": "01MA88M300S2N9WEQ2JBNK4ETJ",
       "type": "open",
-      "question": "HTTP: name the header for this purpose.",
+      "question": "Which HTTP header would you use for this?",
       "items": [
         {
-          "option": "Server sets a cookie",
+          "option": "Store a session ID with the HttpOnly flag",
           "answer": "Set-Cookie"
         },
         {
-          "option": "Delay before retry",
-          "answer": "Retry-After"
+          "option": "Identify the browser making the request",
+          "answer": "User-Agent"
         },
         {
-          "option": "Redirect target URI",
-          "answer": "Location"
-        },
-        {
-          "option": "Send stored cookies",
-          "answer": "Cookie"
-        },
-        {
-          "option": "Accepted media types",
-          "answer": "Accept"
-        },
-        {
-          "option": "Response media type",
+          "option": "Label a response as text/html",
           "answer": "Content-Type"
         },
         {
-          "option": "Representation entity tag",
-          "answer": "ETag"
+          "option": "Point to the destination of a 302 redirect",
+          "answer": "Location"
         },
         {
-          "option": "Body length in bytes",
+          "option": "Suggest a wait after a 503",
+          "answer": "Retry-After"
+        },
+        {
+          "option": "Give the size of the message body in bytes",
           "answer": "Content-Length"
         },
         {
-          "option": "Cache directives",
+          "option": "List the languages the client prefers",
+          "answer": "Accept-Language"
+        },
+        {
+          "option": "Set max-age for a cached response",
           "answer": "Cache-Control"
         },
         {
-          "option": "Preferred languages",
-          "answer": "Accept-Language"
+          "option": "Return stored name=value pairs to the server",
+          "answer": "Cookie"
+        },
+        {
+          "option": "List supported methods in a 405 response",
+          "answer": "Allow"
         }
       ]
     },
     {
-      "id": "01MA88M301FM7JC0VV4AN3Y2KK",
-      "type": "choice",
-      "question": "Where does this name belong?",
-      "choices": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "HTTP",
-        "DNS"
-      ],
+      "id": "01MADVCG8PSARPNSB6KQ8WTAN4",
+      "type": "order",
+      "question": "Rank these CSS selectors by specificity (1 = lowest).",
+      "answerType": "number",
       "items": [
         {
-          "option": "AAAA",
-          "answer": "DNS"
+          "option": ".note:hover",
+          "answer": 7
         },
         {
-          "option": "Array.from",
-          "answer": "JavaScript"
+          "option": "p.note",
+          "answer": 5
         },
         {
-          "option": "Retry-After",
-          "answer": "HTTP"
+          "option": "#intro",
+          "answer": 8
         },
         {
-          "option": "<canvas>",
-          "answer": "HTML"
+          "option": "*",
+          "answer": 1
         },
         {
-          "option": "If-None-Match",
-          "answer": "HTTP"
+          "option": "main p",
+          "answer": 3
         },
         {
-          "option": "z-index",
-          "answer": "CSS"
+          "option": "article p.note",
+          "answer": 6
         },
         {
-          "option": "Promise.all",
-          "answer": "JavaScript"
+          "option": "p#intro",
+          "answer": 9
         },
         {
-          "option": "flex-wrap",
-          "answer": "CSS"
+          "option": ".note",
+          "answer": 4
         },
         {
-          "option": "<article>",
-          "answer": "HTML"
+          "option": "#intro.note",
+          "answer": 10
         },
         {
-          "option": "CNAME",
-          "answer": "DNS"
+          "option": "p",
+          "answer": 2
         }
       ]
     },
     {
       "id": "01MA88M301A7JVMYREHN820G2N",
       "type": "truth",
-      "question": "Is this literal valid JSON on its own?",
+      "question": "Can a standard JSON parser read this entire value as written?",
       "items": [
         {
-          "option": "-1.5e2",
+          "option": "0",
           "answer": true
         },
         {
-          "option": "true",
-          "answer": true
+          "option": "{ok:1}",
+          "answer": false
         },
         {
           "option": "[]",
           "answer": true
         },
         {
-          "option": "{'a':1}",
+          "option": "True",
           "answer": false
         },
         {
-          "option": "{\"a\":1}",
-          "answer": true
-        },
-        {
-          "option": "NaN",
-          "answer": false
-        },
-        {
-          "option": "null",
+          "option": "{\"ok\":1}",
           "answer": true
         },
         {
@@ -340,58 +350,72 @@
           "answer": false
         },
         {
-          "option": "\"hello\"",
+          "option": "[1, false]",
           "answer": true
         },
         {
-          "option": "undefined",
-          "answer": false
+          "option": "null",
+          "answer": true
+        },
+        {
+          "option": "-2.5e+3",
+          "answer": true
+        },
+        {
+          "option": "\"true\"",
+          "answer": true
         }
       ]
     },
     {
       "id": "01MA88M310KEEJBWWRFYKGE189",
-      "type": "open",
-      "question": "JavaScript: what string does typeof return?",
+      "type": "choice",
+      "question": "What string does JavaScript’s typeof return for this expression?",
+      "choices": [
+        "number",
+        "string",
+        "function",
+        "object"
+      ],
       "items": [
         {
-          "option": "typeof true",
-          "answer": "boolean"
-        },
-        {
-          "option": "typeof Symbol()",
-          "answer": "symbol"
-        },
-        {
-          "option": "typeof []",
-          "answer": "object"
-        },
-        {
-          "option": "typeof null",
-          "answer": "object"
-        },
-        {
-          "option": "typeof undefined",
-          "answer": "undefined"
-        },
-        {
-          "option": "typeof NaN",
-          "answer": "number"
-        },
-        {
-          "option": "typeof (()=>1)",
-          "answer": "function"
-        },
-        {
-          "option": "typeof \"3\"",
+          "option": "\"abc\"[0]",
           "answer": "string"
         },
         {
-          "option": "typeof 3n",
-          "answer": "bigint"
+          "option": "(() => 1)",
+          "answer": "function"
         },
         {
-          "option": "typeof /x/",
+          "option": "Math.max",
+          "answer": "function"
+        },
+        {
+          "option": "Math.PI",
+          "answer": "number"
+        },
+        {
+          "option": "null",
+          "answer": "object"
+        },
+        {
+          "option": "[]",
+          "answer": "object"
+        },
+        {
+          "option": "NaN",
+          "answer": "number"
+        },
+        {
+          "option": "42",
+          "answer": "number"
+        },
+        {
+          "option": "`42`",
+          "answer": "string"
+        },
+        {
+          "option": "/abc/",
           "answer": "object"
         }
       ]
@@ -399,38 +423,18 @@
     {
       "id": "01MA88M31YTP3YYT7DGYQKS0GC",
       "type": "truth",
-      "question": "JavaScript: does this evaluate to true?",
+      "question": "Does this JavaScript expression evaluate to true?",
       "items": [
         {
+          "option": "Boolean(\"0\")",
+          "answer": true
+        },
+        {
+          "option": "\"10\" < \"2\"",
+          "answer": true
+        },
+        {
           "option": "Boolean(\"\")",
-          "answer": false
-        },
-        {
-          "option": "null == undefined",
-          "answer": true
-        },
-        {
-          "option": "Boolean([])",
-          "answer": true
-        },
-        {
-          "option": "\"2\" > \"10\"",
-          "answer": true
-        },
-        {
-          "option": "0 == false",
-          "answer": true
-        },
-        {
-          "option": "1 + \"2\" === \"12\"",
-          "answer": true
-        },
-        {
-          "option": "Object.is(NaN, NaN)",
-          "answer": true
-        },
-        {
-          "option": "0 === false",
           "answer": false
         },
         {
@@ -440,6 +444,26 @@
         {
           "option": "[] === []",
           "answer": false
+        },
+        {
+          "option": "1 + \"2\" === 3",
+          "answer": false
+        },
+        {
+          "option": "null === undefined",
+          "answer": false
+        },
+        {
+          "option": "0 == false",
+          "answer": true
+        },
+        {
+          "option": "Object.is(NaN, NaN)",
+          "answer": true
+        },
+        {
+          "option": "[1] == 1",
+          "answer": true
         }
       ]
     },

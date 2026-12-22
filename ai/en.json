@@ -8,148 +8,148 @@
     {
       "id": "01MA88M2ZY1RD35SF2N3NMGHRQ",
       "type": "open",
-      "question": "Expand the AI acronym in English.",
+      "question": "Which English word is missing from this AI term?",
       "items": [
         {
-          "option": "VAE",
-          "answer": "Variational Autoencoder"
+          "option": "VAE · Variational …",
+          "answer": "Autoencoder"
         },
         {
-          "option": "AGI",
-          "answer": "Artificial General Intelligence"
+          "option": "RNN · … Neural Network",
+          "answer": "Recurrent"
         },
         {
-          "option": "RNN",
-          "answer": "Recurrent Neural Network"
+          "option": "AGI · Artificial … Intelligence",
+          "answer": "General"
         },
         {
-          "option": "CNN",
-          "answer": "Convolutional Neural Network"
+          "option": "LSTM · Long Short-Term …",
+          "answer": "Memory"
         },
         {
-          "option": "LSTM",
-          "answer": "Long Short-Term Memory"
+          "option": "CNN · … Neural Network",
+          "answer": "Convolutional"
         },
         {
-          "option": "GAN",
-          "answer": "Generative Adversarial Network"
+          "option": "GAN · Generative … Network",
+          "answer": "Adversarial"
         },
         {
-          "option": "LLM",
-          "answer": "Large Language Model"
+          "option": "MLP · Multilayer …",
+          "answer": "Perceptron"
         },
         {
-          "option": "NLP",
-          "answer": "Natural Language Processing"
+          "option": "RAG · …-Augmented Generation",
+          "answer": "Retrieval"
         },
         {
-          "option": "MLP",
-          "answer": "Multilayer Perceptron"
+          "option": "LLM · Large … Model",
+          "answer": "Language"
         },
         {
-          "option": "RAG",
-          "answer": "Retrieval-Augmented Generation"
+          "option": "NLP · Natural Language …",
+          "answer": "Processing"
         }
       ]
     },
     {
-      "id": "01MA88M2ZY102TKP8Z47AJZ6T5",
-      "type": "open",
-      "question": "Give the abbreviation for each LLM term.",
+      "id": "01MADVDS3GMKC0W5XQQRMSRQGM",
+      "type": "truth",
+      "question": "Is this one of the ten class labels in the original CIFAR-10 image dataset?",
       "items": [
         {
-          "option": "Supervised Fine-Tuning",
-          "answer": "SFT"
+          "option": "Ship",
+          "answer": true
         },
         {
-          "option": "Low-Rank Adaptation",
-          "answer": "LoRA"
+          "option": "Rabbit",
+          "answer": false
         },
         {
-          "option": "Byte Pair Encoding",
-          "answer": "BPE"
+          "option": "Frog",
+          "answer": true
         },
         {
-          "option": "Chain of Thought",
-          "answer": "CoT"
+          "option": "Train",
+          "answer": false
         },
         {
-          "option": "Reinforcement Learning from Human Feedback",
-          "answer": "RLHF"
+          "option": "Deer",
+          "answer": true
         },
         {
-          "option": "Bidirectional Encoder Representations from Transformers",
-          "answer": "BERT"
+          "option": "Cat",
+          "answer": true
         },
         {
-          "option": "Model Context Protocol",
-          "answer": "MCP"
+          "option": "Truck",
+          "answer": true
         },
         {
-          "option": "Direct Preference Optimization",
-          "answer": "DPO"
+          "option": "Bird",
+          "answer": true
         },
         {
-          "option": "Mixture of Experts",
-          "answer": "MoE"
+          "option": "Fish",
+          "answer": false
         },
         {
-          "option": "Generative Pre-trained Transformer",
-          "answer": "GPT"
+          "option": "Bicycle",
+          "answer": false
         }
       ]
     },
     {
       "id": "01MA88M2ZYY9E3Q6VZ6CDP35XX",
       "type": "open",
-      "question": "Which organization introduced this model family?",
+      "question": "Which company launched both of these AI products?",
       "items": [
         {
-          "option": "Command R",
-          "answer": "Cohere"
-        },
-        {
-          "option": "Claude",
-          "answer": "Anthropic"
-        },
-        {
-          "option": "Qwen",
-          "answer": "Alibaba"
-        },
-        {
-          "option": "ERNIE",
-          "answer": "Baidu"
-        },
-        {
-          "option": "GPT-4",
+          "option": "Whisper + DALL·E",
           "answer": "OpenAI"
         },
         {
-          "option": "Llama",
+          "option": "Llama 3 + Segment Anything",
           "answer": "Meta"
         },
         {
-          "option": "Gemini",
-          "answer": "Google DeepMind"
-        },
-        {
-          "option": "Mixtral",
+          "option": "Mixtral 8x7B + Codestral",
           "answer": "Mistral AI"
         },
         {
-          "option": "Phi",
+          "option": "Gemini 1.5 + Gemma",
+          "answer": "Google"
+        },
+        {
+          "option": "Qwen2 + QwQ-32B",
+          "answer": "Alibaba"
+        },
+        {
+          "option": "Phi-3 + Florence-2",
           "answer": "Microsoft"
         },
         {
-          "option": "Grok",
+          "option": "Grok-2 + Grok-1",
           "answer": "xAI"
+        },
+        {
+          "option": "ERNIE 4.0 + ERNIE Bot",
+          "answer": "Baidu"
+        },
+        {
+          "option": "Command R + Embed v3",
+          "answer": "Cohere"
+        },
+        {
+          "option": "Claude Opus 4 + Claude 3 Haiku",
+          "answer": "Anthropic"
         }
       ]
     },
     {
       "id": "01MA88M2ZYFXD28B2Q58057TD0",
       "type": "choice",
-      "question": "Which learning paradigm is described?",
+      "question": "How is the system learning from these examples?",
       "choices": [
         "Supervised",
         "Unsupervised",
@@ -157,328 +157,170 @@
       ],
       "items": [
         {
-          "option": "Regression on labeled targets",
-          "answer": "Supervised"
-        },
-        {
-          "option": "Robot learns from rewards",
-          "answer": "Reinforcement"
-        },
-        {
-          "option": "K-means on raw vectors",
+          "option": "Discover topics in an untagged news archive",
           "answer": "Unsupervised"
         },
         {
-          "option": "Predict known sale prices",
-          "answer": "Supervised"
-        },
-        {
-          "option": "DBSCAN clustering",
+          "option": "Find shopping habits with k-means",
           "answer": "Unsupervised"
         },
         {
-          "option": "Fit labeled image classes",
-          "answer": "Supervised"
-        },
-        {
-          "option": "Policy learns from game score",
+          "option": "A drone earns points for soft landings",
           "answer": "Reinforcement"
         },
         {
-          "option": "Labeled spam examples",
+          "option": "Fit a curve to past house sale prices",
           "answer": "Supervised"
         },
         {
-          "option": "Q-learning",
+          "option": "A chess bot updates its policy after wins and losses",
           "answer": "Reinforcement"
         },
         {
-          "option": "PCA without labels",
+          "option": "Match scans to radiologists’ diagnoses",
+          "answer": "Supervised"
+        },
+        {
+          "option": "Imitate a pianist from paired scores and recordings",
+          "answer": "Supervised"
+        },
+        {
+          "option": "Reduce dimensions with PCA on raw sensor readings",
           "answer": "Unsupervised"
+        },
+        {
+          "option": "Learn from emails marked as spam or legitimate",
+          "answer": "Supervised"
+        },
+        {
+          "option": "Learn routes with a penalty for each wrong turn",
+          "answer": "Reinforcement"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYZ8TAHGGD98EZFYSF",
-      "type": "choice",
-      "question": "What kind of prediction is requested?",
-      "choices": [
-        "Classification",
-        "Regression",
-        "Clustering"
-      ],
-      "items": [
-        {
-          "option": "Spam or ham",
-          "answer": "Classification"
-        },
-        {
-          "option": "Discover customer segments",
-          "answer": "Clustering"
-        },
-        {
-          "option": "Price in euros",
-          "answer": "Regression"
-        },
-        {
-          "option": "Group unlabeled articles",
-          "answer": "Clustering"
-        },
-        {
-          "option": "Fraud yes/no",
-          "answer": "Classification"
-        },
-        {
-          "option": "Latency in ms",
-          "answer": "Regression"
-        },
-        {
-          "option": "Cat or dog",
-          "answer": "Classification"
-        },
-        {
-          "option": "Language ID",
-          "answer": "Classification"
-        },
-        {
-          "option": "Find natural groups of songs",
-          "answer": "Clustering"
-        },
-        {
-          "option": "Tomorrow’s temperature",
-          "answer": "Regression"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZY5619MHTXEGGT0JNN",
-      "type": "choice",
-      "question": "Binary classifier: actual → predicted. Which outcome?",
-      "choices": [
-        "TP",
-        "TN",
-        "FP",
-        "FN"
-      ],
-      "items": [
-        {
-          "option": "0 → 0",
-          "answer": "TN"
-        },
-        {
-          "option": "− → +",
-          "answer": "FP"
-        },
-        {
-          "option": "+ → +",
-          "answer": "TP"
-        },
-        {
-          "option": "1 → 0",
-          "answer": "FN"
-        },
-        {
-          "option": "0 → 1",
-          "answer": "FP"
-        },
-        {
-          "option": "True → False",
-          "answer": "FN"
-        },
-        {
-          "option": "False → True",
-          "answer": "FP"
-        },
-        {
-          "option": "− → −",
-          "answer": "TN"
-        },
-        {
-          "option": "+ → −",
-          "answer": "FN"
-        },
-        {
-          "option": "1 → 1",
-          "answer": "TP"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYBGAW7GGHSSYX8VBX",
-      "type": "choice",
-      "question": "Which binary classification metric is this?",
-      "choices": [
-        "Precision",
-        "Recall",
-        "Specificity",
-        "Accuracy",
-        "F1"
-      ],
-      "items": [
-        {
-          "option": "TNR",
-          "answer": "Specificity"
-        },
-        {
-          "option": "1 − error rate",
-          "answer": "Accuracy"
-        },
-        {
-          "option": "2PR/(P+R)",
-          "answer": "F1"
-        },
-        {
-          "option": "2TP/(2TP+FP+FN)",
-          "answer": "F1"
-        },
-        {
-          "option": "TP/(TP+FN)",
-          "answer": "Recall"
-        },
-        {
-          "option": "TN/(TN+FP)",
-          "answer": "Specificity"
-        },
-        {
-          "option": "TPR",
-          "answer": "Recall"
-        },
-        {
-          "option": "TP/(TP+FP)",
-          "answer": "Precision"
-        },
-        {
-          "option": "PPV",
-          "answer": "Precision"
-        },
-        {
-          "option": "(TP+TN)/N",
-          "answer": "Accuracy"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYWY4EPD385Y7VEDDP",
-      "type": "number",
-      "question": "TP and FP counts: precision as a percentage?",
+      "id": "01MADVDS3GCJPJ4DC60DF1TPW5",
+      "type": "order",
+      "question": "Rank these AI papers by first appearance on arXiv (1 = earliest).",
       "answerType": "number",
       "items": [
         {
-          "option": "3 / 1",
-          "answer": 75
+          "option": "Deep Residual Learning for Image Recognition",
+          "answer": 3
         },
         {
-          "option": "2 / 6",
-          "answer": 25
+          "option": "Learning Transferable Visual Models… (CLIP)",
+          "answer": 8
         },
         {
-          "option": "17 / 3",
-          "answer": 85
+          "option": "Auto-Encoding Variational Bayes",
+          "answer": 1
         },
         {
-          "option": "9 / 1",
-          "answer": 90
+          "option": "Exploring the Limits of Transfer Learning… (T5)",
+          "answer": 6
         },
         {
-          "option": "19 / 1",
-          "answer": 95
+          "option": "Generative Adversarial Networks",
+          "answer": 2
         },
         {
-          "option": "7 / 0",
-          "answer": 100
+          "option": "LLaMA: Open and Efficient Foundation Language Models",
+          "answer": 9
         },
         {
-          "option": "12 / 3",
-          "answer": 80
+          "option": "BERT: Pre-training of Deep Bidirectional Transformers…",
+          "answer": 5
         },
         {
-          "option": "4 / 4",
-          "answer": 50
+          "option": "Attention Is All You Need",
+          "answer": 4
         },
         {
-          "option": "0 / 8",
-          "answer": 0
+          "option": "DeepSeek-V2: A Strong, Economical, and Efficient…",
+          "answer": 10
         },
         {
-          "option": "1 / 4",
-          "answer": 20
+          "option": "Language Models are Few-Shot Learners",
+          "answer": 7
         }
       ]
     },
     {
-      "id": "01MA88M2ZY78ANQQVHG035XYP7",
-      "type": "choice",
-      "question": "Classic Transformer: what is this component for?",
-      "choices": [
-        "Q",
-        "K",
-        "V",
-        "Positional encoding",
-        "Causal mask"
-      ],
+      "id": "01MADVDS3GFQPH5HR2SD3YV68D",
+      "type": "open",
+      "question": "In which game did the AI take on human opponents?",
       "items": [
         {
-          "option": "Left operand in QKᵀ",
-          "answer": "Q"
+          "option": "OpenAI Five",
+          "answer": "Dota 2"
         },
         {
-          "option": "Encode token order",
-          "answer": "Positional encoding"
+          "option": "AlphaStar",
+          "answer": "StarCraft II"
         },
         {
-          "option": "Sinusoids in original model",
-          "answer": "Positional encoding"
+          "option": "DeepMind vs. Lee Sedol (2016)",
+          "answer": "Go"
         },
         {
-          "option": "Hide future tokens",
-          "answer": "Causal mask"
+          "option": "IBM Watson",
+          "answer": "Jeopardy!"
         },
         {
-          "option": "Block attention to later positions",
-          "answer": "Causal mask"
+          "option": "Sony’s Sophy (2021 races)",
+          "answer": "Gran Turismo Sport"
         },
         {
-          "option": "Key vector",
-          "answer": "K"
+          "option": "Cicero (Meta)",
+          "answer": "Diplomacy"
         },
         {
-          "option": "Weighted sum source",
-          "answer": "V"
+          "option": "Libratus",
+          "answer": "Poker"
         },
         {
-          "option": "Value vector",
-          "answer": "V"
+          "option": "BKG 9.8",
+          "answer": "Backgammon"
         },
         {
-          "option": "Query vector",
-          "answer": "Q"
+          "option": "Chinook",
+          "answer": "Checkers"
         },
         {
-          "option": "Transposed operand in QKᵀ",
-          "answer": "K"
+          "option": "Deep Blue",
+          "answer": "Chess"
         }
       ]
     },
     {
       "id": "01MA88M2ZYS25FTZWX1NZG99AS",
       "type": "truth",
-      "question": "Is this a neural network activation function?",
+      "question": "Does PyTorch 2.8 list this torch.nn layer under non-linear activations?",
       "items": [
         {
-          "option": "Tanh",
+          "option": "Tanhshrink",
           "answer": true
         },
         {
-          "option": "BatchNorm",
+          "option": "MaxPool2d",
           "answer": false
         },
         {
-          "option": "ReLU",
+          "option": "SiLU",
           "answer": true
         },
         {
-          "option": "AdamW",
+          "option": "LayerNorm",
           "answer": false
+        },
+        {
+          "option": "Softplus",
+          "answer": true
+        },
+        {
+          "option": "PReLU",
+          "answer": true
         },
         {
           "option": "Dropout",
@@ -489,520 +331,635 @@
           "answer": true
         },
         {
-          "option": "Leaky ReLU",
+          "option": "Mish",
           "answer": true
         },
         {
-          "option": "SiLU",
-          "answer": true
-        },
-        {
-          "option": "RMSprop",
-          "answer": false
-        },
-        {
-          "option": "Sigmoid",
+          "option": "Hardtanh",
           "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M2ZYWYVB9ZZ8SHKYQZYH",
-      "type": "truth",
-      "question": "Is this a gradient-based optimizer?",
+      "id": "01MA88M2ZYBGAW7GGHSSYX8VBX",
+      "type": "open",
+      "question": "Name the binary classifier metric. Take fraud as the positive class.",
       "items": [
         {
-          "option": "Cross-entropy",
+          "option": "Harmonic mean of precision and recall",
+          "answer": "F1"
+        },
+        {
+          "option": "Area under the ROC curve",
+          "answer": "ROC AUC"
+        },
+        {
+          "option": "Mean of sensitivity and specificity",
+          "answer": "Balanced accuracy"
+        },
+        {
+          "option": "Share of valid payments correctly cleared",
+          "answer": "Specificity"
+        },
+        {
+          "option": "What fraction of cleared payments are valid?",
+          "answer": "Negative predictive value"
+        },
+        {
+          "option": "Share of fraud that slips through",
+          "answer": "False negative rate"
+        },
+        {
+          "option": "What fraction of all fraud triggers an alert?",
+          "answer": "Recall"
+        },
+        {
+          "option": "What fraction of alerts flag real fraud?",
+          "answer": "Precision"
+        },
+        {
+          "option": "Share of all decisions that are correct",
+          "answer": "Accuracy"
+        },
+        {
+          "option": "Share of valid payments that trigger an alert",
+          "answer": "False positive rate"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY78ANQQVHG035XYP7",
+      "type": "open",
+      "question": "Inside the base Transformer in “Attention Is All You Need” (2017)…",
+      "items": [
+        {
+          "option": "Which activation sits between the two linear maps?",
+          "answer": "ReLU"
+        },
+        {
+          "option": "What is the embedding dimension?",
+          "answer": "512"
+        },
+        {
+          "option": "Which optimizer did the authors use?",
+          "answer": "Adam"
+        },
+        {
+          "option": "What turns attention scores into probabilities?",
+          "answer": "Softmax"
+        },
+        {
+          "option": "What does K stand for in Q, K, V?",
+          "answer": "Keys"
+        },
+        {
+          "option": "How many warmup steps did training use?",
+          "answer": "4000"
+        },
+        {
+          "option": "How many layers make up the encoder?",
+          "answer": "6"
+        },
+        {
+          "option": "Which half blocks attention to future tokens?",
+          "answer": "Decoder"
+        },
+        {
+          "option": "How many heads run in parallel per attention block?",
+          "answer": "8"
+        },
+        {
+          "option": "Which two functions encode position?",
+          "answer": "Sine and cosine"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY5619MHTXEGGT0JNN",
+      "type": "choice",
+      "question": "A spam filter treats spam as positive. How did it do on this email?",
+      "choices": [
+        "True positive",
+        "True negative",
+        "False positive",
+        "False negative"
+      ],
+      "items": [
+        {
+          "option": "A requested password reset gets through",
+          "answer": "True negative"
+        },
+        {
+          "option": "A real invoice lands in junk",
+          "answer": "False positive"
+        },
+        {
+          "option": "A newsletter you signed up for lands in junk",
+          "answer": "False positive"
+        },
+        {
+          "option": "A friend’s invitation gets quarantined",
+          "answer": "False positive"
+        },
+        {
+          "option": "An unwanted mass mailing gets through",
+          "answer": "False negative"
+        },
+        {
+          "option": "A booked flight’s boarding pass arrives normally",
+          "answer": "True negative"
+        },
+        {
+          "option": "A scam asking for bank details gets blocked",
+          "answer": "True positive"
+        },
+        {
+          "option": "An unsolicited pill ad gets blocked",
+          "answer": "True positive"
+        },
+        {
+          "option": "A fake lottery win reaches the inbox",
+          "answer": "False negative"
+        },
+        {
+          "option": "A phishing email gets flagged as junk",
+          "answer": "True positive"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZY102TKP8Z47AJZ6T5",
+      "type": "open",
+      "question": "Which English abbreviation fits this clue about language models?",
+      "items": [
+        {
+          "option": "Prompting with a chain of reasoning steps",
+          "answer": "CoT"
+        },
+        {
+          "option": "Anthropic’s protocol for connecting AI to tools",
+          "answer": "MCP"
+        },
+        {
+          "option": "Google’s masked language model from 2018",
+          "answer": "BERT"
+        },
+        {
+          "option": "Adapts weights via two low-rank matrices",
+          "answer": "LoRA"
+        },
+        {
+          "option": "Reinforcement learning guided by human ratings",
+          "answer": "RLHF"
+        },
+        {
+          "option": "Fine-tuning on labeled demonstrations",
+          "answer": "SFT"
+        },
+        {
+          "option": "OpenAI’s generative pre-trained Transformer",
+          "answer": "GPT"
+        },
+        {
+          "option": "Rafailov’s method for optimizing preferences directly",
+          "answer": "DPO"
+        },
+        {
+          "option": "Tokenizer that repeatedly merges frequent pairs",
+          "answer": "BPE"
+        },
+        {
+          "option": "Architecture with a router that selects experts",
+          "answer": "MoE"
+        }
+      ]
+    },
+    {
+      "id": "01MADVDS3GR3N8WHKN4H2JQMRV",
+      "type": "truth",
+      "question": "Is this English word a single token in google-bert/bert-base-uncased?",
+      "items": [
+        {
+          "option": "smartphone",
+          "answer": true
+        },
+        {
+          "option": "bitcoin",
           "answer": false
         },
         {
-          "option": "RMSprop",
-          "answer": true
-        },
-        {
-          "option": "BPE",
+          "option": "selfie",
           "answer": false
         },
         {
-          "option": "AdamW",
+          "option": "drone",
           "answer": true
         },
         {
-          "option": "SGD",
+          "option": "twitter",
           "answer": true
         },
         {
-          "option": "K-means",
+          "option": "emoji",
           "answer": false
         },
         {
-          "option": "Softmax",
+          "option": "podcast",
+          "answer": true
+        },
+        {
+          "option": "hacker",
+          "answer": true
+        },
+        {
+          "option": "instagram",
           "answer": false
         },
         {
-          "option": "Lion",
-          "answer": true
-        },
-        {
-          "option": "Adam",
-          "answer": true
-        },
-        {
-          "option": "AdaGrad",
+          "option": "youtube",
           "answer": true
         }
       ]
     },
     {
       "id": "01MA88M2ZY2M9KHGC9ZEPCYNC7",
-      "type": "choice",
-      "question": "Which part of a classic RAG pipeline does this?",
-      "choices": [
-        "Chunking",
-        "Embedding",
-        "Retrieval",
-        "Reranking",
-        "Generation"
-      ],
+      "type": "open",
+      "question": "What’s the term for this part of a document search or RAG system?",
       "items": [
         {
-          "option": "Rescore candidates",
-          "answer": "Reranking"
+          "option": "Classic lexical scoring formula with k₁ and b",
+          "answer": "BM25"
         },
         {
-          "option": "Map query to vector",
+          "option": "Link from an answer to its supporting source",
+          "answer": "Citation"
+        },
+        {
+          "option": "Token budget shared by the prompt and the reply",
+          "answer": "Context window"
+        },
+        {
+          "option": "Model that jointly encodes a query and a passage",
+          "answer": "Cross-encoder"
+        },
+        {
+          "option": "Mixing keyword and vector search",
+          "answer": "Hybrid search"
+        },
+        {
+          "option": "Dense vector representing a passage’s meaning",
           "answer": "Embedding"
         },
         {
-          "option": "Create overlapping text windows",
-          "answer": "Chunking"
-        },
-        {
-          "option": "Cross-encoder sorts candidates",
+          "option": "Sorting retrieved passages again with a second model",
           "answer": "Reranking"
         },
         {
-          "option": "Write final answer",
-          "answer": "Generation"
+          "option": "Restricting results by fields like author or date",
+          "answer": "Metadata filtering"
         },
         {
-          "option": "Encode document as dense vector",
-          "answer": "Embedding"
-        },
-        {
-          "option": "Split long text",
+          "option": "Splitting a manual into short passages",
           "answer": "Chunking"
         },
         {
-          "option": "Top-k index lookup",
-          "answer": "Retrieval"
-        },
-        {
-          "option": "Fetch nearest passages",
-          "answer": "Retrieval"
-        },
-        {
-          "option": "Produce response tokens",
-          "answer": "Generation"
+          "option": "Text shared by consecutive chunks",
+          "answer": "Overlap"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYAVDTYAESF2WNNE24",
-      "type": "choice",
-      "question": "Which LLM decoding setting is described?",
-      "choices": [
-        "Temperature",
-        "Top-k",
-        "Top-p",
-        "Max new tokens",
-        "Stop sequence"
-      ],
+      "id": "01MADVDS3H5P0FHHAEHV0ND5V0",
+      "type": "order",
+      "question": "Rank these models by parameter count (1 = fewest).",
+      "answerType": "number",
       "items": [
         {
-          "option": "Generate at most 500 tokens",
-          "answer": "Max new tokens"
+          "option": "GPT-3 Large",
+          "answer": 5
         },
         {
-          "option": "Limit output length",
-          "answer": "Max new tokens"
+          "option": "PaLM (largest)",
+          "answer": 10
         },
         {
-          "option": "Halt on a given string",
-          "answer": "Stop sequence"
+          "option": "T5 Small",
+          "answer": 1
         },
         {
-          "option": "Scale logits before softmax",
-          "answer": "Temperature"
+          "option": "Flan-T5 XXL",
+          "answer": 8
         },
         {
-          "option": "Divide logits by T",
-          "answer": "Temperature"
+          "option": "GPT-2 XL",
+          "answer": 7
         },
         {
-          "option": "Keep 50 best tokens",
-          "answer": "Top-k"
+          "option": "GPT-3 XL",
+          "answer": 6
         },
         {
-          "option": "End at a delimiter",
-          "answer": "Stop sequence"
+          "option": "BERT Base",
+          "answer": 2
         },
         {
-          "option": "Fixed candidate count",
-          "answer": "Top-k"
+          "option": "GPT-3 (largest)",
+          "answer": 9
         },
         {
-          "option": "Nucleus sampling",
-          "answer": "Top-p"
+          "option": "T5 Base",
+          "answer": 3
         },
         {
-          "option": "Cumulative probability cutoff",
-          "answer": "Top-p"
+          "option": "BERT Large",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYWYVB9ZZ8SHKYQZYH",
+      "type": "truth",
+      "question": "Does torch.optim in PyTorch 2.8 include an optimizer with this exact name?",
+      "items": [
+        {
+          "option": "Adamax",
+          "answer": true
+        },
+        {
+          "option": "Lion",
+          "answer": false
+        },
+        {
+          "option": "SparseAdam",
+          "answer": true
+        },
+        {
+          "option": "NovoGrad",
+          "answer": false
+        },
+        {
+          "option": "Ranger",
+          "answer": false
+        },
+        {
+          "option": "NAdam",
+          "answer": true
+        },
+        {
+          "option": "LBFGS",
+          "answer": true
+        },
+        {
+          "option": "LAMB",
+          "answer": false
+        },
+        {
+          "option": "Adafactor",
+          "answer": true
+        },
+        {
+          "option": "AdaBelief",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVDS3H3167FXCJAW9PZVEV",
+      "type": "open",
+      "question": "What machine learning problem do these symptoms suggest?",
+      "items": [
+        {
+          "option": "A GAN produces the same face for every seed",
+          "answer": "Mode collapse"
+        },
+        {
+          "option": "A predictor uses data from after the event",
+          "answer": "Temporal leakage"
+        },
+        {
+          "option": "The same inputs now predict different outcomes",
+          "answer": "Concept drift"
+        },
+        {
+          "option": "Training loss falls as validation loss climbs",
+          "answer": "Overfitting"
+        },
+        {
+          "option": "Learning task B wipes out mastery of task A",
+          "answer": "Catastrophic forgetting"
+        },
+        {
+          "option": "The model confidently cites a nonexistent paper",
+          "answer": "Hallucination"
+        },
+        {
+          "option": "The model is too simple to fit even the training set",
+          "answer": "Underfitting"
+        },
+        {
+          "option": "Gradients shrink to nearly zero near the input",
+          "answer": "Vanishing gradients"
+        },
+        {
+          "option": "Gradient norms skyrocket and overflow",
+          "answer": "Exploding gradients"
+        },
+        {
+          "option": "One label accounts for 99.9% of training examples",
+          "answer": "Class imbalance"
         }
       ]
     },
     {
       "id": "01MA88M2ZYYKBR3VPMPP4F1NZ0",
       "type": "choice",
-      "question": "Which split should you use here?",
+      "question": "With a fixed three-way split, which dataset should you use to…",
       "choices": [
-        "Train",
+        "Training",
         "Validation",
         "Test"
       ],
       "items": [
         {
-          "option": "Learn vocabulary from data",
-          "answer": "Train"
-        },
-        {
-          "option": "Fit weights",
-          "answer": "Train"
-        },
-        {
-          "option": "Compare candidate models",
+          "option": "tune a spam filter’s decision threshold?",
           "answer": "Validation"
         },
         {
-          "option": "Pick hyperparameters",
+          "option": "report a final score after locking all settings?",
+          "answer": "Test"
+        },
+        {
+          "option": "run a blind evaluation of the frozen winner?",
+          "answer": "Test"
+        },
+        {
+          "option": "decide when to stop training early?",
           "answer": "Validation"
         },
         {
-          "option": "Final held-out score",
-          "answer": "Test"
-        },
-        {
-          "option": "Compute training gradients",
-          "answer": "Train"
-        },
-        {
-          "option": "Unseen final benchmark",
-          "answer": "Test"
-        },
-        {
-          "option": "One-time final evaluation",
-          "answer": "Test"
-        },
-        {
-          "option": "Choose stopping epoch",
+          "option": "choose the depth of a decision tree?",
           "answer": "Validation"
         },
         {
-          "option": "Fit input scaler",
-          "answer": "Train"
+          "option": "estimate means for input normalization?",
+          "answer": "Training"
+        },
+        {
+          "option": "pick the best of five learning rates?",
+          "answer": "Validation"
+        },
+        {
+          "option": "build mini-batches for gradient updates?",
+          "answer": "Training"
+        },
+        {
+          "option": "fit the weights of each candidate model?",
+          "answer": "Training"
+        },
+        {
+          "option": "learn a tokenizer’s vocabulary from scratch?",
+          "answer": "Training"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYQZ41X04RAEKM9SB9",
-      "type": "number",
-      "question": "Dense layer + bias: parameters for inputs × outputs?",
-      "answerType": "number",
+      "id": "01MA88M2ZYAVDTYAESF2WNNE24",
+      "type": "open",
+      "question": "Which Hugging Face Transformers generate() parameter would you set to…",
       "items": [
         {
-          "option": "8 × 1",
-          "answer": 9
+          "option": "choose the width of a beam search?",
+          "answer": "num_beams"
         },
         {
-          "option": "2 × 3",
-          "answer": 9
+          "option": "stop when a particular string appears?",
+          "answer": "stop_strings"
         },
         {
-          "option": "16 × 8",
-          "answer": 136
+          "option": "give generation a time budget in seconds?",
+          "answer": "max_time"
         },
         {
-          "option": "32 × 2",
-          "answer": 66
+          "option": "use nucleus sampling with 90% probability mass?",
+          "answer": "top_p"
         },
         {
-          "option": "10 × 5",
-          "answer": 55
+          "option": "keep the 40 most likely tokens at each step?",
+          "answer": "top_k"
         },
         {
-          "option": "3 × 2",
-          "answer": 8
+          "option": "divide logits by a constant before sampling?",
+          "answer": "temperature"
         },
         {
-          "option": "4 × 4",
-          "answer": 20
+          "option": "cap output tokens without counting the prompt?",
+          "answer": "max_new_tokens"
         },
         {
-          "option": "100 × 10",
-          "answer": 1010
+          "option": "request three completions per prompt?",
+          "answer": "num_return_sequences"
         },
         {
-          "option": "64 × 64",
-          "answer": 4160
+          "option": "switch from greedy decoding to random sampling?",
+          "answer": "do_sample"
         },
         {
-          "option": "1 × 1",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYN317ADWF5ZS7Z5FH",
-      "type": "number",
-      "question": "FP16: GB for N billion weights (decimal)?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "70",
-          "answer": 140
-        },
-        {
-          "option": "7",
-          "answer": 14
-        },
-        {
-          "option": "1",
-          "answer": 2
-        },
-        {
-          "option": "175",
-          "answer": 350
-        },
-        {
-          "option": "30",
-          "answer": 60
-        },
-        {
-          "option": "13",
-          "answer": 26
-        },
-        {
-          "option": "8",
-          "answer": 16
-        },
-        {
-          "option": "1.5",
-          "answer": 3
-        },
-        {
-          "option": "3",
-          "answer": 6
-        },
-        {
-          "option": "0.5",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYCFNTXHNH6JJQ5FRJ",
-      "type": "number",
-      "question": "Sequence length ×N: full attention matrix size ×what?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "5",
-          "answer": 25
-        },
-        {
-          "option": "7",
-          "answer": 49
-        },
-        {
-          "option": "8",
-          "answer": 64
-        },
-        {
-          "option": "10",
-          "answer": 100
-        },
-        {
-          "option": "16",
-          "answer": 256
-        },
-        {
-          "option": "12",
-          "answer": 144
-        },
-        {
-          "option": "4",
-          "answer": 16
-        },
-        {
-          "option": "6",
-          "answer": 36
-        },
-        {
-          "option": "3",
-          "answer": 9
-        },
-        {
-          "option": "2",
-          "answer": 4
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYTXR967G9NFHKGRET",
-      "type": "number",
-      "question": "ReLU(x): what is the output?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "−2",
-          "answer": 0
-        },
-        {
-          "option": "−9",
-          "answer": 0
-        },
-        {
-          "option": "0",
-          "answer": 0
-        },
-        {
-          "option": "−0.5",
-          "answer": 0
-        },
-        {
-          "option": "8",
-          "answer": 8
-        },
-        {
-          "option": "3.5",
-          "answer": 3.5
-        },
-        {
-          "option": "12",
-          "answer": 12
-        },
-        {
-          "option": "2",
-          "answer": 2
-        },
-        {
-          "option": "1",
-          "answer": 1
-        },
-        {
-          "option": "0.25",
-          "answer": 0.25
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYQ7K0S2NCTRABSZ9S",
-      "type": "choice",
-      "question": "Which Python library is this API from?",
-      "choices": [
-        "PyTorch",
-        "TensorFlow",
-        "scikit-learn",
-        "pandas",
-        "NumPy"
-      ],
-      "items": [
-        {
-          "option": "Series.str.contains",
-          "answer": "pandas"
-        },
-        {
-          "option": "numpy.linalg.eig",
-          "answer": "NumPy"
-        },
-        {
-          "option": "TFRecordDataset",
-          "answer": "TensorFlow"
-        },
-        {
-          "option": "ndarray",
-          "answer": "NumPy"
-        },
-        {
-          "option": "GridSearchCV",
-          "answer": "scikit-learn"
-        },
-        {
-          "option": "autograd.Function",
-          "answer": "PyTorch"
-        },
-        {
-          "option": "nn.ModuleList",
-          "answer": "PyTorch"
-        },
-        {
-          "option": "DataFrame.iloc",
-          "answer": "pandas"
-        },
-        {
-          "option": "train_test_split",
-          "answer": "scikit-learn"
-        },
-        {
-          "option": "GradientTape",
-          "answer": "TensorFlow"
+          "option": "ban repeated trigrams in the output?",
+          "answer": "no_repeat_ngram_size"
         }
       ]
     },
     {
       "id": "01MA88M2ZY9WNNANHMKCGVQNS1",
       "type": "truth",
-      "question": "Is this used to score vector similarity or distance?",
+      "question": "Is this a documented metric name for SciPy 1.15’s pdist function?",
       "items": [
         {
-          "option": "Dot product",
-          "answer": true
-        },
-        {
-          "option": "Cosine similarity",
-          "answer": true
-        },
-        {
-          "option": "IVF index",
+          "option": "haversine",
           "answer": false
         },
         {
-          "option": "BPE",
-          "answer": false
-        },
-        {
-          "option": "Batch size",
-          "answer": false
-        },
-        {
-          "option": "Euclidean distance",
+          "option": "jaccard",
           "answer": true
         },
         {
-          "option": "Gradient descent",
-          "answer": false
-        },
-        {
-          "option": "Hamming distance",
+          "option": "canberra",
           "answer": true
         },
         {
-          "option": "HNSW",
+          "option": "chebyshev",
+          "answer": true
+        },
+        {
+          "option": "levenshtein",
           "answer": false
         },
         {
-          "option": "Manhattan distance",
+          "option": "mahalanobis",
           "answer": true
+        },
+        {
+          "option": "angular",
+          "answer": false
+        },
+        {
+          "option": "cityblock",
+          "answer": true
+        },
+        {
+          "option": "manhattan",
+          "answer": false
+        },
+        {
+          "option": "cosine",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYQ7K0S2NCTRABSZ9S",
+      "type": "open",
+      "question": "Which Python library do these two API names belong to?",
+      "items": [
+        {
+          "option": "Word2Vec · KeyedVectors",
+          "answer": "Gensim"
+        },
+        {
+          "option": "GridSearchCV · Pipeline",
+          "answer": "scikit-learn"
+        },
+        {
+          "option": "GradientTape · TensorSpec",
+          "answer": "TensorFlow"
+        },
+        {
+          "option": "Doc · Language.pipe",
+          "answer": "spaCy"
+        },
+        {
+          "option": "ndarray · einsum_path",
+          "answer": "NumPy"
+        },
+        {
+          "option": "AutoTokenizer · Trainer",
+          "answer": "Transformers"
+        },
+        {
+          "option": "XGBClassifier · DMatrix",
+          "answer": "XGBoost"
+        },
+        {
+          "option": "Trial · create_study",
+          "answer": "Optuna"
+        },
+        {
+          "option": "DataFrame.iloc · read_parquet",
+          "answer": "pandas"
+        },
+        {
+          "option": "DataLoader · nn.ModuleList",
+          "answer": "PyTorch"
         }
       ]
     },

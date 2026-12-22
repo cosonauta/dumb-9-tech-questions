@@ -6,1059 +6,150 @@
   },
   "questions": [
     {
-      "id": "01MA88M2ZXDYQSATJE2R9XC91X",
-      "type": "truth",
-      "question": "¿Es una palabra reservada de Go?",
-      "items": [
-        {
-          "option": "defer",
-          "answer": true
-        },
-        {
-          "option": "append",
-          "answer": false
-        },
-        {
-          "option": "iota",
-          "answer": false
-        },
-        {
-          "option": "fallthrough",
-          "answer": true
-        },
-        {
-          "option": "nil",
-          "answer": false
-        },
-        {
-          "option": "chan",
-          "answer": true
-        },
-        {
-          "option": "range",
-          "answer": true
-        },
-        {
-          "option": "any",
-          "answer": false
-        },
-        {
-          "option": "select",
-          "answer": true
-        },
-        {
-          "option": "go",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZX5FEP116XJQNV1R7Y",
-      "type": "truth",
-      "question": "¿Es una función predeclarada en Go 1.22?",
-      "items": [
-        {
-          "option": "panicf",
-          "answer": false
-        },
-        {
-          "option": "clear",
-          "answer": true
-        },
-        {
-          "option": "min",
-          "answer": true
-        },
-        {
-          "option": "sort",
-          "answer": false
-        },
-        {
-          "option": "copy",
-          "answer": true
-        },
-        {
-          "option": "recover",
-          "answer": true
-        },
-        {
-          "option": "closeAll",
-          "answer": false
-        },
-        {
-          "option": "cap",
-          "answer": true
-        },
-        {
-          "option": "len",
-          "answer": true
-        },
-        {
-          "option": "clone",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZX3PN1QAZS8YSMGSD0",
+      "id": "01MADVF33FVTPBH6NF9SMEPA4M",
       "type": "open",
-      "question": "Go: ¿cuál es el valor cero? Usa nil cuando corresponda.",
+      "question": "¿Qué lenguaje de programación ayudó a crear esta persona?",
       "items": [
         {
-          "option": "chan int",
-          "answer": "nil"
+          "option": "Yukihiro Matsumoto",
+          "answer": "Ruby"
         },
         {
-          "option": "bool",
-          "answer": "false"
+          "option": "James Gosling",
+          "answer": "Java"
         },
         {
-          "option": "*byte",
-          "answer": "nil"
+          "option": "Graydon Hoare",
+          "answer": "Rust"
         },
         {
-          "option": "[]int",
-          "answer": "nil"
+          "option": "Rasmus Lerdorf",
+          "answer": "PHP"
         },
         {
-          "option": "func()",
-          "answer": "nil"
+          "option": "Dennis Ritchie",
+          "answer": "C"
         },
         {
-          "option": "float64",
-          "answer": "0"
+          "option": "Larry Wall",
+          "answer": "Perl"
         },
         {
-          "option": "int",
-          "answer": "0"
+          "option": "Niklaus Wirth (1970)",
+          "answer": "Pascal"
         },
         {
-          "option": "error",
-          "answer": "nil"
+          "option": "Guido van Rossum",
+          "answer": "Python"
         },
         {
-          "option": "map[int]int",
-          "answer": "nil"
+          "option": "John McCarthy (1958)",
+          "answer": "Lisp"
         },
         {
-          "option": "string",
-          "answer": "\"\""
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXT7NTR9JZH5RQGCK5",
-      "type": "open",
-      "question": "Go: ¿qué paquete estándar exporta esto?",
-      "items": [
-        {
-          "option": "GOMAXPROCS",
-          "answer": "runtime"
-        },
-        {
-          "option": "NewTicker",
-          "answer": "time"
-        },
-        {
-          "option": "Getenv",
-          "answer": "os"
-        },
-        {
-          "option": "Atoi",
-          "answer": "strconv"
-        },
-        {
-          "option": "NewReader (E/S con búfer)",
-          "answer": "bufio"
-        },
-        {
-          "option": "Printf",
-          "answer": "fmt"
-        },
-        {
-          "option": "WithCancel",
-          "answer": "context"
-        },
-        {
-          "option": "Marshal (JSON)",
-          "answer": "encoding/json"
-        },
-        {
-          "option": "WaitGroup",
-          "answer": "sync"
-        },
-        {
-          "option": "ListenAndServe",
-          "answer": "net/http"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXSVV4RHQVHBMHV3F6",
-      "type": "truth",
-      "question": "Go: ¿se bloquea indefinidamente si el canal c es nil?",
-      "items": [
-        {
-          "option": "close(c)",
-          "answer": false
-        },
-        {
-          "option": "select {case c <- 1:}",
-          "answer": true
-        },
-        {
-          "option": "c == nil",
-          "answer": false
-        },
-        {
-          "option": "for range c {}",
-          "answer": true
-        },
-        {
-          "option": "select {case <-c:}",
-          "answer": true
-        },
-        {
-          "option": "len(c)",
-          "answer": false
-        },
-        {
-          "option": "<-c",
-          "answer": true
-        },
-        {
-          "option": "select {case <-c: default:}",
-          "answer": false
-        },
-        {
-          "option": "cap(c)",
-          "answer": false
-        },
-        {
-          "option": "c <- 1",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXS7C2GXPBMKZACJE3",
-      "type": "number",
-      "question": "Go: evalúa esta expresión entera.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "len([]rune(\"🐳\"))",
-          "answer": 1
-        },
-        {
-          "option": "5 ^ 3",
-          "answer": 6
-        },
-        {
-          "option": "9 & 3",
-          "answer": 1
-        },
-        {
-          "option": "-7%3",
-          "answer": -1
-        },
-        {
-          "option": "7/2",
-          "answer": 3
-        },
-        {
-          "option": "-7/2",
-          "answer": -3
-        },
-        {
-          "option": "len(\"é\")",
-          "answer": 2
-        },
-        {
-          "option": "6 &^ 2",
-          "answer": 4
-        },
-        {
-          "option": "1<<5",
-          "answer": 32
-        },
-        {
-          "option": "8 >> 2",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXN9TMMPVGJWV88BY9",
-      "type": "number",
-      "question": "Go: s := make([]int, 4, 8). Evalúa.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "cap(s[1:])",
-          "answer": 7
-        },
-        {
-          "option": "len(s[4:])",
-          "answer": 0
-        },
-        {
-          "option": "len(append(s,1))",
-          "answer": 5
-        },
-        {
-          "option": "cap(s[2:3:5])",
-          "answer": 3
-        },
-        {
-          "option": "len(s[1:])",
-          "answer": 3
-        },
-        {
-          "option": "cap(s)",
-          "answer": 8
-        },
-        {
-          "option": "len(s)",
-          "answer": 4
-        },
-        {
-          "option": "cap(s[:2])",
-          "answer": 8
-        },
-        {
-          "option": "len(s[:2])",
-          "answer": 2
-        },
-        {
-          "option": "len(s[:7])",
-          "answer": 7
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXPB90B4N22203XS9J",
-      "type": "choice",
-      "question": "Go: clasifica el tipo.",
-      "choices": [
-        "Entero con signo",
-        "Entero sin signo",
-        "Ninguno"
-      ],
-      "items": [
-        {
-          "option": "uint16",
-          "answer": "Entero sin signo"
-        },
-        {
-          "option": "uint",
-          "answer": "Entero sin signo"
-        },
-        {
-          "option": "float32",
-          "answer": "Ninguno"
-        },
-        {
-          "option": "bool",
-          "answer": "Ninguno"
-        },
-        {
-          "option": "rune",
-          "answer": "Entero con signo"
-        },
-        {
-          "option": "int8",
-          "answer": "Entero con signo"
-        },
-        {
-          "option": "complex64",
-          "answer": "Ninguno"
-        },
-        {
-          "option": "uintptr",
-          "answer": "Entero sin signo"
-        },
-        {
-          "option": "byte",
-          "answer": "Entero sin signo"
-        },
-        {
-          "option": "int64",
-          "answer": "Entero con signo"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXH6B6J0PRQE74JASH",
-      "type": "truth",
-      "question": "¿Es una ruta de la biblioteca estándar de Go 1.23?",
-      "items": [
-        {
-          "option": "slices",
-          "answer": true
-        },
-        {
-          "option": "embed",
-          "answer": true
-        },
-        {
-          "option": "log/slog",
-          "answer": true
-        },
-        {
-          "option": "io/stream",
-          "answer": false
-        },
-        {
-          "option": "maps",
-          "answer": true
-        },
-        {
-          "option": "encoding/yaml",
-          "answer": false
-        },
-        {
-          "option": "testing",
-          "answer": true
-        },
-        {
-          "option": "sync/errgroup",
-          "answer": false
-        },
-        {
-          "option": "net/grpc",
-          "answer": false
-        },
-        {
-          "option": "net/http",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZX1G7TDYFJE90PCHRJ",
-      "type": "open",
-      "question": "Comando go: ¿qué subcomando realiza esta tarea?",
-      "items": [
-        {
-          "option": "Detectar código sospechoso",
-          "answer": "vet"
-        },
-        {
-          "option": "Ejecutar main",
-          "answer": "run"
-        },
-        {
-          "option": "Compilar paquetes",
-          "answer": "build"
-        },
-        {
-          "option": "Ejecutar pruebas",
-          "answer": "test"
-        },
-        {
-          "option": "Limpiar compilaciones",
-          "answer": "clean"
-        },
-        {
-          "option": "Mostrar entorno Go",
-          "answer": "env"
-        },
-        {
-          "option": "Listar paquetes",
-          "answer": "list"
-        },
-        {
-          "option": "Ejecutar directivas de generación",
-          "answer": "generate"
-        },
-        {
-          "option": "Aplicar gofmt a paquetes",
-          "answer": "fmt"
-        },
-        {
-          "option": "Mostrar documentación",
-          "answer": "doc"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXWMTFK342TN7W8E2M",
-      "type": "number",
-      "question": "Python 3: evalúa la aritmética.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "7//2",
-          "answer": 3
-        },
-        {
-          "option": "-7//2",
-          "answer": -4
-        },
-        {
-          "option": "1<<4",
-          "answer": 16
-        },
-        {
-          "option": "-2**2",
-          "answer": -4
-        },
-        {
-          "option": "2**3**2",
-          "answer": 512
-        },
-        {
-          "option": "0b101",
-          "answer": 5
-        },
-        {
-          "option": "0x10",
-          "answer": 16
-        },
-        {
-          "option": "-7%3",
-          "answer": 2
-        },
-        {
-          "option": "3*2+1",
-          "answer": 7
-        },
-        {
-          "option": "round(2.5)",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZXC4161WBYTG00DDF8",
-      "type": "open",
-      "question": "Python 3: ¿qué cadena resulta?",
-      "items": [
-        {
-          "option": "'abc'[-1]",
-          "answer": "'c'"
-        },
-        {
-          "option": "'a'.zfill(3)",
-          "answer": "'00a'"
-        },
-        {
-          "option": "'hello'[::2]",
-          "answer": "'hlo'"
-        },
-        {
-          "option": "'Go'*2",
-          "answer": "'GoGo'"
-        },
-        {
-          "option": "'abc'[::-1]",
-          "answer": "'cba'"
-        },
-        {
-          "option": "'docker'[1:4]",
-          "answer": "'ock'"
-        },
-        {
-          "option": "'a,b'.split(',')[1]",
-          "answer": "'b'"
-        },
-        {
-          "option": "'py'.upper()",
-          "answer": "'PY'"
-        },
-        {
-          "option": "'abc'[:0]",
-          "answer": "''"
-        },
-        {
-          "option": "'aaab'.strip('a')",
-          "answer": "'b'"
+          "option": "Bjarne Stroustrup",
+          "answer": "C++"
         }
       ]
     },
     {
       "id": "01MA88M2ZXKJQ35ZHF41PM9YM0",
       "type": "truth",
-      "question": "Python 3: ¿se evalúa como True?",
+      "question": "En Python 3, ¿se ejecuta el bloque de este if?",
       "items": [
         {
-          "option": "bool('0')",
-          "answer": true
-        },
-        {
-          "option": "all([])",
-          "answer": true
-        },
-        {
-          "option": "'a' in {'a':0}",
-          "answer": true
-        },
-        {
-          "option": "None == False",
+          "option": "if range(5, 5):",
           "answer": false
         },
         {
-          "option": "[1] == (1,)",
+          "option": "if \"  \".strip():",
           "answer": false
         },
         {
-          "option": "1 == True",
-          "answer": true
-        },
-        {
-          "option": "any([])",
+          "option": "if set():",
           "answer": false
         },
         {
-          "option": "3 in range(3)",
+          "option": "if 0.0:",
           "answer": false
         },
         {
-          "option": "bool([])",
-          "answer": false
-        },
-        {
-          "option": "2 < 3 < 4",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYN6JE8BM013C7S5KA",
-      "type": "number",
-      "question": "Python 3: ¿cuál es la longitud? Evalúa len(...).",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "len('🐍')",
-          "answer": 1
-        },
-        {
-          "option": "len([[]])",
-          "answer": 1
-        },
-        {
-          "option": "len(range(5,1,-1))",
-          "answer": 4
-        },
-        {
-          "option": "len('é'.encode())",
-          "answer": 2
-        },
-        {
-          "option": "len((1,))",
-          "answer": 1
-        },
-        {
-          "option": "len('a b c'.split())",
-          "answer": 3
-        },
-        {
-          "option": "len({1,1,2})",
-          "answer": 2
-        },
-        {
-          "option": "len(range(2,10,2))",
-          "answer": 4
-        },
-        {
-          "option": "len([0]*7)",
-          "answer": 7
-        },
-        {
-          "option": "len({})",
-          "answer": 0
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYE34BY8SN4EE8ENQS",
-      "type": "truth",
-      "question": "¿Es inmutable este tipo integrado de Python?",
-      "items": [
-        {
-          "option": "set",
-          "answer": false
-        },
-        {
-          "option": "bool",
+          "option": "if iter([]):",
           "answer": true
         },
         {
-          "option": "int",
+          "option": "if [None]:",
           "answer": true
         },
         {
-          "option": "float",
+          "option": "if -1:",
           "answer": true
         },
         {
-          "option": "dict",
-          "answer": false
-        },
-        {
-          "option": "bytes",
+          "option": "if \"False\":",
           "answer": true
         },
         {
-          "option": "str",
+          "option": "if {0: False}:",
           "answer": true
         },
         {
-          "option": "list",
-          "answer": false
-        },
-        {
-          "option": "bytearray",
-          "answer": false
-        },
-        {
-          "option": "frozenset",
+          "option": "if (0,):",
           "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYAS24ANMZ1V520T28",
-      "type": "open",
-      "question": "Python: indica la excepción integrada.",
-      "items": [
-        {
-          "option": "{}[\"x\"]",
-          "answer": "KeyError"
-        },
-        {
-          "option": "import definitely_missing_module",
-          "answer": "ModuleNotFoundError"
-        },
-        {
-          "option": "next(iter([]))",
-          "answer": "StopIteration"
-        },
-        {
-          "option": "1+\"1\"",
-          "answer": "TypeError"
-        },
-        {
-          "option": "int(\"x\")",
-          "answer": "ValueError"
-        },
-        {
-          "option": "None.xyz",
-          "answer": "AttributeError"
-        },
-        {
-          "option": "[][1]",
-          "answer": "IndexError"
-        },
-        {
-          "option": "1/0",
-          "answer": "ZeroDivisionError"
-        },
-        {
-          "option": "assert False",
-          "answer": "AssertionError"
-        },
-        {
-          "option": "missing_name (sin definir)",
-          "answer": "NameError"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYV3B994FMQAD03SKC",
-      "type": "open",
-      "question": "Python: ¿qué módulo estándar ofrece este símbolo?",
-      "items": [
-        {
-          "option": "urlparse",
-          "answer": "urllib.parse"
-        },
-        {
-          "option": "lru_cache",
-          "answer": "functools"
-        },
-        {
-          "option": "ArgumentParser",
-          "answer": "argparse"
-        },
-        {
-          "option": "Path",
-          "answer": "pathlib"
-        },
-        {
-          "option": "combinations",
-          "answer": "itertools"
-        },
-        {
-          "option": "ThreadPoolExecutor",
-          "answer": "concurrent.futures"
-        },
-        {
-          "option": "contextmanager",
-          "answer": "contextlib"
-        },
-        {
-          "option": "dataclass",
-          "answer": "dataclasses"
-        },
-        {
-          "option": "Counter",
-          "answer": "collections"
-        },
-        {
-          "option": "StringIO",
-          "answer": "io"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZY6ECEKTAWB69FDCVT",
-      "type": "truth",
-      "question": "Python 3.12: ¿es una palabra reservada estricta?",
-      "items": [
-        {
-          "option": "self",
-          "answer": false
-        },
-        {
-          "option": "yield",
-          "answer": true
-        },
-        {
-          "option": "case",
-          "answer": false
-        },
-        {
-          "option": "finally",
-          "answer": true
-        },
-        {
-          "option": "nonlocal",
-          "answer": true
-        },
-        {
-          "option": "match",
-          "answer": false
-        },
-        {
-          "option": "lambda",
-          "answer": true
-        },
-        {
-          "option": "async",
-          "answer": true
-        },
-        {
-          "option": "await",
-          "answer": true
-        },
-        {
-          "option": "type",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYSFEA7R3AXDJNKMKT",
-      "type": "choice",
-      "question": "Python: ¿qué tipo devuelve esta expresión?",
-      "choices": [
-        "list",
-        "tuple",
-        "set",
-        "dict",
-        "str"
-      ],
-      "items": [
-        {
-          "option": "sorted((3,1))",
-          "answer": "list"
-        },
-        {
-          "option": "{x for x in range(3)}",
-          "answer": "set"
-        },
-        {
-          "option": "'a b'.split()",
-          "answer": "list"
-        },
-        {
-          "option": "'-'.join(['a','b'])",
-          "answer": "str"
-        },
-        {
-          "option": "{1:'a'}",
-          "answer": "dict"
-        },
-        {
-          "option": "1, 2",
-          "answer": "tuple"
-        },
-        {
-          "option": "{1}",
-          "answer": "set"
-        },
-        {
-          "option": "'x'",
-          "answer": "str"
-        },
-        {
-          "option": "(2,)",
-          "answer": "tuple"
-        },
-        {
-          "option": "{}",
-          "answer": "dict"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYWRST9ZEBVXVBDK3S",
-      "type": "open",
-      "question": "Python: indica el método especial de esta operación.",
-      "items": [
-        {
-          "option": "x[key]",
-          "answer": "__getitem__"
-        },
-        {
-          "option": "repr(x)",
-          "answer": "__repr__"
-        },
-        {
-          "option": "next(x)",
-          "answer": "__next__"
-        },
-        {
-          "option": "x + y (operando izquierdo)",
-          "answer": "__add__"
-        },
-        {
-          "option": "len(x)",
-          "answer": "__len__"
-        },
-        {
-          "option": "abs(x)",
-          "answer": "__abs__"
-        },
-        {
-          "option": "str(x)",
-          "answer": "__str__"
-        },
-        {
-          "option": "hash(x)",
-          "answer": "__hash__"
-        },
-        {
-          "option": "iter(x)",
-          "answer": "__iter__"
-        },
-        {
-          "option": "x()",
-          "answer": "__call__"
         }
       ]
     },
     {
       "id": "01MA88M31YGJR5JEVWW2RNTJGG",
       "type": "open",
-      "question": "Git: ¿qué subcomando hace esto?",
+      "question": "¿Qué comando de Git usarías en cada caso? Di lo que va después de git.",
       "items": [
         {
-          "option": "Registrar instantánea del índice",
-          "answer": "commit"
+          "option": "Resumir los commits por autor",
+          "answer": "shortlog"
         },
         {
-          "option": "Subir referencias locales",
-          "answer": "push"
-        },
-        {
-          "option": "Copiar repositorio",
-          "answer": "clone"
-        },
-        {
-          "option": "Aplicar commit elegido",
-          "answer": "cherry-pick"
-        },
-        {
-          "option": "Buscar primer commit malo por búsqueda binaria",
-          "answer": "bisect"
-        },
-        {
-          "option": "Traer sin integrar",
-          "answer": "fetch"
-        },
-        {
-          "option": "Mostrar último cambio por línea",
-          "answer": "blame"
-        },
-        {
-          "option": "Crear commit inverso",
+          "option": "Quiero deshacer un commit con otro nuevo",
           "answer": "revert"
         },
         {
-          "option": "Guardar cambios temporalmente",
+          "option": "Guardar mis cambios aparte para atender una urgencia",
           "answer": "stash"
         },
         {
-          "option": "Añadir rutas al índice",
-          "answer": "add"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31YEHY0Z6BS40NJM16N",
-      "type": "truth",
-      "question": "¿Es un comando integrado de Git y no un alias habitual?",
-      "items": [
-        {
-          "option": "show",
-          "answer": true
+          "option": "Buscar el primer fallo por búsqueda binaria",
+          "answer": "bisect"
         },
         {
-          "option": "unstage",
-          "answer": false
+          "option": "Reaplicar mi rama sobre otra base",
+          "answer": "rebase"
         },
         {
-          "option": "restore",
-          "answer": true
+          "option": "¿Quién tocó por última vez cada línea del archivo?",
+          "answer": "blame"
         },
         {
-          "option": "switch",
-          "answer": true
+          "option": "Traer cambios remotos sin fusionarlos",
+          "answer": "fetch"
         },
         {
-          "option": "br",
-          "answer": false
+          "option": "¿Adónde apuntaba HEAD antes del último reset?",
+          "answer": "reflog"
         },
         {
-          "option": "shortlog",
-          "answer": true
+          "option": "Crear un zip de los archivos de una versión etiquetada",
+          "answer": "archive"
         },
         {
-          "option": "reflog",
-          "answer": true
-        },
-        {
-          "option": "worktree",
-          "answer": true
-        },
-        {
-          "option": "co",
-          "answer": false
-        },
-        {
-          "option": "st",
-          "answer": false
+          "option": "Aplicar un solo commit de otra rama",
+          "answer": "cherry-pick"
         }
       ]
     },
     {
       "id": "01MA88M31Y3BSV2J7YYQ36A36J",
       "type": "choice",
-      "question": "SemVer 2.0: ¿incremento mínimo tras 1.0.0?",
+      "question": "SemVer 2.0: ¿qué incremento mínimo exige este único cambio en la API pública desde la 3.4.2?",
       "choices": [
         "Mayor",
         "Menor",
@@ -1066,402 +157,186 @@
       ],
       "items": [
         {
-          "option": "Corrección compatible",
+          "option": "Se corrige una fuga de memoria al cerrar un archivo",
           "answer": "Parche"
         },
         {
-          "option": "Eliminar argumento admitido",
-          "answer": "Mayor"
-        },
-        {
-          "option": "Romper formato de intercambio",
-          "answer": "Mayor"
-        },
-        {
-          "option": "Declarar obsoleta función pública",
-          "answer": "Menor"
-        },
-        {
-          "option": "Tipo de retorno incompatible",
-          "answer": "Mayor"
-        },
-        {
-          "option": "Eliminar método público",
-          "answer": "Mayor"
-        },
-        {
-          "option": "Añadir función opcional",
-          "answer": "Menor"
-        },
-        {
-          "option": "Corregir fallo con entrada válida",
+          "option": "Se corrige un error de redondeo en los totales",
           "answer": "Parche"
         },
         {
-          "option": "Nueva API compatible",
+          "option": "Se renombra un método sin conservar el nombre anterior",
+          "answer": "Mayor"
+        },
+        {
+          "option": "Un argumento obligatorio pasa a ser opcional",
           "answer": "Menor"
         },
         {
-          "option": "Corregir fuga interna de memoria",
+          "option": "Se desaconseja una función que sigue operativa",
+          "answer": "Menor"
+        },
+        {
+          "option": "Se deja de admitir un formato de fecha documentado",
+          "answer": "Mayor"
+        },
+        {
+          "option": "Se incorpora una clase de utilidades",
+          "answer": "Menor"
+        },
+        {
+          "option": "Se corrige un fallo con datos válidos",
           "answer": "Parche"
+        },
+        {
+          "option": "Se elimina una función obsoleta",
+          "answer": "Mayor"
+        },
+        {
+          "option": "Nuevo argumento obligatorio",
+          "answer": "Mayor"
         }
       ]
     },
     {
-      "id": "01MA88M31ZDXPBXV2T4JPM6D70",
+      "id": "01MADVF33FXGHMRB6GMZ59EP53",
+      "type": "open",
+      "question": "¿Qué «code smell» hay en este código? Da el nombre en inglés.",
+      "items": [
+        {
+          "option": "Cada nueva moneda obliga a retocar 20 clases",
+          "answer": "Shotgun Surgery"
+        },
+        {
+          "option": "Una subclase rechaza casi todo lo que hereda",
+          "answer": "Refused Bequest"
+        },
+        {
+          "option": "Infraestructura para funciones que nadie ha pedido",
+          "answer": "Speculative Generality"
+        },
+        {
+          "option": "Un método usa más datos ajenos que propios",
+          "answer": "Feature Envy"
+        },
+        {
+          "option": "Seis copias del mismo cálculo de impuestos",
+          "answer": "Duplicate Code"
+        },
+        {
+          "option": "Un campo solo sirve durante un cálculo puntual",
+          "answer": "Temporary Field"
+        },
+        {
+          "option": "Una función de 900 líneas con una docena de fases",
+          "answer": "Long Method"
+        },
+        {
+          "option": "Un constructor recibe 18 argumentos",
+          "answer": "Long Parameter List"
+        },
+        {
+          "option": "Una clase solo reenvía llamadas a otra",
+          "answer": "Middle Man"
+        },
+        {
+          "option": "Las fechas siempre se pasan como tres enteros sueltos",
+          "answer": "Data Clumps"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXDYQSATJE2R9XC91X",
+      "type": "truth",
+      "question": "¿Rechazaría Go 1.23 este nombre de variable por ser una palabra reservada?",
+      "items": [
+        {
+          "option": "interface",
+          "answer": true
+        },
+        {
+          "option": "map",
+          "answer": true
+        },
+        {
+          "option": "string",
+          "answer": false
+        },
+        {
+          "option": "default",
+          "answer": true
+        },
+        {
+          "option": "make",
+          "answer": false
+        },
+        {
+          "option": "int",
+          "answer": false
+        },
+        {
+          "option": "type",
+          "answer": true
+        },
+        {
+          "option": "panic",
+          "answer": false
+        },
+        {
+          "option": "error",
+          "answer": false
+        },
+        {
+          "option": "struct",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33F7GCNMZCN0MWVPC82",
       "type": "order",
-      "question": "SemVer: ordena por precedencia creciente.",
+      "question": "Ordena estos operadores de Python 3 por precedencia (1 = la más alta).",
       "answerType": "number",
       "items": [
         {
-          "option": "1.0.0-beta",
-          "answer": 5
+          "option": "or",
+          "answer": 10
         },
         {
-          "option": "1.0.0-beta.2",
-          "answer": 6
-        },
-        {
-          "option": "1.0.0-rc.1",
-          "answer": 8
-        },
-        {
-          "option": "1.0.0-alpha.beta",
-          "answer": 4
-        },
-        {
-          "option": "1.0.0-alpha",
-          "answer": 2
-        },
-        {
-          "option": "1.0.0-beta.11",
-          "answer": 7
-        },
-        {
-          "option": "1.0.0-alpha.1",
-          "answer": 3
-        },
-        {
-          "option": "1.0.0",
-          "answer": 9
-        },
-        {
-          "option": "0.9.9",
+          "option": "**",
           "answer": 1
         },
         {
-          "option": "1.0.1",
-          "answer": 10
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZRM1J1FTKT3FDCM2V",
-      "type": "choice",
-      "question": "¿Qué técnica de pruebas se describe?",
-      "choices": [
-        "Unitaria",
-        "Integración",
-        "Extremo a extremo",
-        "Carga",
-        "Mutación"
-      ],
-      "items": [
-        {
-          "option": "Eliminar sentencias para ver si fallan pruebas",
-          "answer": "Mutación"
+          "option": "&",
+          "answer": 5
         },
         {
-          "option": "Servicio con cola real",
-          "answer": "Integración"
+          "option": "*",
+          "answer": 2
         },
         {
-          "option": "500 usuarios concurrentes",
-          "answer": "Carga"
+          "option": "and",
+          "answer": 9
         },
         {
-          "option": "Compra completa por navegador",
-          "answer": "Extremo a extremo"
+          "option": "+ (suma)",
+          "answer": 3
         },
         {
-          "option": "Un método con todas las dependencias simuladas",
-          "answer": "Unitaria"
+          "option": "not",
+          "answer": 8
         },
         {
-          "option": "1000 peticiones/s sostenidas",
-          "answer": "Carga"
+          "option": "^",
+          "answer": 6
         },
         {
-          "option": "Función pura aislada",
-          "answer": "Unitaria"
+          "option": "==",
+          "answer": 7
         },
         {
-          "option": "Repositorio con BD real",
-          "answer": "Integración"
-        },
-        {
-          "option": "Registro completo en entorno desplegado",
-          "answer": "Extremo a extremo"
-        },
-        {
-          "option": "Cambiar operadores para evaluar la suite",
-          "answer": "Mutación"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31Z0F8MSWRNYW9STSBT",
-      "type": "open",
-      "question": "Desarrolla la sigla de ingeniería de software en inglés.",
-      "items": [
-        {
-          "option": "TDD",
-          "answer": "Test-Driven Development"
-        },
-        {
-          "option": "ADR",
-          "answer": "Architecture Decision Record"
-        },
-        {
-          "option": "BDD",
-          "answer": "Behavior-Driven Development"
-        },
-        {
-          "option": "RFC",
-          "answer": "Request for Comments"
-        },
-        {
-          "option": "DDD",
-          "answer": "Domain-Driven Design"
-        },
-        {
-          "option": "CI",
-          "answer": "Continuous Integration"
-        },
-        {
-          "option": "PR (GitHub)",
-          "answer": "Pull Request"
-        },
-        {
-          "option": "DRY",
-          "answer": "Don’t Repeat Yourself"
-        },
-        {
-          "option": "IaC",
-          "answer": "Infrastructure as Code"
-        },
-        {
-          "option": "YAGNI",
-          "answer": "You Aren’t Gonna Need It"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZSB0967X6RKDSR1T6",
-      "type": "choice",
-      "question": "¿Qué principio SOLID corresponde al consejo?",
-      "choices": [
-        "S",
-        "O",
-        "L",
-        "I",
-        "D"
-      ],
-      "items": [
-        {
-          "option": "Política de alto nivel independiente de detalles",
-          "answer": "D"
-        },
-        {
-          "option": "Un motivo de cambio",
-          "answer": "S"
-        },
-        {
-          "option": "Dividir interfaces grandes por cliente",
-          "answer": "I"
-        },
-        {
-          "option": "Mantener contratos de subtipos compatibles",
-          "answer": "L"
-        },
-        {
-          "option": "Extender sin modificar",
-          "answer": "O"
-        },
-        {
-          "option": "Evitar imponer métodos no usados",
-          "answer": "I"
-        },
-        {
-          "option": "Abierto a extensión",
-          "answer": "O"
-        },
-        {
-          "option": "Subtipos sustituibles por el tipo base",
-          "answer": "L"
-        },
-        {
-          "option": "Separar responsabilidades inconexas",
-          "answer": "S"
-        },
-        {
-          "option": "Depender de abstracciones",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31Z9V1RZHY5NHCEAFWW",
-      "type": "choice",
-      "question": "¿Qué patrón de diseño corresponde?",
-      "choices": [
-        "Adapter",
-        "Observer",
-        "Strategy",
-        "Decorator",
-        "Singleton"
-      ],
-      "items": [
-        {
-          "option": "Apilar funciones opcionales con envoltorios",
-          "answer": "Decorator"
-        },
-        {
-          "option": "Envolver objeto para añadir conducta",
-          "answer": "Decorator"
-        },
-        {
-          "option": "Avisar cambios de estado a oyentes",
-          "answer": "Observer"
-        },
-        {
-          "option": "Traducir API antigua al cliente",
-          "answer": "Adapter"
-        },
-        {
-          "option": "Convertir interfaz incompatible",
-          "answer": "Adapter"
-        },
-        {
-          "option": "Garantizar una instancia",
-          "answer": "Singleton"
-        },
-        {
-          "option": "Cambiar algoritmo en ejecución",
-          "answer": "Strategy"
-        },
-        {
-          "option": "Inyectar políticas de ordenación intercambiables",
-          "answer": "Strategy"
-        },
-        {
-          "option": "Notificar suscriptores",
-          "answer": "Observer"
-        },
-        {
-          "option": "Única instancia accesible globalmente",
-          "answer": "Singleton"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31ZZF8A85YKAETVZFBS",
-      "type": "choice",
-      "question": "¿Tiempo asintótico bajo supuestos clásicos?",
-      "choices": [
-        "Θ(1)",
-        "Θ(log n)",
-        "Θ(n)",
-        "Θ(n log n)",
-        "Θ(n²)"
-      ],
-      "items": [
-        {
-          "option": "Recorrido sin ordenar peor caso",
-          "answer": "Θ(n)"
-        },
-        {
-          "option": "Heapsort peor caso",
-          "answer": "Θ(n log n)"
-        },
-        {
-          "option": "Búsqueda binaria peor caso",
-          "answer": "Θ(log n)"
-        },
-        {
-          "option": "Visitar cada par ordenado",
-          "answer": "Θ(n²)"
-        },
-        {
-          "option": "Pop de pila enlazada",
-          "answer": "Θ(1)"
-        },
-        {
-          "option": "Búsqueda en árbol balanceado peor caso",
-          "answer": "Θ(log n)"
-        },
-        {
-          "option": "Sumar n números",
-          "answer": "Θ(n)"
-        },
-        {
-          "option": "Bubble sort peor caso",
-          "answer": "Θ(n²)"
-        },
-        {
-          "option": "Merge sort peor caso",
-          "answer": "Θ(n log n)"
-        },
-        {
-          "option": "Acceso por índice",
-          "answer": "Θ(1)"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M31Z15JV9DXDDM26AFAP",
-      "type": "open",
-      "question": "¿Qué sistema de CI usa este archivo de configuración?",
-      "items": [
-        {
-          "option": "azure-pipelines.yml",
-          "answer": "Azure Pipelines"
-        },
-        {
-          "option": "Jenkinsfile",
-          "answer": "Jenkins"
-        },
-        {
-          "option": ".travis.yml",
-          "answer": "Travis CI"
-        },
-        {
-          "option": ".gitlab-ci.yml",
-          "answer": "GitLab CI"
-        },
-        {
-          "option": ".github/workflows/test.yml",
-          "answer": "GitHub Actions"
-        },
-        {
-          "option": "bitbucket-pipelines.yml",
-          "answer": "Bitbucket Pipelines"
-        },
-        {
-          "option": ".circleci/config.yml",
-          "answer": "CircleCI"
-        },
-        {
-          "option": "appveyor.yml",
-          "answer": "AppVeyor"
-        },
-        {
-          "option": ".buildkite/pipeline.yml",
-          "answer": "Buildkite"
-        },
-        {
-          "option": ".drone.yml",
-          "answer": "Drone"
+          "option": "<<",
+          "answer": 4
         }
       ]
     },
@@ -1545,6 +420,772 @@
       ]
     },
     {
+      "id": "01MA88M31ZRM1J1FTKT3FDCM2V",
+      "type": "open",
+      "question": "¿Qué tipo de prueba de software se describe?",
+      "items": [
+        {
+          "option": "Comprobar que un arreglo no rompió otras funciones",
+          "answer": "Regresión"
+        },
+        {
+          "option": "Seguir un pedido del carrito al aviso de entrega",
+          "answer": "De extremo a extremo"
+        },
+        {
+          "option": "Cambiar + por − para ver si las pruebas lo detectan",
+          "answer": "Mutación"
+        },
+        {
+          "option": "Observar a usuarios que intentan encontrar «Guardar»",
+          "answer": "Usabilidad"
+        },
+        {
+          "option": "Mantener una carga normal durante una semana",
+          "answer": "Resistencia"
+        },
+        {
+          "option": "Lanzar archivos aleatorios dañados a un analizador",
+          "answer": "Fuzzing"
+        },
+        {
+          "option": "Aprender, diseñar y ejecutar pruebas a la vez",
+          "answer": "Exploratoria"
+        },
+        {
+          "option": "Superar la capacidad hasta encontrar el límite",
+          "answer": "Estrés"
+        },
+        {
+          "option": "Verificar la comunicación entre dos módulos reales",
+          "answer": "Integración"
+        },
+        {
+          "option": "Probar una función con dependencias simuladas",
+          "answer": "Unitaria"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GF22SF1H7S0D5XGDD",
+      "type": "truth",
+      "question": "¿Es válida esta versión según SemVer 2.0 tal como está escrita?",
+      "items": [
+        {
+          "option": "4.5.6+linux-x64",
+          "answer": true
+        },
+        {
+          "option": "0.0.0",
+          "answer": true
+        },
+        {
+          "option": "v1.2.3",
+          "answer": false
+        },
+        {
+          "option": "1.0.0+build.01",
+          "answer": true
+        },
+        {
+          "option": "2.3",
+          "answer": false
+        },
+        {
+          "option": "1.0.0-x.y+7",
+          "answer": true
+        },
+        {
+          "option": "3.0.0-beta-2",
+          "answer": true
+        },
+        {
+          "option": "1.0.0-rc.01",
+          "answer": false
+        },
+        {
+          "option": "1.02.3",
+          "answer": false
+        },
+        {
+          "option": "2.0.0-0",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GJM1X7GEQMCYVJZ54",
+      "type": "open",
+      "question": "Un paseo por Rust: ¿cómo se llama cada elemento?",
+      "items": [
+        {
+          "option": "Herramienta que gestiona las versiones de Rust",
+          "answer": "rustup"
+        },
+        {
+          "option": "Nombre del cangrejo que hace de mascota no oficial",
+          "answer": "Ferris"
+        },
+        {
+          "option": "Archivo que declara las dependencias de un paquete",
+          "answer": "Cargo.toml"
+        },
+        {
+          "option": "Palabra clave que permite modificar una variable",
+          "answer": "mut"
+        },
+        {
+          "option": "Palabra clave que compara un valor con patrones",
+          "answer": "match"
+        },
+        {
+          "option": "Ejecutable del compilador",
+          "answer": "rustc"
+        },
+        {
+          "option": "Enumeración con las variantes Some y None",
+          "answer": "Option"
+        },
+        {
+          "option": "Macro que escribe una línea en la salida estándar",
+          "answer": "println!"
+        },
+        {
+          "option": "Trait de limpieza al salir del ámbito",
+          "answer": "Drop"
+        },
+        {
+          "option": "Gestor de paquetes oficial",
+          "answer": "Cargo"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GV8ND6YS406H2SF4X",
+      "type": "truth",
+      "question": "Con solo /out/ y *.tmp en el .gitignore raíz, ¿ignoraría Git este archivo sin seguimiento?",
+      "items": [
+        {
+          "option": "work.tmp/readme.md",
+          "answer": true
+        },
+        {
+          "option": "cache/data.tmp",
+          "answer": true
+        },
+        {
+          "option": "tmp/config",
+          "answer": false
+        },
+        {
+          "option": "logs/old.tmp.gz",
+          "answer": false
+        },
+        {
+          "option": "out/report.txt",
+          "answer": true
+        },
+        {
+          "option": "out/lib/main.c",
+          "answer": true
+        },
+        {
+          "option": "src/.tmp",
+          "answer": true
+        },
+        {
+          "option": "out.txt",
+          "answer": false
+        },
+        {
+          "option": "notes.tmp",
+          "answer": true
+        },
+        {
+          "option": "src/out/report.txt",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYAS24ANMZ1V520T28",
+      "type": "open",
+      "question": "¿Qué excepción de Python 3 explica este fallo? Di el nombre de la clase.",
+      "items": [
+        {
+          "option": "Paso la palabra «cinco» a int()",
+          "answer": "ValueError"
+        },
+        {
+          "option": "Mi función supera el límite de recursión",
+          "answer": "RecursionError"
+        },
+        {
+          "option": "Decodifico el byte 0xFF como UTF-8 estricto",
+          "answer": "UnicodeDecodeError"
+        },
+        {
+          "option": "Intento usar append en una tupla",
+          "answer": "AttributeError"
+        },
+        {
+          "option": "Divido un entero entre cero",
+          "answer": "ZeroDivisionError"
+        },
+        {
+          "option": "Leo con corchetes una clave ausente de un dict",
+          "answer": "KeyError"
+        },
+        {
+          "option": "Leo la posición [3] de una lista de tres elementos",
+          "answer": "IndexError"
+        },
+        {
+          "option": "Uso un nombre global que nunca se ha definido",
+          "answer": "NameError"
+        },
+        {
+          "option": "Llamo a una cadena como si fuera una función",
+          "answer": "TypeError"
+        },
+        {
+          "option": "Abro para lectura un archivo que no existe",
+          "answer": "FileNotFoundError"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GKSCEJ4FXJX8ZC4RH",
+      "type": "choice",
+      "question": "¿Qué lenguaje usa esta sintaxis: Go, Python 3 o Rust?",
+      "choices": [
+        "Go",
+        "Python 3",
+        "Rust"
+      ],
+      "items": [
+        {
+          "option": "func main() {}",
+          "answer": "Go"
+        },
+        {
+          "option": "ch := make(chan int)",
+          "answer": "Go"
+        },
+        {
+          "option": "if let Some(x) = item {}",
+          "answer": "Rust"
+        },
+        {
+          "option": "[x*x for x in xs]",
+          "answer": "Python 3"
+        },
+        {
+          "option": "defer file.Close()",
+          "answer": "Go"
+        },
+        {
+          "option": "with open(path) as f:",
+          "answer": "Python 3"
+        },
+        {
+          "option": "pub struct Point { x: i32 }",
+          "answer": "Rust"
+        },
+        {
+          "option": "from math import pi",
+          "answer": "Python 3"
+        },
+        {
+          "option": "for i := range jobs {}",
+          "answer": "Go"
+        },
+        {
+          "option": "let mut score = 0;",
+          "answer": "Rust"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXT7NTR9JZH5RQGCK5",
+      "type": "open",
+      "question": "¿Qué paquete estándar de Go ofrece este símbolo? Di la ruta de importación.",
+      "items": [
+        {
+          "option": "Sprintf(\"%d\", n)",
+          "answer": "fmt"
+        },
+        {
+          "option": "Getwd()",
+          "answer": "os"
+        },
+        {
+          "option": "Is(err, target)",
+          "answer": "errors"
+        },
+        {
+          "option": "Background()",
+          "answer": "context"
+        },
+        {
+          "option": "MarshalIndent(v, \"\", \"  \") → JSON",
+          "answer": "encoding/json"
+        },
+        {
+          "option": "MustCompile(`^ab+$`)",
+          "answer": "regexp"
+        },
+        {
+          "option": "NewReader(s) (s es de tipo string)",
+          "answer": "strings"
+        },
+        {
+          "option": "WaitGroup{}",
+          "answer": "sync"
+        },
+        {
+          "option": "Atoi(\"42\")",
+          "answer": "strconv"
+        },
+        {
+          "option": "Now().Unix()",
+          "answer": "time"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G2K2MJVN9QCJ8CF3R",
+      "type": "truth",
+      "question": "En C11 estándar, ¿es cierta esta afirmación sobre sizeof?",
+      "items": [
+        {
+          "option": "sizeof(int) siempre vale 4",
+          "answer": false
+        },
+        {
+          "option": "sizeof es una función de biblioteca",
+          "answer": false
+        },
+        {
+          "option": "sizeof(float) debe ser igual a sizeof(int)",
+          "answer": false
+        },
+        {
+          "option": "El resultado tiene tipo size_t",
+          "answer": true
+        },
+        {
+          "option": "Si declaro char a[5] en un bloque, sizeof a vale 5",
+          "answer": true
+        },
+        {
+          "option": "sizeof(\"hi\") incluye el byte nulo final",
+          "answer": true
+        },
+        {
+          "option": "Con int i = 0, sizeof(i++) incrementa i",
+          "answer": false
+        },
+        {
+          "option": "sizeof(char) siempre vale 1",
+          "answer": true
+        },
+        {
+          "option": "sizeof(void) es válido",
+          "answer": false
+        },
+        {
+          "option": "Cuenta el relleno de una estructura",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZDXPBXV2T4JPM6D70",
+      "type": "order",
+      "question": "Ordena estas versiones según SemVer 2.0 (1 = menor precedencia).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "2.0.0-rc.1",
+          "answer": 7
+        },
+        {
+          "option": "2.0.0-alpha.10",
+          "answer": 5
+        },
+        {
+          "option": "1.12.0",
+          "answer": 1
+        },
+        {
+          "option": "2.0.0",
+          "answer": 8
+        },
+        {
+          "option": "2.0.1-beta",
+          "answer": 9
+        },
+        {
+          "option": "2.0.0-alpha.x",
+          "answer": 6
+        },
+        {
+          "option": "2.0.0-alpha.2",
+          "answer": 4
+        },
+        {
+          "option": "2.0.0-1",
+          "answer": 2
+        },
+        {
+          "option": "2.0.0-alpha",
+          "answer": 3
+        },
+        {
+          "option": "2.1.0",
+          "answer": 10
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31Z0F8MSWRNYW9STSBT",
+      "type": "open",
+      "question": "¿Qué palabra inglesa falta al desarrollar estas siglas de programación?",
+      "items": [
+        {
+          "option": "IDE: Integrated Development …",
+          "answer": "Environment"
+        },
+        {
+          "option": "OOP: …-Oriented Programming",
+          "answer": "Object"
+        },
+        {
+          "option": "API: Application Programming …",
+          "answer": "Interface"
+        },
+        {
+          "option": "CI: Continuous …",
+          "answer": "Integration"
+        },
+        {
+          "option": "DRY: Don’t … Yourself",
+          "answer": "Repeat"
+        },
+        {
+          "option": "POC: Proof of …",
+          "answer": "Concept"
+        },
+        {
+          "option": "YAGNI: You Aren’t … Need It",
+          "answer": "Gonna"
+        },
+        {
+          "option": "REPL: Read–Eval–… Loop",
+          "answer": "Print"
+        },
+        {
+          "option": "TDD: Test-… Development",
+          "answer": "Driven"
+        },
+        {
+          "option": "SDK: Software Development …",
+          "answer": "Kit"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYN6JE8BM013C7S5KA",
+      "type": "number",
+      "question": "En Python 3, ¿cuántas vueltas da el bucle for si no se interrumpe?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "for x in range(10, 0, -3):",
+          "answer": 4
+        },
+        {
+          "option": "for x in [[], [1, 2]]:",
+          "answer": 2
+        },
+        {
+          "option": "for x in range(1, 16, 2):",
+          "answer": 8
+        },
+        {
+          "option": "for x in range(5, 2):",
+          "answer": 0
+        },
+        {
+          "option": "for x in \"banana\":",
+          "answer": 6
+        },
+        {
+          "option": "for x in b\"abc\" * 3:",
+          "answer": 9
+        },
+        {
+          "option": "for x in set(\"banana\"):",
+          "answer": 3
+        },
+        {
+          "option": "for x in \"a,,b,c,\".split(\",\"):",
+          "answer": 5
+        },
+        {
+          "option": "for x in zip(\"abc\", \"x\"):",
+          "answer": 1
+        },
+        {
+          "option": "for x in \"🐍\".encode(\"utf-8\"):",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31YEHY0Z6BS40NJM16N",
+      "type": "truth",
+      "question": "¿Incluye Git 2.51 este comando de serie, sin alias ni complementos?",
+      "items": [
+        {
+          "option": "git clean",
+          "answer": true
+        },
+        {
+          "option": "git switch",
+          "answer": true
+        },
+        {
+          "option": "git restore",
+          "answer": true
+        },
+        {
+          "option": "git unstage",
+          "answer": false
+        },
+        {
+          "option": "git undo",
+          "answer": false
+        },
+        {
+          "option": "git move",
+          "answer": false
+        },
+        {
+          "option": "git squash",
+          "answer": false
+        },
+        {
+          "option": "git cherry",
+          "answer": true
+        },
+        {
+          "option": "git amend",
+          "answer": false
+        },
+        {
+          "option": "git stage",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31Z9V1RZHY5NHCEAFWW",
+      "type": "open",
+      "question": "¿Qué patrón de diseño de Gang of Four encaja? Da su nombre en inglés.",
+      "items": [
+        {
+          "option": "Cambiar de algoritmo de rutas sin tocar el planificador",
+          "answer": "Strategy"
+        },
+        {
+          "option": "Usar una impresora antigua con una interfaz nueva",
+          "answer": "Adapter"
+        },
+        {
+          "option": "Crear objetos clonando un ejemplar",
+          "answer": "Prototype"
+        },
+        {
+          "option": "Guardar el estado privado para recuperarlo después",
+          "answer": "Memento"
+        },
+        {
+          "option": "Tratar igual carpetas y archivos en un árbol",
+          "answer": "Composite"
+        },
+        {
+          "option": "Garantizar una sola instancia de acceso global",
+          "answer": "Singleton"
+        },
+        {
+          "option": "Dar acceso sencillo a un subsistema complejo",
+          "answer": "Facade"
+        },
+        {
+          "option": "Avisar a los suscriptores si cambia un precio",
+          "answer": "Observer"
+        },
+        {
+          "option": "Envolver un flujo en capas que añaden funciones",
+          "answer": "Decorator"
+        },
+        {
+          "option": "Convertir cada edición en una orden que se pueda anular",
+          "answer": "Command"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZSB0967X6RKDSR1T6",
+      "type": "choice",
+      "question": "¿Qué letra de SOLID corresponde a este consejo de diseño?",
+      "choices": [
+        "S",
+        "O",
+        "L",
+        "I",
+        "D"
+      ],
+      "items": [
+        {
+          "option": "Añade formatos con extensiones sin tocar el núcleo",
+          "answer": "O"
+        },
+        {
+          "option": "No obligues a una impresora básica a implementar scan()",
+          "answer": "I"
+        },
+        {
+          "option": "Da a los lectores una interfaz sin escritura",
+          "answer": "I"
+        },
+        {
+          "option": "Admite nuevos descuentos sin modificar la caja",
+          "answer": "O"
+        },
+        {
+          "option": "Separa el cálculo del sueldo del diseño de la nómina",
+          "answer": "S"
+        },
+        {
+          "option": "Separa el registro de eventos del cálculo de facturas",
+          "answer": "S"
+        },
+        {
+          "option": "El cliente define la interfaz que implementa el driver",
+          "answer": "D"
+        },
+        {
+          "option": "Una subclase debe respetar las garantías de su base",
+          "answer": "L"
+        },
+        {
+          "option": "Un subtipo no debe exigir entradas más restrictivas",
+          "answer": "L"
+        },
+        {
+          "option": "Haz que las reglas dependan de un almacén abstracto",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYV3B994FMQAD03SKC",
+      "type": "open",
+      "question": "En Python 3.12, ¿qué módulo estándar falta después de from?",
+      "items": [
+        {
+          "option": "from … import gcd, isqrt",
+          "answer": "math"
+        },
+        {
+          "option": "from … import StringIO, BytesIO",
+          "answer": "io"
+        },
+        {
+          "option": "from … import choice, shuffle",
+          "answer": "random"
+        },
+        {
+          "option": "from … import lru_cache, partial",
+          "answer": "functools"
+        },
+        {
+          "option": "from … import Path, PurePath",
+          "answer": "pathlib"
+        },
+        {
+          "option": "from … import mean, median",
+          "answer": "statistics"
+        },
+        {
+          "option": "from … import ArgumentParser",
+          "answer": "argparse"
+        },
+        {
+          "option": "from … import compile, findall",
+          "answer": "re"
+        },
+        {
+          "option": "from … import permutations, product",
+          "answer": "itertools"
+        },
+        {
+          "option": "from … import deque, Counter",
+          "answer": "collections"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZXSVV4RHQVHBMHV3F6",
+      "type": "truth",
+      "question": "En Go, c es un chan int con valor nil. ¿Es cierta esta afirmación?",
+      "items": [
+        {
+          "option": "Un select que solo espera para enviar a c se bloquea",
+          "answer": true
+        },
+        {
+          "option": "Leer de c devuelve cero de inmediato",
+          "answer": false
+        },
+        {
+          "option": "Un select con solo <-c y default ejecuta default",
+          "answer": true
+        },
+        {
+          "option": "Cerrar c provoca un panic",
+          "answer": true
+        },
+        {
+          "option": "Un bucle con range sobre c termina de inmediato",
+          "answer": false
+        },
+        {
+          "option": "Un select puede saltarse c y elegir un canal listo",
+          "answer": true
+        },
+        {
+          "option": "La recepción doble indica ok=false de inmediato",
+          "answer": false
+        },
+        {
+          "option": "len(c) devuelve cero",
+          "answer": true
+        },
+        {
+          "option": "Enviar a c bloquea a quien envía",
+          "answer": true
+        },
+        {
+          "option": "cap(c) provoca un panic",
+          "answer": false
+        }
+      ]
+    },
+    {
       "id": "01MA88M3R5E6H0BDT11VYPEDNC",
       "type": "open",
       "question": "Logos: identifica la herramienta de desarrollo.",
@@ -1620,6 +1261,337 @@
             "alt": "Nodos de flujo conectados"
           },
           "answer": "GitHub Actions"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GCWM7FFFC6K588BAA",
+      "type": "open",
+      "question": "Git por dentro: ¿cómo se llama este objeto, archivo o referencia?",
+      "items": [
+        {
+          "option": "Archivo que declara rutas y URL de submódulos",
+          "answer": ".gitmodules"
+        },
+        {
+          "option": "Archivo de ajustes del repositorio dentro de .git",
+          "answer": "config"
+        },
+        {
+          "option": "Archivo raíz para compartir reglas de exclusión",
+          "answer": ".gitignore"
+        },
+        {
+          "option": "Objeto que enumera nombres, modos y objetos hijos",
+          "answer": "tree"
+        },
+        {
+          "option": "Objeto que enlaza una instantánea, padres y autor",
+          "answer": "commit"
+        },
+        {
+          "option": "Referencia que suele apuntar a la rama actual",
+          "answer": "HEAD"
+        },
+        {
+          "option": "Archivo que registra las referencias recién traídas",
+          "answer": "FETCH_HEAD"
+        },
+        {
+          "option": "Archivo que indica qué commits fusionar con HEAD",
+          "answer": "MERGE_HEAD"
+        },
+        {
+          "option": "Archivo de preparación dentro de .git por defecto",
+          "answer": "index"
+        },
+        {
+          "option": "Objeto con el contenido del archivo pero sin su nombre",
+          "answer": "blob"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M31ZZF8A85YKAETVZFBS",
+      "type": "order",
+      "question": "Ordena estas cantidades de operaciones cuando n tiende a infinito (1 = crecimiento más lento).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "√n",
+          "answer": 4
+        },
+        {
+          "option": "n!",
+          "answer": 10
+        },
+        {
+          "option": "2ⁿ",
+          "answer": 9
+        },
+        {
+          "option": "n³",
+          "answer": 8
+        },
+        {
+          "option": "n²",
+          "answer": 7
+        },
+        {
+          "option": "n log₂ n",
+          "answer": 6
+        },
+        {
+          "option": "(log₂ n)²",
+          "answer": 3
+        },
+        {
+          "option": "42",
+          "answer": 1
+        },
+        {
+          "option": "n",
+          "answer": 5
+        },
+        {
+          "option": "log₂ n",
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33G5D6VJQSE2CMKZ98A",
+      "type": "open",
+      "question": "Identifica la refactorización en inglés según el catálogo de Martin Fowler.",
+      "items": [
+        {
+          "option": "Separa una responsabilidad en una clase nueva",
+          "answer": "Extract Class"
+        },
+        {
+          "option": "Sube métodos idénticos de clases hermanas a la base",
+          "answer": "Pull Up Method"
+        },
+        {
+          "option": "Cambia una opción booleana por dos métodos distintos",
+          "answer": "Remove Flag Argument"
+        },
+        {
+          "option": "Da a una expresión compleja una variable local",
+          "answer": "Extract Variable"
+        },
+        {
+          "option": "Cambia el nombre local d por daysElapsed",
+          "answer": "Rename Variable"
+        },
+        {
+          "option": "Sustituye llamadas por el cuerpo de la función",
+          "answer": "Inline Function"
+        },
+        {
+          "option": "Baja un campo de la clase base a una sola subclase",
+          "answer": "Push Down Field"
+        },
+        {
+          "option": "Agrupa varios argumentos en un objeto nuevo",
+          "answer": "Introduce Parameter Object"
+        },
+        {
+          "option": "Convierte un bloque en una función nueva",
+          "answer": "Extract Function"
+        },
+        {
+          "option": "Elimina instrucciones inalcanzables",
+          "answer": "Remove Dead Code"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GCWQGTJX7AVPTZPTX",
+      "type": "truth",
+      "question": "¿Es cierta esta afirmación sobre los arrays de Java 21?",
+      "items": [
+        {
+          "option": "El clon de un int[][] comparte las filas originales",
+          "answer": true
+        },
+        {
+          "option": "La longitud del array se fija al crearlo",
+          "answer": true
+        },
+        {
+          "option": "El primer elemento tiene índice 1",
+          "answer": false
+        },
+        {
+          "option": "En un int[][] puede haber filas de distinta longitud",
+          "answer": true
+        },
+        {
+          "option": "Un índice negativo cuenta desde el final",
+          "answer": false
+        },
+        {
+          "option": "Un int[] se puede asignar a una variable Object",
+          "answer": true
+        },
+        {
+          "option": "Un array puede tener longitud cero",
+          "answer": true
+        },
+        {
+          "option": "Un array es un objeto",
+          "answer": true
+        },
+        {
+          "option": "Su tamaño se consulta con length()",
+          "answer": false
+        },
+        {
+          "option": "Un new int[4] contiene cuatro ceros al principio",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZX1G7TDYFJE90PCHRJ",
+      "type": "open",
+      "question": "¿Qué palabra falta en este comando de Go?",
+      "items": [
+        {
+          "option": "go … init ./lib ./app — vincular proyectos locales",
+          "answer": "work"
+        },
+        {
+          "option": "go … -m all — mostrar los módulos de la compilación",
+          "answer": "list"
+        },
+        {
+          "option": "go … fmt.Printf — consultar la firma y el uso",
+          "answer": "doc"
+        },
+        {
+          "option": "go … -o app ./cmd/app — generar un binario",
+          "answer": "build"
+        },
+        {
+          "option": "go … ./cmd/app — compilar y ejecutar",
+          "answer": "run"
+        },
+        {
+          "option": "go … -cover ./... — medir la cobertura del código",
+          "answer": "test"
+        },
+        {
+          "option": "go … tidy — quitar dependencias innecesarias",
+          "answer": "mod"
+        },
+        {
+          "option": "go … ./... — detectar llamadas sospechosas a Printf",
+          "answer": "vet"
+        },
+        {
+          "option": "go … -cache — vaciar la caché de compilación",
+          "answer": "clean"
+        },
+        {
+          "option": "go … GOROOT — mostrar la raíz de la instalación",
+          "answer": "env"
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GP23NWNXB9TWTEFWF",
+      "type": "number",
+      "question": "Git: diez commits en línea y HEAD al final. ¿Cuántos commits cuenta git rev-list en cada caso?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "--count HEAD",
+          "answer": 10
+        },
+        {
+          "option": "--count HEAD~5..HEAD",
+          "answer": 5
+        },
+        {
+          "option": "--count --max-count=4 HEAD",
+          "answer": 4
+        },
+        {
+          "option": "--count --skip=3 HEAD",
+          "answer": 7
+        },
+        {
+          "option": "--count HEAD~3...HEAD",
+          "answer": 3
+        },
+        {
+          "option": "--count HEAD^",
+          "answer": 9
+        },
+        {
+          "option": "--count HEAD~8..HEAD~2",
+          "answer": 6
+        },
+        {
+          "option": "--count HEAD..HEAD~3",
+          "answer": 0
+        },
+        {
+          "option": "--count HEAD~2",
+          "answer": 8
+        },
+        {
+          "option": "--count HEAD~9",
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "01MADVF33GK9AR1V2R85D0QGSD",
+      "type": "open",
+      "question": "¿Qué lenguaje de programación comparten estas dos extensiones de archivo?",
+      "items": [
+        {
+          "option": ".fs + .fsx",
+          "answer": "F#"
+        },
+        {
+          "option": ".hs + .hs-boot",
+          "answer": "Haskell"
+        },
+        {
+          "option": ".py + .pyi",
+          "answer": "Python"
+        },
+        {
+          "option": ".rb + .gemspec",
+          "answer": "Ruby"
+        },
+        {
+          "option": ".erl + .hrl",
+          "answer": "Erlang"
+        },
+        {
+          "option": ".kt + .kts",
+          "answer": "Kotlin"
+        },
+        {
+          "option": ".rs + .rs.in",
+          "answer": "Rust"
+        },
+        {
+          "option": ".clj + .cljc",
+          "answer": "Clojure"
+        },
+        {
+          "option": ".ex + .exs",
+          "answer": "Elixir"
+        },
+        {
+          "option": ".ml + .mli",
+          "answer": "OCaml"
         }
       ]
     }
