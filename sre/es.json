@@ -8,54 +8,54 @@
     {
       "id": "01MA88M2ZV5TT60HKG89014ZGZ",
       "type": "open",
-      "question": "Desarrolla la sigla de SRE en inglés.",
+      "question": "¿Qué significa en inglés la última letra de cada sigla?",
       "items": [
         {
-          "option": "SLI",
-          "answer": "Service Level Indicator"
-        },
-        {
           "option": "RPO",
-          "answer": "Recovery Point Objective"
+          "answer": "Objective"
         },
         {
-          "option": "SRE",
-          "answer": "Site Reliability Engineering"
+          "option": "MTBF",
+          "answer": "Failures"
         },
         {
-          "option": "MTTA",
-          "answer": "Mean Time To Acknowledge"
-        },
-        {
-          "option": "DR",
-          "answer": "Disaster Recovery"
-        },
-        {
-          "option": "SLA",
-          "answer": "Service Level Agreement"
-        },
-        {
-          "option": "MTTD",
-          "answer": "Mean Time To Detect"
-        },
-        {
-          "option": "RTO",
-          "answer": "Recovery Time Objective"
+          "option": "SLI",
+          "answer": "Indicator"
         },
         {
           "option": "SLO",
-          "answer": "Service Level Objective"
+          "answer": "Objective"
+        },
+        {
+          "option": "MTTD (incidente)",
+          "answer": "Detect"
+        },
+        {
+          "option": "SRE (disciplina)",
+          "answer": "Engineering"
+        },
+        {
+          "option": "DR (tras un desastre)",
+          "answer": "Recovery"
         },
         {
           "option": "SPOF",
-          "answer": "Single Point Of Failure"
+          "answer": "Failure"
+        },
+        {
+          "option": "SLA",
+          "answer": "Agreement"
+        },
+        {
+          "option": "BCP (documento)",
+          "answer": "Plan"
         }
       ]
     },
     {
       "id": "01MA88M2ZVV53PFFRPW6CRRE5X",
       "type": "choice",
-      "question": "¿Qué señal de oro se mide?",
+      "question": "¿A cuál de las cuatro señales de oro corresponde la gráfica?",
       "choices": [
         "Latencia",
         "Tráfico",
@@ -64,1654 +64,290 @@
       ],
       "items": [
         {
-          "option": "CPU busy %",
-          "answer": "Saturación"
+          "option": "Pedidos por minuto",
+          "answer": "Tráfico"
         },
         {
-          "option": "p50 (ms)",
-          "answer": "Latencia"
-        },
-        {
-          "option": "p99 (ms)",
-          "answer": "Latencia"
-        },
-        {
-          "option": "HTTP 5xx %",
+          "option": "Proporción de subidas fallidas",
           "answer": "Errores"
         },
         {
-          "option": "DNS QPS",
-          "answer": "Tráfico"
-        },
-        {
-          "option": "HTTP req/s",
-          "answer": "Tráfico"
-        },
-        {
-          "option": "Disco ocupado %",
-          "answer": "Saturación"
-        },
-        {
-          "option": "Timeout %",
+          "option": "Porcentaje de respuestas ilegibles",
           "answer": "Errores"
         },
         {
-          "option": "Pool en uso %",
+          "option": "Flujos de audio entrantes por hora",
+          "answer": "Tráfico"
+        },
+        {
+          "option": "Conexiones libres en el pool",
           "answer": "Saturación"
         },
         {
-          "option": "RPC/s",
+          "option": "Espacio libre antes de bloquear la escritura",
+          "answer": "Saturación"
+        },
+        {
+          "option": "Tiempo de carga del 1 % de páginas más lentas",
+          "answer": "Latencia"
+        },
+        {
+          "option": "Mediana del tiempo de búsqueda",
+          "answer": "Latencia"
+        },
+        {
+          "option": "Espera hasta el primer fotograma",
+          "answer": "Latencia"
+        },
+        {
+          "option": "Mensajes entrantes por segundo",
           "answer": "Tráfico"
         }
       ]
     },
     {
-      "id": "01MA88M2ZVM8TWX633GMGF7VD5",
-      "type": "choice",
-      "question": "¿SLI observado, objetivo interno o SLA contractual?",
-      "choices": [
-        "SLI",
-        "SLO",
-        "SLA"
-      ],
+      "id": "01MADVJB9DYDDQNM59N0STHS06",
+      "type": "open",
+      "question": "¿Qué consultarías durante un incidente para encontrar esto?",
       "items": [
         {
-          "option": "Objetivo: 99,9 %",
-          "answer": "SLO"
+          "option": "Avisos públicos para clientes afectados",
+          "answer": "Página de estado"
         },
         {
-          "option": "p99 = 70 ms",
-          "answer": "SLI"
+          "option": "Registro de qué pasó a producción y cuándo",
+          "answer": "Historial de despliegues"
         },
         {
-          "option": "Observado 99,7 %",
-          "answer": "SLI"
+          "option": "Pasos para resolver la alerta, enlazados en ella",
+          "answer": "Guía operativa"
         },
         {
-          "option": "Fallos medidos: 2 %",
-          "answer": "SLI"
+          "option": "Mensajes del equipo que atiende la incidencia",
+          "answer": "Canal del incidente"
         },
         {
-          "option": "Meta: <2 s",
-          "answer": "SLO"
+          "option": "Gráficas en vivo de todo el servicio",
+          "answer": "Panel de control"
         },
         {
-          "option": "Abono por retraso",
-          "answer": "SLA"
+          "option": "Diagrama de llamadas entre servicios",
+          "answer": "Mapa de dependencias"
         },
         {
-          "option": "Meta: <1 % de errores",
-          "answer": "SLO"
+          "option": "A quién le toca la guardia esta noche",
+          "answer": "Calendario de guardias"
         },
         {
-          "option": "Contrato: 99 %",
-          "answer": "SLA"
+          "option": "A quién llamar si no responde la primera persona",
+          "answer": "Política de escalado"
         },
         {
-          "option": "Reembolso bajo 99 %",
-          "answer": "SLA"
+          "option": "Mando actual y resumen en vivo del incidente",
+          "answer": "Documento de estado"
         },
         {
-          "option": "Medidos 40 ms",
-          "answer": "SLI"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV5GP8R2RV74N9J86M",
-      "type": "number",
-      "question": "30 días: ¿minutos de caída permitidos por el SLO?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "99.99%",
-          "answer": 4.32
-        },
-        {
-          "option": "99.995%",
-          "answer": 2.16
-        },
-        {
-          "option": "95%",
-          "answer": 2160
-        },
-        {
-          "option": "90%",
-          "answer": 4320
-        },
-        {
-          "option": "99%",
-          "answer": 432
-        },
-        {
-          "option": "98%",
-          "answer": 864
-        },
-        {
-          "option": "99.95%",
-          "answer": 21.6
-        },
-        {
-          "option": "99.9%",
-          "answer": 43.2
-        },
-        {
-          "option": "99.5%",
-          "answer": 216
-        },
-        {
-          "option": "99.999%",
-          "answer": 0.432
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVGPKCENPEAR9PG7PX",
-      "type": "number",
-      "question": "SLO del 99,9 %: ¿cuántas peticiones pueden fallar?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "120000",
-          "answer": 120
-        },
-        {
-          "option": "1000",
-          "answer": 1
-        },
-        {
-          "option": "1000000",
-          "answer": 1000
-        },
-        {
-          "option": "50000",
-          "answer": 50
-        },
-        {
-          "option": "10000",
-          "answer": 10
-        },
-        {
-          "option": "24000",
-          "answer": 24
-        },
-        {
-          "option": "2500000",
-          "answer": 2500
-        },
-        {
-          "option": "750000",
-          "answer": 750
-        },
-        {
-          "option": "5000",
-          "answer": 5
-        },
-        {
-          "option": "300000",
-          "answer": 300
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVEAMWNY61BTAFJHJW",
-      "type": "number",
-      "question": "SLO del 99,9 %: ¿ritmo de consumo (×) con estos errores?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "0.01%",
-          "answer": 0.1
-        },
-        {
-          "option": "0.05%",
-          "answer": 0.5
-        },
-        {
-          "option": "2%",
-          "answer": 20
-        },
-        {
-          "option": "0.5%",
-          "answer": 5
-        },
-        {
-          "option": "10%",
-          "answer": 100
-        },
-        {
-          "option": "0.1%",
-          "answer": 1
-        },
-        {
-          "option": "0%",
-          "answer": 0
-        },
-        {
-          "option": "1.44%",
-          "answer": 14.4
-        },
-        {
-          "option": "0.2%",
-          "answer": 2
-        },
-        {
-          "option": "1%",
-          "answer": 10
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV06ZZAX4MCHACS9RP",
-      "type": "number",
-      "question": "¿Días para agotar un presupuesto de 30 días a este ritmo?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "2×",
-          "answer": 15
-        },
-        {
-          "option": "1.5×",
-          "answer": 20
-        },
-        {
-          "option": "0.5×",
-          "answer": 60
-        },
-        {
-          "option": "10×",
-          "answer": 3
-        },
-        {
-          "option": "3×",
-          "answer": 10
-        },
-        {
-          "option": "15×",
-          "answer": 2
-        },
-        {
-          "option": "1×",
-          "answer": 30
-        },
-        {
-          "option": "5×",
-          "answer": 6
-        },
-        {
-          "option": "6×",
-          "answer": 5
-        },
-        {
-          "option": "30×",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVPHRHHKS47C29F7Q5",
-      "type": "number",
-      "question": "Pico en req/s: ¿réplicas mínimas a 120 req/s cada una?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "1",
-          "answer": 1
-        },
-        {
-          "option": "1201",
-          "answer": 11
-        },
-        {
-          "option": "121",
-          "answer": 2
-        },
-        {
-          "option": "480",
-          "answer": 4
-        },
-        {
-          "option": "250",
-          "answer": 3
-        },
-        {
-          "option": "500",
-          "answer": 5
-        },
-        {
-          "option": "700",
-          "answer": 6
-        },
-        {
-          "option": "120",
-          "answer": 1
-        },
-        {
-          "option": "1024",
-          "answer": 9
-        },
-        {
-          "option": "850",
-          "answer": 8
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV6R8985G6MZF5C1S4",
-      "type": "number",
-      "question": "A 200 req/s, media en ms → ¿peticiones medias en curso?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "1200",
-          "answer": 240
-        },
-        {
-          "option": "500",
-          "answer": 100
-        },
-        {
-          "option": "150",
-          "answer": 30
-        },
-        {
-          "option": "40",
-          "answer": 8
-        },
-        {
-          "option": "10",
-          "answer": 2
-        },
-        {
-          "option": "25",
-          "answer": 5
-        },
-        {
-          "option": "250",
-          "answer": 50
-        },
-        {
-          "option": "5",
-          "answer": 1
-        },
-        {
-          "option": "75",
-          "answer": 15
-        },
-        {
-          "option": "100",
-          "answer": 20
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV9ZP2W869DA2XV746",
-      "type": "number",
-      "question": "Cola → ¿segundos para vaciarla (salen 80/s, entran 30/s)?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "1500",
-          "answer": 30
-        },
-        {
-          "option": "600",
-          "answer": 12
-        },
-        {
-          "option": "250",
-          "answer": 5
-        },
-        {
-          "option": "3000",
-          "answer": 60
-        },
-        {
-          "option": "400",
-          "answer": 8
-        },
-        {
-          "option": "6000",
-          "answer": 120
-        },
-        {
-          "option": "100",
-          "answer": 2
-        },
-        {
-          "option": "50",
-          "answer": 1
-        },
-        {
-          "option": "18000",
-          "answer": 360
-        },
-        {
-          "option": "1000",
-          "answer": 20
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV9JZ0NXHFW7RWTQVT",
-      "type": "choice",
-      "question": "¿Qué objetivo de recuperación limita esto?",
-      "choices": [
-        "RPO",
-        "RTO"
-      ],
-      "items": [
-        {
-          "option": "Perder ≤ 1 h de datos",
-          "answer": "RPO"
-        },
-        {
-          "option": "Cero pérdida de datos",
-          "answer": "RPO"
-        },
-        {
-          "option": "Perder como máximo 1 día",
-          "answer": "RPO"
-        },
-        {
-          "option": "Pérdida de datos ≤ 10 s",
-          "answer": "RPO"
-        },
-        {
-          "option": "Escrituras perdidas: 5 min",
-          "answer": "RPO"
-        },
-        {
-          "option": "Sin servicio ≤ 2 h",
-          "answer": "RTO"
-        },
-        {
-          "option": "Recuperar en 4 h",
-          "answer": "RTO"
-        },
-        {
-          "option": "Caída ≤ 1 min",
-          "answer": "RTO"
-        },
-        {
-          "option": "Reanudar en 10 s",
-          "answer": "RTO"
-        },
-        {
-          "option": "Restaurar en 1 h",
-          "answer": "RTO"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVWEA3E5HJ1E0SRG9G",
-      "type": "choice",
-      "question": "¿Qué rol asume cada tarea durante un incidente?",
-      "choices": [
-        "Coordinación",
-        "Operaciones",
-        "Comunicación"
-      ],
-      "items": [
-        {
-          "option": "Revertir despliegue",
-          "answer": "Operaciones"
-        },
-        {
-          "option": "Actualizar página de estado",
-          "answer": "Comunicación"
-        },
-        {
-          "option": "Informar a clientes",
-          "answer": "Comunicación"
-        },
-        {
-          "option": "Asignar roles",
-          "answer": "Coordinación"
-        },
-        {
-          "option": "Vaciar nodo",
-          "answer": "Operaciones"
-        },
-        {
-          "option": "Reiniciar worker",
-          "answer": "Operaciones"
-        },
-        {
-          "option": "Conmutar base de datos",
-          "answer": "Operaciones"
-        },
-        {
-          "option": "Informar a interesados",
-          "answer": "Comunicación"
-        },
-        {
-          "option": "Fijar prioridades",
-          "answer": "Coordinación"
-        },
-        {
-          "option": "Cerrar incidente",
-          "answer": "Coordinación"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVA4F6MJBF0SE7ZYCH",
-      "type": "truth",
-      "question": "¿Es un rasgo del trabajo repetitivo (toil) según Google SRE?",
-      "items": [
-        {
-          "option": "Crea valor duradero",
-          "answer": false
-        },
-        {
-          "option": "Repetitivo",
-          "answer": true
-        },
-        {
-          "option": "Crece linealmente con el servicio",
-          "answer": true
-        },
-        {
-          "option": "Manual",
-          "answer": true
-        },
-        {
-          "option": "Sin valor duradero",
-          "answer": true
-        },
-        {
-          "option": "Automatizable",
-          "answer": true
-        },
-        {
-          "option": "Táctico",
-          "answer": true
-        },
-        {
-          "option": "Estratégico",
-          "answer": false
-        },
-        {
-          "option": "Requiere juicio humano por naturaleza",
-          "answer": false
-        },
-        {
-          "option": "Único",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVTBQ6D9AZ94VQF9YK",
-      "type": "choice",
-      "question": "¿Qué estrategia de despliegue corresponde?",
-      "choices": [
-        "Canary",
-        "Blue-green",
-        "Rolling",
-        "Recreate"
-      ],
-      "items": [
-        {
-          "option": "Prueba con 1 %",
-          "answer": "Canary"
-        },
-        {
-          "option": "Probar primero con empleados",
-          "answer": "Canary"
-        },
-        {
-          "option": "Alternar dos flotas completas",
-          "answer": "Blue-green"
-        },
-        {
-          "option": "Parar todo y arrancar",
-          "answer": "Recreate"
-        },
-        {
-          "option": "Actualizar nodo a nodo",
-          "answer": "Rolling"
-        },
-        {
-          "option": "Evaluar con 5 % del tráfico",
-          "answer": "Canary"
-        },
-        {
-          "option": "Intercambiar entornos activo e inactivo",
-          "answer": "Blue-green"
-        },
-        {
-          "option": "Mover IP virtual entre entornos gemelos",
-          "answer": "Blue-green"
-        },
-        {
-          "option": "Eliminar antes todos los pods antiguos",
-          "answer": "Recreate"
-        },
-        {
-          "option": "Sustituir por lotes",
-          "answer": "Rolling"
+          "option": "Lecciones de la caída anterior",
+          "answer": "Análisis posterior"
         }
       ]
     },
     {
       "id": "01MA88M2ZVEXGCDPBC2PDE1RX2",
       "type": "truth",
-      "question": "¿Es una prueba de caja negra desde fuera del servicio?",
+      "question": "¿Es una prueba de caja negra de una web de venta de entradas?",
       "items": [
         {
-          "option": "Logs de pausas de GC",
+          "option": "Cronometrar una búsqueda desde un móvil",
+          "answer": true
+        },
+        {
+          "option": "Escanear en la puerta la entrada recibida por correo",
+          "answer": true
+        },
+        {
+          "option": "Solicitar un reembolso desde la aplicación",
+          "answer": true
+        },
+        {
+          "option": "Consultar la tabla de bloqueos de la base de datos",
           "answer": false
         },
         {
-          "option": "Inicio de sesión sintético",
+          "option": "Ver el plano de asientos en dos navegadores",
           "answer": true
         },
         {
-          "option": "Perfil de heap",
+          "option": "Medir las pausas del recolector de basura",
           "answer": false
         },
         {
-          "option": "Volcado de hilos",
+          "option": "Buscar excepciones en los registros de compra",
           "answer": false
         },
         {
-          "option": "Contención de mutex",
+          "option": "Canjear un código caducado al pagar",
+          "answer": true
+        },
+        {
+          "option": "Inspeccionar la memoria del proceso de cobro",
           "answer": false
         },
         {
-          "option": "Longitud de cola interna",
-          "answer": false
-        },
-        {
-          "option": "Conexión TCP remota",
-          "answer": true
-        },
-        {
-          "option": "Sonda HTTP pública",
-          "answer": true
-        },
-        {
-          "option": "Compra de prueba",
-          "answer": true
-        },
-        {
-          "option": "Consulta DNS externa",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVN4HTFB2DQWAM6EK3",
-      "type": "choice",
-      "question": "¿Qué patrón de resiliencia es?",
-      "choices": [
-        "Circuit breaker",
-        "Bulkhead",
-        "Backoff",
-        "Jitter",
-        "Timeout"
-      ],
-      "items": [
-        {
-          "option": "Limitar duración de llamada",
-          "answer": "Timeout"
-        },
-        {
-          "option": "Doblar espera de reintento",
-          "answer": "Backoff"
-        },
-        {
-          "option": "Aislar grupos de workers",
-          "answer": "Bulkhead"
-        },
-        {
-          "option": "Esperar 1, 2, 4 s",
-          "answer": "Backoff"
-        },
-        {
-          "option": "Desincronizar reintentos al azar",
-          "answer": "Jitter"
-        },
-        {
-          "option": "Espera aleatoria",
-          "answer": "Jitter"
-        },
-        {
-          "option": "Abrir tras fallos",
-          "answer": "Circuit breaker"
-        },
-        {
-          "option": "Sonda en estado semiabierto",
-          "answer": "Circuit breaker"
-        },
-        {
-          "option": "Pools separados por cliente",
-          "answer": "Bulkhead"
-        },
-        {
-          "option": "Abortar tras 2 s",
-          "answer": "Timeout"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVHMBVK2V6ZZK39FNV",
-      "type": "number",
-      "question": "3 capas anidadas, N reintentos por capa. ¿Llamadas máx.?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "6",
-          "answer": 343
-        },
-        {
-          "option": "7",
-          "answer": 512
-        },
-        {
-          "option": "9",
-          "answer": 1000
-        },
-        {
-          "option": "3",
-          "answer": 64
-        },
-        {
-          "option": "4",
-          "answer": 125
-        },
-        {
-          "option": "0",
-          "answer": 1
-        },
-        {
-          "option": "8",
-          "answer": 729
-        },
-        {
-          "option": "5",
-          "answer": 216
-        },
-        {
-          "option": "1",
-          "answer": 8
-        },
-        {
-          "option": "2",
-          "answer": 27
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVYRWCACJQ1Q3T67F7",
-      "type": "number",
-      "question": "Desde 1 s, doblando: ¿segundos antes del reintento N?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "4",
-          "answer": 8
-        },
-        {
-          "option": "10",
-          "answer": 512
-        },
-        {
-          "option": "8",
-          "answer": 128
-        },
-        {
-          "option": "7",
-          "answer": 64
-        },
-        {
-          "option": "9",
-          "answer": 256
-        },
-        {
-          "option": "6",
-          "answer": 32
-        },
-        {
-          "option": "2",
-          "answer": 2
-        },
-        {
-          "option": "3",
-          "answer": 4
-        },
-        {
-          "option": "5",
-          "answer": 16
-        },
-        {
-          "option": "1",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVCPE9XV4X9Q040Z6C",
-      "type": "number",
-      "question": "A 2000 eventos/s, ¿cuántos llegan en N ms?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "250",
-          "answer": 500
-        },
-        {
-          "option": "45",
-          "answer": 90
-        },
-        {
-          "option": "500",
-          "answer": 1000
-        },
-        {
-          "option": "5",
-          "answer": 10
-        },
-        {
-          "option": "75",
-          "answer": 150
-        },
-        {
-          "option": "20",
-          "answer": 40
-        },
-        {
-          "option": "1500",
-          "answer": 3000
-        },
-        {
-          "option": "750",
-          "answer": 1500
-        },
-        {
-          "option": "1",
-          "answer": 2
-        },
-        {
-          "option": "120",
-          "answer": 240
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVARGV9H4JF15E02V8",
-      "type": "order",
-      "question": "Ordena estas duraciones de caída, de menor a mayor.",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "0.1 h",
-          "answer": 6
-        },
-        {
-          "option": "30 s",
-          "answer": 4
-        },
-        {
-          "option": "100 min",
-          "answer": 9
-        },
-        {
-          "option": "900 s",
-          "answer": 7
-        },
-        {
-          "option": "1 min",
-          "answer": 5
-        },
-        {
-          "option": "1 h",
-          "answer": 8
-        },
-        {
-          "option": "1 d",
-          "answer": 10
-        },
-        {
-          "option": "0.1 min",
-          "answer": 3
-        },
-        {
-          "option": "2 s",
-          "answer": 2
-        },
-        {
-          "option": "500 ms",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300DWS56CH2S0FTPGV7",
-      "type": "choice",
-      "question": "¿Qué señal de observabilidad corresponde a este artefacto?",
-      "choices": [
-        "Métricas",
-        "Logs",
-        "Trazas",
-        "Perfiles"
-      ],
-      "items": [
-        {
-          "option": "Cascada de spans extremo a extremo",
-          "answer": "Trazas"
-        },
-        {
-          "option": "Evento JSON estructurado",
-          "answer": "Logs"
-        },
-        {
-          "option": "Perfil de asignaciones de heap",
-          "answer": "Perfiles"
-        },
-        {
-          "option": "Árbol de spans",
-          "answer": "Trazas"
-        },
-        {
-          "option": "Gráfico de llama de CPU muestreada",
-          "answer": "Perfiles"
-        },
-        {
-          "option": "Contador de peticiones",
-          "answer": "Métricas"
-        },
-        {
-          "option": "Mensaje de error de aplicación",
-          "answer": "Logs"
-        },
-        {
-          "option": "Histograma de latencia",
-          "answer": "Métricas"
-        },
-        {
-          "option": "Línea de texto con hora",
-          "answer": "Logs"
-        },
-        {
-          "option": "Serie temporal de CPU",
-          "answer": "Métricas"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3004AEAN81QK84VDMWF",
-      "type": "choice",
-      "question": "Método RED: ¿qué dimensión?",
-      "choices": [
-        "Tasa",
-        "Errores",
-        "Duración"
-      ],
-      "items": [
-        {
-          "option": "Llamadas fallidas",
-          "answer": "Errores"
-        },
-        {
-          "option": "Peticiones/s",
-          "answer": "Tasa"
-        },
-        {
-          "option": "Tareas/min",
-          "answer": "Tasa"
-        },
-        {
-          "option": "Latencia p95",
-          "answer": "Duración"
-        },
-        {
-          "option": "Tiempo de RPC",
-          "answer": "Duración"
-        },
-        {
-          "option": "Consultas/s",
-          "answer": "Tasa"
-        },
-        {
-          "option": "Excepciones/s",
-          "answer": "Errores"
-        },
-        {
-          "option": "Proporción 5xx",
-          "answer": "Errores"
-        },
-        {
-          "option": "Tiempo medio transcurrido",
-          "answer": "Duración"
-        },
-        {
-          "option": "Mensajes/s",
-          "answer": "Tasa"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3001ZASZB2611FG2GZ9",
-      "type": "choice",
-      "question": "Método USE para recursos: ¿qué señal?",
-      "choices": [
-        "Utilización",
-        "Saturación",
-        "Errores"
-      ],
-      "items": [
-        {
-          "option": "Hilos esperando al pool",
-          "answer": "Saturación"
-        },
-        {
-          "option": "CPU ocupada %",
-          "answer": "Utilización"
-        },
-        {
-          "option": "Asignaciones fallidas",
-          "answer": "Errores"
-        },
-        {
-          "option": "Longitud de cola de disco",
-          "answer": "Saturación"
-        },
-        {
-          "option": "RAM usada %",
-          "answer": "Utilización"
-        },
-        {
-          "option": "Trabajo ejecutable en espera",
-          "answer": "Saturación"
-        },
-        {
-          "option": "Ocupación del pool",
-          "answer": "Utilización"
-        },
-        {
-          "option": "Fallos de E/S de disco",
-          "answer": "Errores"
-        },
-        {
-          "option": "Enlace ocupado %",
-          "answer": "Utilización"
-        },
-        {
-          "option": "Errores CRC",
-          "answer": "Errores"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300SVRW5Z2W9Z7S0PFY",
-      "type": "choice",
-      "question": "¿Qué tipo de métrica Prometheus encaja?",
-      "choices": [
-        "Counter",
-        "Gauge",
-        "Histogram",
-        "Summary"
-      ],
-      "items": [
-        {
-          "option": "Cuantiles en cliente",
-          "answer": "Summary"
-        },
-        {
-          "option": "Reinicios totales",
-          "answer": "Counter"
-        },
-        {
-          "option": "Total histórico de peticiones",
-          "answer": "Counter"
-        },
-        {
-          "option": "p95 precalculado por cliente",
-          "answer": "Summary"
-        },
-        {
-          "option": "Buckets de tamaño de petición",
-          "answer": "Histogram"
-        },
-        {
-          "option": "Conexiones abiertas",
-          "answer": "Gauge"
-        },
-        {
-          "option": "Temperatura actual",
-          "answer": "Gauge"
-        },
-        {
-          "option": "Buckets acumulados de latencia",
-          "answer": "Histogram"
-        },
-        {
-          "option": "Memoria libre",
-          "answer": "Gauge"
-        },
-        {
-          "option": "Total de bytes enviados",
-          "answer": "Counter"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300JBS2G5JG37AN1WTA",
-      "type": "truth",
-      "question": "¿Es una función estándar de PromQL?",
-      "items": [
-        {
-          "option": "percentile",
-          "answer": false
-        },
-        {
-          "option": "increase",
-          "answer": true
-        },
-        {
-          "option": "counter_rate",
-          "answer": false
-        },
-        {
-          "option": "sum_by",
-          "answer": false
-        },
-        {
-          "option": "resets",
-          "answer": true
-        },
-        {
-          "option": "irate",
-          "answer": true
-        },
-        {
-          "option": "absent",
-          "answer": true
-        },
-        {
-          "option": "delta",
-          "answer": true
-        },
-        {
-          "option": "moving_avg",
-          "answer": false
-        },
-        {
-          "option": "rate",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300229FTF1X072WSCGV",
-      "type": "truth",
-      "question": "¿Es un operador de agregación de PromQL?",
-      "items": [
-        {
-          "option": "abs",
-          "answer": false
-        },
-        {
-          "option": "topk",
-          "answer": true
-        },
-        {
-          "option": "count",
-          "answer": true
-        },
-        {
-          "option": "sum",
-          "answer": true
-        },
-        {
-          "option": "round",
-          "answer": false
-        },
-        {
-          "option": "deriv",
-          "answer": false
-        },
-        {
-          "option": "clamp",
-          "answer": false
-        },
-        {
-          "option": "avg",
-          "answer": true
-        },
-        {
-          "option": "stddev",
-          "answer": true
-        },
-        {
-          "option": "group",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3006MZQ33E4C2Q5XRE5",
-      "type": "open",
-      "question": "PromQL: ¿qué función corresponde?",
-      "items": [
-        {
-          "option": "Contar reinicios de contador",
-          "answer": "resets"
-        },
-        {
-          "option": "Contar cambios de valor",
-          "answer": "changes"
-        },
-        {
-          "option": "Desviación típica temporal",
-          "answer": "stddev_over_time"
-        },
-        {
-          "option": "Extrapolación lineal futura",
-          "answer": "predict_linear"
-        },
-        {
-          "option": "Tasa media de contador/s",
-          "answer": "rate"
-        },
-        {
-          "option": "Crecimiento extrapolado de contador",
-          "answer": "increase"
-        },
-        {
-          "option": "Máximo temporal",
-          "answer": "max_over_time"
-        },
-        {
-          "option": "Tasa de dos últimas muestras",
-          "answer": "irate"
-        },
-        {
-          "option": "Última muestra del rango",
-          "answer": "last_over_time"
-        },
-        {
-          "option": "Estimar percentil de histograma",
-          "answer": "histogram_quantile"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300DRPVYNTQQTTDBGBS",
-      "type": "choice",
-      "question": "PromQL: ¿tipo de expresión si m es una métrica?",
-      "choices": [
-        "Escalar",
-        "Vector instantáneo",
-        "Vector de rango",
-        "Cadena"
-      ],
-      "items": [
-        {
-          "option": "\"api\"",
-          "answer": "Cadena"
-        },
-        {
-          "option": "sum(m)",
-          "answer": "Vector instantáneo"
-        },
-        {
-          "option": "m[1h:1m]",
-          "answer": "Vector de rango"
-        },
-        {
-          "option": "time()",
-          "answer": "Escalar"
-        },
-        {
-          "option": "42",
-          "answer": "Escalar"
-        },
-        {
-          "option": "m[5m]",
-          "answer": "Vector de rango"
-        },
-        {
-          "option": "scalar(m)",
-          "answer": "Escalar"
-        },
-        {
-          "option": "m",
-          "answer": "Vector instantáneo"
-        },
-        {
-          "option": "rate(m[1m])",
-          "answer": "Vector instantáneo"
-        },
-        {
-          "option": "\"ok\"",
-          "answer": "Cadena"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M30060A24PMPPCF90YW2",
-      "type": "truth",
-      "question": "PromQL: ¿coincide esta regex de cadena completa con api-42?",
-      "items": [
-        {
-          "option": "api-[0-9]",
-          "answer": false
-        },
-        {
-          "option": "42",
-          "answer": false
-        },
-        {
-          "option": "api-[a-z]+",
-          "answer": false
-        },
-        {
-          "option": "api-[0-9]+",
-          "answer": true
-        },
-        {
-          "option": "api-.*",
-          "answer": true
-        },
-        {
-          "option": "api",
-          "answer": false
-        },
-        {
-          "option": ".*42",
-          "answer": true
-        },
-        {
-          "option": "api-..",
-          "answer": true
-        },
-        {
-          "option": "api-4",
-          "answer": false
-        },
-        {
-          "option": ".*pi-4.",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3000C0EQYYWRTMZTX1F",
-      "type": "number",
-      "question": "Prometheus: scrape cada N s. ¿Muestras/hora por serie?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "60",
-          "answer": 60
-        },
-        {
-          "option": "45",
-          "answer": 80
-        },
-        {
-          "option": "5",
-          "answer": 720
-        },
-        {
-          "option": "30",
-          "answer": 120
-        },
-        {
-          "option": "10",
-          "answer": 360
-        },
-        {
-          "option": "20",
-          "answer": 180
-        },
-        {
-          "option": "2",
-          "answer": 1800
-        },
-        {
-          "option": "1",
-          "answer": 3600
-        },
-        {
-          "option": "120",
-          "answer": 30
-        },
-        {
-          "option": "15",
-          "answer": 240
-        }
-      ]
-    },
-    {
-      "id": "01MA88M300D4N8076P0PREQ59A",
-      "type": "number",
-      "question": "Histograma: N buckets finitos, +∞, suma y total. ¿Series?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "16",
-          "answer": 19
-        },
-        {
-          "option": "10",
-          "answer": 13
-        },
-        {
-          "option": "8",
-          "answer": 11
-        },
-        {
-          "option": "1",
-          "answer": 4
-        },
-        {
-          "option": "3",
-          "answer": 6
-        },
-        {
-          "option": "4",
-          "answer": 7
-        },
-        {
-          "option": "5",
-          "answer": 8
-        },
-        {
-          "option": "2",
-          "answer": 5
-        },
-        {
-          "option": "20",
-          "answer": 23
-        },
-        {
-          "option": "12",
-          "answer": 15
-        }
-      ]
-    },
-    {
-      "id": "01MA88M30092A4D4JWT598AGG5",
-      "type": "number",
-      "question": "3 regiones × 4 métodos × N códigos. ¿Series totales?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "20",
-          "answer": 240
-        },
-        {
-          "option": "4",
-          "answer": 48
-        },
-        {
-          "option": "15",
-          "answer": 180
-        },
-        {
-          "option": "2",
-          "answer": 24
-        },
-        {
-          "option": "1",
-          "answer": 12
-        },
-        {
-          "option": "6",
-          "answer": 72
-        },
-        {
-          "option": "8",
-          "answer": 96
-        },
-        {
-          "option": "3",
-          "answer": 36
-        },
-        {
-          "option": "5",
-          "answer": 60
-        },
-        {
-          "option": "10",
-          "answer": 120
-        }
-      ]
-    },
-    {
-      "id": "01MA88M3006J6RFTHD0D3J0WW6",
-      "type": "truth",
-      "question": "¿Puede crecer esta etiqueta por cada usuario o petición?",
-      "items": [
-        {
-          "option": "Clase de estado HTTP",
-          "answer": false
-        },
-        {
-          "option": "Día semanal",
-          "answer": false
-        },
-        {
-          "option": "Código HTTP",
-          "answer": false
-        },
-        {
-          "option": "Éxito booleano",
-          "answer": false
-        },
-        {
-          "option": "ID de petición",
-          "answer": true
-        },
-        {
-          "option": "ID de sesión",
-          "answer": true
-        },
-        {
-          "option": "Trace ID",
-          "answer": true
-        },
-        {
-          "option": "URL completa con consulta",
-          "answer": true
-        },
-        {
-          "option": "Trimestre del año",
-          "answer": false
-        },
-        {
-          "option": "Correo de usuario",
+          "option": "Comprar una entrada de prueba en la web",
           "answer": true
         }
       ]
     },
     {
       "id": "01MA88M300N397F81SD3A7AA8B",
-      "type": "choice",
-      "question": "¿Qué componente de la pila Grafana almacena o explora esto?",
-      "choices": [
-        "Loki",
-        "Tempo",
-        "Mimir",
-        "Pyroscope",
-        "Grafana"
-      ],
+      "type": "open",
+      "question": "¿Qué producto o proyecto de Grafana es? Omite «Grafana» del nombre.",
       "items": [
         {
-          "option": "Métricas Prometheus a largo plazo",
-          "answer": "Mimir"
-        },
-        {
-          "option": "Trazas distribuidas",
+          "option": "Sistema de trazas con nombre de ritmo musical",
           "answer": "Tempo"
         },
         {
-          "option": "Datos LogQL",
-          "answer": "Loki"
+          "option": "SDK web para observar sesiones de usuarios reales",
+          "answer": "Faro"
         },
         {
-          "option": "Bloques de métricas multiusuario",
+          "option": "Herramienta de carga con guiones en JavaScript",
+          "answer": "k6"
+        },
+        {
+          "option": "Almacén escalable de métricas compatible con Prometheus",
           "answer": "Mimir"
         },
         {
-          "option": "Muestras pprof",
+          "option": "Sistema de perfiles continuos de rendimiento",
           "answer": "Pyroscope"
         },
         {
-          "option": "Datos TraceQL",
-          "answer": "Tempo"
+          "option": "Instrumentación automática de aplicaciones con eBPF",
+          "answer": "Beyla"
         },
         {
-          "option": "Flujos de logs",
+          "option": "Almacén de logs que indexa etiquetas y no líneas",
           "answer": "Loki"
         },
         {
-          "option": "Interfaz de paneles",
-          "answer": "Grafana"
+          "option": "Biblioteca para crear aplicaciones con paneles",
+          "answer": "Scenes"
         },
         {
-          "option": "Interfaz Explore",
-          "answer": "Grafana"
+          "option": "Distribución del Collector de OpenTelemetry",
+          "answer": "Alloy"
         },
         {
-          "option": "Perfiles continuos",
-          "answer": "Pyroscope"
+          "option": "Espacio para hacer consultas fuera de los paneles",
+          "answer": "Explore"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZV5GP8R2RV74N9J86M",
+      "type": "order",
+      "question": "Ordena las metas de disponibilidad por tiempo de caída semanal permitido (1 = más tiempo).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "98 %",
+          "answer": 3
+        },
+        {
+          "option": "99,99 %",
+          "answer": 8
+        },
+        {
+          "option": "95 %",
+          "answer": 2
+        },
+        {
+          "option": "99 %",
+          "answer": 4
+        },
+        {
+          "option": "90 %",
+          "answer": 1
+        },
+        {
+          "option": "99,9 %",
+          "answer": 6
+        },
+        {
+          "option": "99,995 %",
+          "answer": 9
+        },
+        {
+          "option": "99,95 %",
+          "answer": 7
+        },
+        {
+          "option": "99,5 %",
+          "answer": 5
+        },
+        {
+          "option": "99,999 %",
+          "answer": 10
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVTBQ6D9AZ94VQF9YK",
+      "type": "open",
+      "question": "¿Qué técnica u operación de despliegue es?",
+      "items": [
+        {
+          "option": "Duplicar peticiones y descartar las nuevas respuestas",
+          "answer": "Duplicación de tráfico"
+        },
+        {
+          "option": "Sustituir las instancias antiguas por tandas",
+          "answer": "Actualización gradual"
+        },
+        {
+          "option": "Parar las instancias antiguas antes de crear otras",
+          "answer": "Recreación"
+        },
+        {
+          "option": "Volver a la última versión estable",
+          "answer": "Reversión"
+        },
+        {
+          "option": "Alternar entre dos entornos de producción completos",
+          "answer": "Despliegue azul-verde"
+        },
+        {
+          "option": "Probar la versión con una fracción del tráfico real",
+          "answer": "Despliegue canario"
+        },
+        {
+          "option": "Publicar una corrección en vez de volver atrás",
+          "answer": "Corrección hacia delante"
+        },
+        {
+          "option": "Dividir usuarios al azar para comparar conversiones",
+          "answer": "Prueba A/B"
+        },
+        {
+          "option": "Prohibir despliegues durante la temporada alta",
+          "answer": "Congelación de despliegues"
+        },
+        {
+          "option": "Activar una función sin volver a desplegar",
+          "answer": "Indicador de funcionalidad"
         }
       ]
     },
     {
       "id": "01MA88M300D7YJAG7ZNP6FS5QN",
       "type": "truth",
-      "question": "¿Es un SpanKind estándar de OpenTelemetry?",
+      "question": "¿Es un valor de la enumeración SpanKind de OpenTelemetry?",
       "items": [
         {
-          "option": "PROXY",
-          "answer": false
-        },
-        {
-          "option": "PUBLISHER",
-          "answer": false
-        },
-        {
-          "option": "WORKER",
-          "answer": false
-        },
-        {
-          "option": "BROKER",
-          "answer": false
-        },
-        {
           "option": "PRODUCER",
-          "answer": true
-        },
-        {
-          "option": "SERVER",
           "answer": true
         },
         {
@@ -1719,224 +355,1518 @@
           "answer": true
         },
         {
+          "option": "CLIENT",
+          "answer": true
+        },
+        {
+          "option": "PUBLISHER",
+          "answer": false
+        },
+        {
+          "option": "SUBSCRIBER",
+          "answer": false
+        },
+        {
+          "option": "WORKER",
+          "answer": false
+        },
+        {
+          "option": "SERVER",
+          "answer": true
+        },
+        {
+          "option": "EXTERNAL",
+          "answer": false
+        },
+        {
           "option": "CONSUMER",
           "answer": true
         },
         {
-          "option": "DATABASE",
+          "option": "BROKER",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9F6T53RJET5JYHDBHR",
+      "type": "open",
+      "question": "¿Qué empresa publicó el informe de la caída? Usa el nombre que tenía entonces.",
+      "items": [
+        {
+          "option": "Jun 2021: un cambio de cliente tumba el 85 % de la CDN",
+          "answer": "Fastly"
+        },
+        {
+          "option": "Jul 2024: el archivo de canal 291 bloquea Windows",
+          "answer": "CrowdStrike"
+        },
+        {
+          "option": "Ene 2017: se borran 300 GB de la base principal",
+          "answer": "GitLab"
+        },
+        {
+          "option": "Jul 2019: una regex del cortafuegos agota la CPU global",
+          "answer": "Cloudflare"
+        },
+        {
+          "option": "4 oct 2021: una orden en la red desconecta WhatsApp",
+          "answer": "Facebook"
+        },
+        {
+          "option": "Ene 2021: una pasarela saturada deja sin chat al equipo",
+          "answer": "Slack"
+        },
+        {
+          "option": "Oct 2018: 43 s sin conexión, 24 h de líos con MySQL",
+          "answer": "GitHub"
+        },
+        {
+          "option": "28 oct 2021: Consul paraliza una plataforma de juegos",
+          "answer": "Roblox"
+        },
+        {
+          "option": "Feb 2017: una orden de facturación tumba servidores S3",
+          "answer": "AWS"
+        },
+        {
+          "option": "Abr 2022: se borran sitios de clientes de Jira",
+          "answer": "Atlassian"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZV9JZ0NXHFW7RWTQVT",
+      "type": "choice",
+      "question": "¿Qué objetivo de recuperación fija este límite: RTO o RPO?",
+      "choices": [
+        "RTO",
+        "RPO"
+      ],
+      "items": [
+        {
+          "option": "Recuperar pedidos hasta 5 min antes de la caída",
+          "answer": "RPO"
+        },
+        {
+          "option": "Perder como mucho la última hora de cambios",
+          "answer": "RPO"
+        },
+        {
+          "option": "Reanudar los envíos en un turno",
+          "answer": "RTO"
+        },
+        {
+          "option": "Recuperar la búsqueda en diez minutos tras el fallo",
+          "answer": "RTO"
+        },
+        {
+          "option": "Reactivar el servicio de asistencia en 2 horas",
+          "answer": "RTO"
+        },
+        {
+          "option": "Perder a lo sumo un día de cambios de inventario",
+          "answer": "RPO"
+        },
+        {
+          "option": "Volver a admitir accesos en 90 segundos",
+          "answer": "RTO"
+        },
+        {
+          "option": "No perder transferencias confirmadas",
+          "answer": "RPO"
+        },
+        {
+          "option": "Perder como máximo 30 segundos de audio grabado",
+          "answer": "RPO"
+        },
+        {
+          "option": "Volver a cobrar en 15 minutos",
+          "answer": "RTO"
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9ETT97EQYV1GPQKCDQ",
+      "type": "open",
+      "question": "En un simulacro de resiliencia, ¿qué estamos simulando?",
+      "items": [
+        {
+          "option": "Ocupar el último byte libre de un volumen",
+          "answer": "Disco lleno"
+        },
+        {
+          "option": "Enviar dos veces el mismo evento a un consumidor",
+          "answer": "Entrega duplicada"
+        },
+        {
+          "option": "Presentar un certificado fuera de plazo",
+          "answer": "Caducidad del certificado"
+        },
+        {
+          "option": "Variar el retardo de un paquete a otro",
+          "answer": "Variación del retardo"
+        },
+        {
+          "option": "Adelantar cinco minutos el reloj de un equipo",
+          "answer": "Desfase de reloj"
+        },
+        {
+          "option": "Descartar al azar un décimo de los paquetes en vuelo",
+          "answer": "Pérdida de paquetes"
+        },
+        {
+          "option": "Añadir 800 ms a cada respuesta",
+          "answer": "Latencia"
+        },
+        {
+          "option": "Invertir bits al azar en registros guardados",
+          "answer": "Corrupción de datos"
+        },
+        {
+          "option": "Reservar memoria hasta agotar la RAM",
+          "answer": "Agotamiento de memoria"
+        },
+        {
+          "option": "Cortar la comunicación entre dos mitades de la red",
+          "answer": "Partición de red"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M3006J6RFTHD0D3J0WW6",
+      "type": "truth",
+      "question": "¿Puede esta etiqueta seguir sumando valores distintos al llegar nuevos clientes y peticiones?",
+      "items": [
+        {
+          "option": "Identificador de sesión",
+          "answer": true
+        },
+        {
+          "option": "Clase de estado HTTP (de 1xx a 5xx)",
           "answer": false
         },
         {
-          "option": "CLIENT",
+          "option": "Día de la semana de la compra",
+          "answer": false
+        },
+        {
+          "option": "URL completa con código único de compra",
+          "answer": true
+        },
+        {
+          "option": "ID único del carrito",
+          "answer": true
+        },
+        {
+          "option": "Plantilla de ruta de una lista fija de 12",
+          "answer": false
+        },
+        {
+          "option": "UUID de correlación de la petición",
+          "answer": true
+        },
+        {
+          "option": "Resultado del pago: aceptado o rechazado",
+          "answer": false
+        },
+        {
+          "option": "Número de cuenta del cliente",
+          "answer": true
+        },
+        {
+          "option": "Texto libre de búsqueda de los usuarios",
           "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M300Y0Z8DM947XJ5S9AG",
+      "id": "01MADVJB9E9ECDPEAT1V8YTNPY",
+      "type": "open",
+      "question": "¿Qué apartado del informe de un incidente corresponde a esta anotación?",
+      "items": [
+        {
+          "option": "Medida provisional: suspender la facturación",
+          "answer": "Mitigación"
+        },
+        {
+          "option": "Defecto de fondo: cobro no idempotente",
+          "answer": "Causa raíz"
+        },
+        {
+          "option": "Nombre breve: «Facturas perdidas el viernes»",
+          "answer": "Título"
+        },
+        {
+          "option": "Primer aviso por una llamada a soporte",
+          "answer": "Detección"
+        },
+        {
+          "option": "Se cobró dos veces a 12 000 clientes",
+          "answer": "Impacto"
+        },
+        {
+          "option": "Tarea pendiente: probar cobros duplicados antes de mayo",
+          "answer": "Acciones pendientes"
+        },
+        {
+          "option": "Por casualidad, la cola acababa de vaciarse",
+          "answer": "En qué tuvimos suerte"
+        },
+        {
+          "option": "09:01 despliegue → 09:04 alarma → 09:12 recuperación",
+          "answer": "Cronología"
+        },
+        {
+          "option": "Hecho que inició el fallo: un segundo intercalar",
+          "answer": "Desencadenante"
+        },
+        {
+          "option": "Acierto: soporte avisó en menos de un minuto",
+          "answer": "Qué salió bien"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVEAMWNY61BTAFJHJW",
+      "type": "number",
+      "question": "Meta: 99,9 % de éxito. ¿A qué ritmo (×) se gasta el presupuesto con estos fallos por 10 000 accesos?",
+      "items": [
+        {
+          "option": "500 fallos",
+          "answer": 50
+        },
+        {
+          "option": "30 fallos",
+          "answer": 3
+        },
+        {
+          "option": "1000 fallos",
+          "answer": 100
+        },
+        {
+          "option": "20 fallos",
+          "answer": 2
+        },
+        {
+          "option": "50 fallos",
+          "answer": 5
+        },
+        {
+          "option": "80 fallos",
+          "answer": 8
+        },
+        {
+          "option": "100 fallos",
+          "answer": 10
+        },
+        {
+          "option": "200 fallos",
+          "answer": 20
+        },
+        {
+          "option": "0 fallos",
+          "answer": 0
+        },
+        {
+          "option": "10 fallos",
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9EPTHV8ASRGWYW869S",
+      "type": "truth",
+      "question": "¿Es el nombre en inglés de una visualización integrada en Grafana?",
+      "items": [
+        {
+          "option": "Canvas",
+          "answer": true
+        },
+        {
+          "option": "Geomap",
+          "answer": true
+        },
+        {
+          "option": "Sankey diagram",
+          "answer": false
+        },
+        {
+          "option": "Candlestick",
+          "answer": true
+        },
+        {
+          "option": "Pie chart",
+          "answer": true
+        },
+        {
+          "option": "Waterfall chart",
+          "answer": false
+        },
+        {
+          "option": "Bar gauge",
+          "answer": true
+        },
+        {
+          "option": "Status history",
+          "answer": true
+        },
+        {
+          "option": "State timeline",
+          "answer": true
+        },
+        {
+          "option": "Radar chart",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVN4HTFB2DQWAM6EK3",
+      "type": "open",
+      "question": "¿Qué mecanismo de protección actúa así bajo presión?",
+      "items": [
+        {
+          "option": "Pide al productor que reduzca el ritmo",
+          "answer": "Contrapresión"
+        },
+        {
+          "option": "Ofrece una página básica sin recomendaciones",
+          "answer": "Degradación controlada"
+        },
+        {
+          "option": "Reserva un grupo de procesos para cada dependencia",
+          "answer": "Aislamiento por compartimentos"
+        },
+        {
+          "option": "Impone diez llamadas por segundo a cada cliente",
+          "answer": "Limitación de tasa"
+        },
+        {
+          "option": "Duplica una llamada lenta y usa la primera respuesta",
+          "answer": "Solicitud especulativa"
+        },
+        {
+          "option": "Se abre tras varios fallos y luego prueba de nuevo",
+          "answer": "Disyuntor"
+        },
+        {
+          "option": "Duplica la espera tras cada intento fallido",
+          "answer": "Espera exponencial"
+        },
+        {
+          "option": "Descarta tareas secundarias ante una sobrecarga",
+          "answer": "Descarte de carga"
+        },
+        {
+          "option": "Introduce azar en las pausas entre reintentos",
+          "answer": "Jitter"
+        },
+        {
+          "option": "Abandona la llamada tras una espera máxima",
+          "answer": "Tiempo de espera máximo"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300DRPVYNTQQTTDBGBS",
       "type": "choice",
-      "question": "OpenTelemetry Collector: ¿qué rol cumple el componente?",
+      "question": "¿Qué tipo devuelve esta expresión de PromQL en una consulta instantánea?",
       "choices": [
-        "Receptor",
-        "Procesador",
-        "Exportador",
-        "Extensión"
+        "Vector instantáneo",
+        "Vector de rango",
+        "Escalar"
       ],
       "items": [
         {
-          "option": "prometheusremotewrite exporter",
-          "answer": "Exportador"
+          "option": "up{job=\"shop\"}",
+          "answer": "Vector instantáneo"
         },
         {
-          "option": "debug exporter",
-          "answer": "Exportador"
+          "option": "(up == 1)[30m:]",
+          "answer": "Vector de rango"
         },
         {
-          "option": "tail_sampling",
-          "answer": "Procesador"
+          "option": "avg_over_time(up[2h])",
+          "answer": "Vector instantáneo"
         },
         {
-          "option": "filelog",
-          "answer": "Receptor"
+          "option": "scalar(count(up))",
+          "answer": "Escalar"
         },
         {
-          "option": "hostmetrics",
-          "answer": "Receptor"
+          "option": "time()",
+          "answer": "Escalar"
         },
         {
-          "option": "zpages",
-          "answer": "Extensión"
+          "option": "up[5m]",
+          "answer": "Vector de rango"
         },
         {
-          "option": "health_check",
-          "answer": "Extensión"
+          "option": "1 / 60",
+          "answer": "Escalar"
         },
         {
-          "option": "kubeletstats",
-          "answer": "Receptor"
+          "option": "sum(up)",
+          "answer": "Vector instantáneo"
         },
         {
-          "option": "batch",
-          "answer": "Procesador"
+          "option": "rate(calls_total[1m])[1h:5m]",
+          "answer": "Vector de rango"
         },
         {
-          "option": "memory_limiter",
-          "answer": "Procesador"
+          "option": "vector(7)",
+          "answer": "Vector instantáneo"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300DWS56CH2S0FTPGV7",
+      "type": "open",
+      "question": "¿Qué ves en la consola de observabilidad?",
+      "items": [
+        {
+          "option": "Una operación con inicio y fin dentro de una traza",
+          "answer": "Span"
+        },
+        {
+          "option": "Marca que enlaza una muestra de métrica con una traza",
+          "answer": "Ejemplar"
+        },
+        {
+          "option": "Cuadrícula de frecuencias de latencia por periodo",
+          "answer": "Mapa de calor"
+        },
+        {
+          "option": "Pilas cuya anchura indica las muestras de CPU",
+          "answer": "Gráfico de llamas"
+        },
+        {
+          "option": "Cascada de tramos de una sola compra",
+          "answer": "Traza distribuida"
+        },
+        {
+          "option": "Servicios como nodos y llamadas como flechas",
+          "answer": "Grafo de servicios"
+        },
+        {
+          "option": "Marca vertical de un despliegue en una gráfica",
+          "answer": "Anotación"
+        },
+        {
+          "option": "Pila de funciones en el punto del fallo",
+          "answer": "Traza de pila"
+        },
+        {
+          "option": "Una línea con fecha y hora emitida por la aplicación",
+          "answer": "Entrada de registro"
+        },
+        {
+          "option": "Valores sucesivos de una métrica con etiquetas fijas",
+          "answer": "Serie temporal"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVA4F6MJBF0SE7ZYCH",
+      "type": "truth",
+      "question": "¿Cita el libro de SRE de Google este rasgo del trabajo rutinario o «toil»?",
+      "items": [
+        {
+          "option": "Se podría encargar a una máquina",
+          "answer": true
+        },
+        {
+          "option": "Crece de forma lineal con el tamaño del servicio",
+          "answer": true
+        },
+        {
+          "option": "Requiere intervención manual",
+          "answer": true
+        },
+        {
+          "option": "No aporta mejoras duraderas",
+          "answer": true
+        },
+        {
+          "option": "Repite la misma tarea",
+          "answer": true
+        },
+        {
+          "option": "Responde a necesidades inmediatas y no a un plan",
+          "answer": true
+        },
+        {
+          "option": "Mejora el servicio de forma permanente",
+          "answer": false
+        },
+        {
+          "option": "Exige un criterio nuevo cada vez",
+          "answer": false
+        },
+        {
+          "option": "Cuesta menos en total al crecer el servicio",
+          "answer": false
+        },
+        {
+          "option": "Requiere un turno de noche",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M3006MZQ33E4C2Q5XRE5",
+      "type": "open",
+      "question": "¿Qué función de PromQL completa la expresión?",
+      "items": [
+        {
+          "option": "Valor absoluto: ___(offset_seconds)",
+          "answer": "abs"
+        },
+        {
+          "option": "Tasa de las dos últimas muestras: ___(hits_total[5m])",
+          "answer": "irate"
+        },
+        {
+          "option": "Redondear hacia arriba: ___(queue_depth)",
+          "answer": "ceil"
+        },
+        {
+          "option": "Cambios de valor: ___(up[1d])",
+          "answer": "changes"
+        },
+        {
+          "option": "Incremento del contador: ___(hits_total[1d])",
+          "answer": "increase"
+        },
+        {
+          "option": "Pendiente de regresión lineal: ___(temp[1h])",
+          "answer": "deriv"
+        },
+        {
+          "option": "Detectar si no hay series: ___(up{job=\"api\"})",
+          "answer": "absent"
+        },
+        {
+          "option": "Reinicios del contador: ___(hits_total[1h])",
+          "answer": "resets"
+        },
+        {
+          "option": "Media por segundo: ___(hits_total[5m])",
+          "answer": "rate"
+        },
+        {
+          "option": "Hora UTC: ___(vector(time()))",
+          "answer": "hour"
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9ET1FX86CY5700G2Y3",
+      "type": "order",
+      "question": "Ordena los niveles de registro de OpenTelemetry por gravedad (1 = el más grave).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "WARN2",
+          "answer": 5
+        },
+        {
+          "option": "ERROR3",
+          "answer": 3
+        },
+        {
+          "option": "ERROR",
+          "answer": 4
+        },
+        {
+          "option": "INFO4",
+          "answer": 6
+        },
+        {
+          "option": "TRACE",
+          "answer": 10
+        },
+        {
+          "option": "INFO",
+          "answer": 7
+        },
+        {
+          "option": "FATAL",
+          "answer": 2
+        },
+        {
+          "option": "DEBUG3",
+          "answer": 8
+        },
+        {
+          "option": "DEBUG",
+          "answer": 9
+        },
+        {
+          "option": "FATAL4",
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9EKQEV1CF6QB9H5Y0D",
+      "type": "open",
+      "question": "¿Qué fallo o problema de rendimiento sugieren estos síntomas?",
+      "items": [
+        {
+          "option": "Los reintentos se disparan y superan las llamadas",
+          "answer": "Tormenta de reintentos"
+        },
+        {
+          "option": "Las tareas prioritarias nunca dejan pasar al resto",
+          "answer": "Inanición"
+        },
+        {
+          "option": "Cada nodo que cae sobrecarga al siguiente",
+          "answer": "Fallo en cascada"
+        },
+        {
+          "option": "Dos tareas retienen el bloqueo que necesita la otra",
+          "answer": "Interbloqueo"
+        },
+        {
+          "option": "Todos se reconectan a la vez al volver el servicio",
+          "answer": "Efecto estampida"
+        },
+        {
+          "option": "Un proceso se cae cada vez que se reinicia",
+          "answer": "Bucle de fallos"
+        },
+        {
+          "option": "Un cliente ralentiza a los demás en el mismo equipo",
+          "answer": "Vecino ruidoso"
+        },
+        {
+          "option": "Una petición lenta frena a todas las que la siguen",
+          "answer": "Bloqueo en cabeza de cola"
+        },
+        {
+          "option": "Objetos en desuso siguen vivos y la memoria crece",
+          "answer": "Fuga de memoria"
+        },
+        {
+          "option": "Dos líderes aislados aceptan escrituras a la vez",
+          "answer": "Cerebro dividido"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300JBS2G5JG37AN1WTA",
+      "type": "truth",
+      "question": "¿Es una función integrada de PromQL, sin contar los operadores de agregación?",
+      "items": [
+        {
+          "option": "avg_over_time",
+          "answer": true
+        },
+        {
+          "option": "bottomk",
+          "answer": false
+        },
+        {
+          "option": "timestamp",
+          "answer": true
+        },
+        {
+          "option": "date_trunc",
+          "answer": false
+        },
+        {
+          "option": "clamp_min",
+          "answer": true
+        },
+        {
+          "option": "histogram_quantile",
+          "answer": true
+        },
+        {
+          "option": "count_values",
+          "answer": false
+        },
+        {
+          "option": "day_of_week",
+          "answer": true
+        },
+        {
+          "option": "moving_avg",
+          "answer": false
+        },
+        {
+          "option": "label_replace",
+          "answer": true
         }
       ]
     },
     {
       "id": "01MA88M300G4K02F0Z5GH3FF95",
+      "type": "open",
+      "question": "Dentro de una traza de OpenTelemetry, ¿cómo se llama este elemento?",
+      "items": [
+        {
+          "option": "ID que apunta a la operación justo superior",
+          "answer": "Parent span ID"
+        },
+        {
+          "option": "Suceso con marca de tiempo dentro de un span",
+          "answer": "Evento"
+        },
+        {
+          "option": "Identificador de 16 bytes común a todos los spans",
+          "answer": "Trace ID"
+        },
+        {
+          "option": "Campo cuyo código puede ser Unset, Ok o Error",
+          "answer": "Estado"
+        },
+        {
+          "option": "Span sin padre",
+          "answer": "Span raíz"
+        },
+        {
+          "option": "Identificador de 8 bytes de esta operación",
+          "answer": "Span ID"
+        },
+        {
+          "option": "Título breve de la operación, como «GET /cart»",
+          "answer": "Nombre del span"
+        },
+        {
+          "option": "Referencia a un span de otra traza",
+          "answer": "Enlace"
+        },
+        {
+          "option": "Dato clave-valor como http.route",
+          "answer": "Atributo"
+        },
+        {
+          "option": "Tiempo entre el inicio y el fin del span",
+          "answer": "Duración"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVWEA3E5HJ1E0SRG9G",
       "type": "choice",
-      "question": "¿Qué parte de una traza se describe?",
+      "question": "¿A quién le toca en el modelo de respuesta a incidentes de Google con tres funciones?",
       "choices": [
-        "Trace ID",
-        "Span ID",
-        "Parent span ID",
-        "Baggage",
-        "Evento de span"
+        "Mando del incidente",
+        "Responsable de operaciones",
+        "Responsable de comunicación"
       ],
       "items": [
         {
-          "option": "Ausente en span raíz",
-          "answer": "Parent span ID"
+          "option": "Designar a los otros dos responsables",
+          "answer": "Mando del incidente"
         },
         {
-          "option": "Excepción registrada en un instante",
-          "answer": "Evento de span"
+          "option": "Coordinar toda la respuesta",
+          "answer": "Mando del incidente"
         },
         {
-          "option": "Anotación con marca temporal",
-          "answer": "Evento de span"
+          "option": "Revertir una versión defectuosa",
+          "answer": "Responsable de operaciones"
         },
         {
-          "option": "Único en la traza para esta operación",
-          "answer": "Span ID"
+          "option": "Desviar tráfico de los equipos que fallan",
+          "answer": "Responsable de operaciones"
         },
         {
-          "option": "Contexto clave-valor propagado",
-          "answer": "Baggage"
+          "option": "Responder a las preguntas de la dirección",
+          "answer": "Responsable de comunicación"
         },
         {
-          "option": "Identificador compartido de 16 bytes",
-          "answer": "Trace ID"
+          "option": "Dirigir la investigación técnica",
+          "answer": "Responsable de operaciones"
         },
         {
-          "option": "Cabecera baggage de W3C",
-          "answer": "Baggage"
+          "option": "Publicar el aviso para clientes",
+          "answer": "Responsable de comunicación"
         },
         {
-          "option": "Apunta al span llamante",
-          "answer": "Parent span ID"
+          "option": "Enviar informes periódicos de progreso",
+          "answer": "Responsable de comunicación"
         },
         {
-          "option": "Agrupa spans entre servicios",
-          "answer": "Trace ID"
+          "option": "Ceder el mando general al siguiente turno",
+          "answer": "Mando del incidente"
         },
         {
-          "option": "ID propio de operación de 8 bytes",
-          "answer": "Span ID"
+          "option": "Aplicar el parche de emergencia",
+          "answer": "Responsable de operaciones"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300SVRW5Z2W9Z7S0PFY",
+      "type": "open",
+      "question": "Métricas de Prometheus: completa con el término inglés o el símbolo que falta.",
+      "items": [
+        {
+          "option": "Separador del par de etiqueta job___\"shop\"",
+          "answer": "="
+        },
+        {
+          "option": "Sufijo habitual para bytes: memory___",
+          "answer": "_bytes"
+        },
+        {
+          "option": "Sufijo de contador en requests___",
+          "answer": "_total"
+        },
+        {
+          "option": "Un ___ clásico tiene intervalos acumulativos",
+          "answer": "histogram"
+        },
+        {
+          "option": "Etiqueta para el percentil 95: ___=\"0.95\"",
+          "answer": "quantile"
+        },
+        {
+          "option": "Un ___ puede publicar cuantiles del cliente",
+          "answer": "summary"
+        },
+        {
+          "option": "Línea de documentación: # ___",
+          "answer": "HELP"
+        },
+        {
+          "option": "Comentario que indica el tipo de métrica: # ___",
+          "answer": "TYPE"
+        },
+        {
+          "option": "Un ___ solo aumenta entre reinicios",
+          "answer": "counter"
+        },
+        {
+          "option": "Un ___ sube y baja, como la temperatura ambiente",
+          "answer": "gauge"
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9EAJKPBPRWXAB9XNVG",
+      "type": "truth",
+      "question": "¿Es cierto lo que se afirma sobre los reintentos durante una caída?",
+      "items": [
+        {
+          "option": "Las pausas fijas iguales pueden sincronizar clientes",
+          "answer": true
+        },
+        {
+          "option": "Espaciar los intentos basta para no cobrar de más",
+          "answer": false
+        },
+        {
+          "option": "Un fallo pasajero puede cesar al siguiente intento",
+          "answer": true
+        },
+        {
+          "option": "Reintentar en varias capas puede multiplicar la carga",
+          "answer": true
+        },
+        {
+          "option": "Reintentar puede prolongar la sobrecarga",
+          "answer": true
+        },
+        {
+          "option": "Una operación idempotente siempre tiene éxito",
+          "answer": false
+        },
+        {
+          "option": "Tres reintentos permiten tres intentos en total",
+          "answer": false
+        },
+        {
+          "option": "Las esperas aleatorias pueden suavizar un pico",
+          "answer": true
+        },
+        {
+          "option": "Un presupuesto de reintentos limita el tráfico extra",
+          "answer": true
+        },
+        {
+          "option": "Si vence el plazo, la escritura no se produjo",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9ER0DJQWBZWX5A25EF",
+      "type": "open",
+      "question": "¿Con qué clave de prometheus.yml configurarías esto?",
+      "items": [
+        {
+          "option": "Ruta HTTP que se consulta en lugar de /metrics",
+          "answer": "metrics_path"
+        },
+        {
+          "option": "Nombre de una tarea de recogida de métricas",
+          "answer": "job_name"
+        },
+        {
+          "option": "Tiempo por defecto entre dos recogidas de métricas",
+          "answer": "scrape_interval"
+        },
+        {
+          "option": "Lista de tareas de recogida de métricas",
+          "answer": "scrape_configs"
+        },
+        {
+          "option": "Patrones de archivo para cargar reglas",
+          "answer": "rule_files"
+        },
+        {
+          "option": "Lista de destinos remotos de escritura",
+          "answer": "remote_write"
+        },
+        {
+          "option": "Protocolo que se usará, por ejemplo https",
+          "answer": "scheme"
+        },
+        {
+          "option": "Grupos de destinos definidos en la propia tarea",
+          "answer": "static_configs"
+        },
+        {
+          "option": "Tiempo límite para recoger métricas",
+          "answer": "scrape_timeout"
+        },
+        {
+          "option": "Frecuencia predeterminada de evaluación de reglas",
+          "answer": "evaluation_interval"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVARGV9H4JF15E02V8",
+      "type": "order",
+      "question": "Ordena las interrupciones del servicio por duración (1 = la más breve).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "1200 s",
+          "answer": 9
+        },
+        {
+          "option": "¼ h",
+          "answer": 8
+        },
+        {
+          "option": "250 ms",
+          "answer": 1
+        },
+        {
+          "option": "¼ min",
+          "answer": 3
+        },
+        {
+          "option": "180 s",
+          "answer": 6
+        },
+        {
+          "option": "0,1 h",
+          "answer": 7
+        },
+        {
+          "option": "1 min 30 s",
+          "answer": 5
+        },
+        {
+          "option": "2 s",
+          "answer": 2
+        },
+        {
+          "option": "45 s",
+          "answer": 4
+        },
+        {
+          "option": "60 min",
+          "answer": 10
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300Y0Z8DM947XJ5S9AG",
+      "type": "open",
+      "question": "OpenTelemetry Collector Contrib v0.120.0: completa el ID del componente ___/prod.",
+      "items": [
+        {
+          "option": "Exportador de salida local para depuración",
+          "answer": "debug"
+        },
+        {
+          "option": "Receptor que usa scrape_configs y job_name",
+          "answer": "prometheus"
+        },
+        {
+          "option": "Exportador para la escritura remota de Prometheus",
+          "answer": "prometheusremotewrite"
+        },
+        {
+          "option": "Procesador que limita el uso de memoria",
+          "answer": "memory_limiter"
+        },
+        {
+          "option": "Receptor del protocolo de OpenTelemetry",
+          "answer": "otlp"
+        },
+        {
+          "option": "Extensión que expone el estado de salud",
+          "answer": "health_check"
+        },
+        {
+          "option": "Procesador que edita atributos de los recursos",
+          "answer": "resource"
+        },
+        {
+          "option": "Procesador que agrupa registros antes de enviarlos",
+          "answer": "batch"
+        },
+        {
+          "option": "Receptor que sigue archivos de registro locales",
+          "answer": "filelog"
+        },
+        {
+          "option": "Procesador que muestrea al final de la traza",
+          "answer": "tail_sampling"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVM8TWX633GMGF7VD5",
+      "type": "truth",
+      "question": "¿Se fija aquí una meta de nivel de servicio?",
+      "items": [
+        {
+          "option": "Entregar el 99 % de los SMS del día en un minuto",
+          "answer": true
+        },
+        {
+          "option": "Reembolsar 10 € por incumplimiento",
+          "answer": false
+        },
+        {
+          "option": "La semana pasada falló el 2 % de los pagos",
+          "answer": false
+        },
+        {
+          "option": "Limitar los fallos de reproducción al 0,1 % semanal",
+          "answer": true
+        },
+        {
+          "option": "Resolver el 95 % de búsquedas diarias en menos de 1 s",
+          "answer": true
+        },
+        {
+          "option": "La disponibilidad de ayer superó el 99,99 %",
+          "answer": false
+        },
+        {
+          "option": "Abonar un día de cuota por caída",
+          "answer": false
+        },
+        {
+          "option": "El p99 de este mes fue de 600 ms",
+          "answer": false
+        },
+        {
+          "option": "Perder como máximo una subida por millón",
+          "answer": true
+        },
+        {
+          "option": "Mantener al menos un 99,9 % de actividad mensual",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9FJRDQZ9534227CNWA",
+      "type": "open",
+      "question": "Estás leyendo un informe de latencia. ¿Qué estadístico o percentil se describe?",
+      "items": [
+        {
+          "option": "Duración total dividida por el número de peticiones",
+          "answer": "Media aritmética"
+        },
+        {
+          "option": "Duración de la petición más lenta",
+          "answer": "Máximo"
+        },
+        {
+          "option": "Límites entre los que cae el 50 % central de tiempos",
+          "answer": "Primer y tercer cuartil"
+        },
+        {
+          "option": "Duración que más se repite",
+          "answer": "Moda"
+        },
+        {
+          "option": "Duración central de una muestra impar ordenada",
+          "answer": "Mediana"
+        },
+        {
+          "option": "Duración de la petición más rápida",
+          "answer": "Mínimo"
+        },
+        {
+          "option": "Raíz cuadrada de la varianza",
+          "answer": "Desviación típica"
+        },
+        {
+          "option": "Diferencia entre el tiempo mayor y el menor",
+          "answer": "Rango"
+        },
+        {
+          "option": "Tiempo 99 de 100, de menor a mayor, en notación p…",
+          "answer": "p99"
+        },
+        {
+          "option": "Cuartil superior menos cuartil inferior",
+          "answer": "Rango intercuartílico"
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9EK181F5M0G2B5C0TK",
+      "type": "choice",
+      "question": "¿Cuándo se decide si guardar la traza: al inicio (head) o al final (tail)?",
+      "choices": [
+        "Inicio",
+        "Final"
+      ],
+      "items": [
+        {
+          "option": "Decidir al crear la traza según la ruta inicial",
+          "answer": "Inicio"
+        },
+        {
+          "option": "Esperar a recibir los spans para elegir",
+          "answer": "Final"
+        },
+        {
+          "option": "Respetar al entrar el bit de muestreo recibido",
+          "answer": "Inicio"
+        },
+        {
+          "option": "Elegir una de cada diez peticiones al llegar",
+          "answer": "Inicio"
+        },
+        {
+          "option": "Conservar trazas cuya duración total superó los 2 s",
+          "answer": "Final"
+        },
+        {
+          "option": "Elegir por ID antes de ejecutar la primera operación",
+          "answer": "Inicio"
+        },
+        {
+          "option": "Lanzar una moneda al abrir el span raíz",
+          "answer": "Inicio"
+        },
+        {
+          "option": "Guardar toda traza que terminó en excepción",
+          "answer": "Final"
+        },
+        {
+          "option": "Elegir tras contar todos los spans hijos",
+          "answer": "Final"
+        },
+        {
+          "option": "Consultar el código de respuesta final para decidir",
+          "answer": "Final"
         }
       ]
     },
     {
       "id": "01MA88M300NGK583AY5FCXVEQ4",
-      "type": "choice",
-      "question": "Alertmanager: ¿qué mecanismo se aplica?",
-      "choices": [
-        "Agrupación",
-        "Inhibición",
-        "Silencio",
-        "Enrutamiento"
-      ],
+      "type": "open",
+      "question": "Alertmanager: ¿qué función o clave de YAML corresponde?",
       "items": [
         {
-          "option": "Silenciar mantenimiento manualmente",
+          "option": "Clave: destino elegido por una ruta",
+          "answer": "receiver"
+        },
+        {
+          "option": "Clave: etiquetas para formar grupos",
+          "answer": "group_by"
+        },
+        {
+          "option": "Clave: intervalo para revisar cambios en el grupo",
+          "answer": "group_interval"
+        },
+        {
+          "option": "Clave: seguir evaluando rutas hermanas tras un acierto",
+          "answer": "continue"
+        },
+        {
+          "option": "Una alerta activa silencia los avisos de otras",
+          "answer": "Inhibición"
+        },
+        {
+          "option": "Clave: espera antes del primer aviso de un grupo",
+          "answer": "group_wait"
+        },
+        {
+          "option": "Silenciamiento temporal creado desde la interfaz",
           "answer": "Silencio"
         },
         {
-          "option": "Silencio manual temporal",
-          "answer": "Silencio"
+          "option": "Clave: rutas hijas de un nodo",
+          "answer": "routes"
         },
         {
-          "option": "Agrupar por clúster",
+          "option": "Clave: plazo para repetir un aviso sin cambios",
+          "answer": "repeat_interval"
+        },
+        {
+          "option": "Reunir alertas relacionadas en un solo aviso",
           "answer": "Agrupación"
-        },
-        {
-          "option": "Combinar alertas en una notificación",
-          "answer": "Agrupación"
-        },
-        {
-          "option": "Crítica suprime aviso",
-          "answer": "Inhibición"
-        },
-        {
-          "option": "Agrupar por servicio",
-          "answer": "Agrupación"
-        },
-        {
-          "option": "Nodo caído suprime alertas de pods",
-          "answer": "Inhibición"
-        },
-        {
-          "option": "Elegir receptor por equipo",
-          "answer": "Enrutamiento"
-        },
-        {
-          "option": "Enviar alertas de BD al DBA",
-          "answer": "Enrutamiento"
-        },
-        {
-          "option": "Caída superior suprime alertas hijas",
-          "answer": "Inhibición"
         }
       ]
     },
     {
-      "id": "01MA88M300XX6CN0AVH9W1TW24",
-      "type": "number",
-      "question": "Muestreo de trazas: ¿cuántas se esperan de 100 000?",
-      "answerType": "number",
+      "id": "01MA88M30060A24PMPPCF90YW2",
+      "type": "truth",
+      "question": "¿Coincide esta expresión regular de PromQL con todo el valor «eu-api-7»?",
       "items": [
         {
-          "option": "1%",
-          "answer": 1000
+          "option": "eu-.*",
+          "answer": true
         },
         {
-          "option": "0.01%",
-          "answer": 10
+          "option": "[a-z]{2}-api-7",
+          "answer": true
         },
         {
-          "option": "0.05%",
-          "answer": 50
+          "option": "eu-[a-z]+-[0-9]+",
+          "answer": true
         },
         {
-          "option": "5%",
-          "answer": 5000
+          "option": "eu-api-7?",
+          "answer": true
         },
         {
-          "option": "2%",
-          "answer": 2000
+          "option": "eu-...-..",
+          "answer": false
         },
         {
-          "option": "50%",
-          "answer": 50000
+          "option": "(us|eu)-api-[1-9]",
+          "answer": true
         },
         {
-          "option": "0.25%",
-          "answer": 250
+          "option": "api-[0-9]",
+          "answer": false
         },
         {
-          "option": "0.5%",
-          "answer": 500
+          "option": ".*-7",
+          "answer": true
         },
         {
-          "option": "10%",
-          "answer": 10000
+          "option": "eu-[^-]+",
+          "answer": false
         },
         {
-          "option": "0.1%",
-          "answer": 100
+          "option": "eu-api-[0-6]",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9FMTCFQNTGGRBKX3CX",
+      "type": "open",
+      "question": "Completa en inglés el título del capítulo de Site Reliability Engineering de Google.",
+      "items": [
+        {
+          "option": "3. Embracing ___",
+          "answer": "Risk"
+        },
+        {
+          "option": "11. Being On-___",
+          "answer": "Call"
+        },
+        {
+          "option": "22. Addressing Cascading ___",
+          "answer": "Failures"
+        },
+        {
+          "option": "15. Postmortem Culture: Learning from ___",
+          "answer": "Failure"
+        },
+        {
+          "option": "13. Emergency ___",
+          "answer": "Response"
+        },
+        {
+          "option": "6. Monitoring Distributed ___",
+          "answer": "Systems"
+        },
+        {
+          "option": "16. Tracking ___",
+          "answer": "Outages"
+        },
+        {
+          "option": "4. Service Level ___",
+          "answer": "Objectives"
+        },
+        {
+          "option": "5. Eliminating ___",
+          "answer": "Toil"
+        },
+        {
+          "option": "21. Handling ___",
+          "answer": "Overload"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M3001ZASZB2611FG2GZ9",
+      "type": "choice",
+      "question": "En el método USE de Brendan Gregg, ¿qué señal del recurso se observa?",
+      "choices": [
+        "Utilización",
+        "Saturación",
+        "Errores"
+      ],
+      "items": [
+        {
+          "option": "Lecturas de disco fallidas",
+          "answer": "Errores"
+        },
+        {
+          "option": "Fallos de memoria no corregibles",
+          "answer": "Errores"
+        },
+        {
+          "option": "Tareas bloqueadas por falta de procesos libres",
+          "answer": "Saturación"
+        },
+        {
+          "option": "Plazas ocupadas en un grupo de procesos (%)",
+          "answer": "Utilización"
+        },
+        {
+          "option": "Peticiones de E/S en cola ante un disco ocupado",
+          "answer": "Saturación"
+        },
+        {
+          "option": "Proporción de RAM en uso",
+          "answer": "Utilización"
+        },
+        {
+          "option": "Tiempo que el disco pasa ocupado (%)",
+          "answer": "Utilización"
+        },
+        {
+          "option": "Hilos en espera de CPU",
+          "answer": "Saturación"
+        },
+        {
+          "option": "Fracción de la capacidad del enlace en uso",
+          "answer": "Utilización"
+        },
+        {
+          "option": "Tramas corruptas detectadas por la interfaz",
+          "answer": "Errores"
+        }
+      ]
+    },
+    {
+      "id": "01MADVJB9FMPBRTBQ1XTDWT0TM",
+      "type": "open",
+      "question": "Histograma clásico de Prometheus: le=0,1; 0,5; 1; +Inf s. Recuentos: 2, 5, 8, 10. Lee la muestra.",
+      "items": [
+        {
+          "option": "¿Qué fracción terminó en medio segundo o menos?",
+          "answer": "50 %"
+        },
+        {
+          "option": "¿Cuántas superaron 100 ms sin pasar de 500 ms?",
+          "answer": "3"
+        },
+        {
+          "option": "Primer límite que incluye una petición de 700 ms",
+          "answer": "1 s"
+        },
+        {
+          "option": "Sufijo de la serie del tiempo total acumulado",
+          "answer": "_sum"
+        },
+        {
+          "option": "¿Cuántos intervalos incluyen una petición de 50 ms?",
+          "answer": "4"
+        },
+        {
+          "option": "¿Cuántas observaciones hay en total?",
+          "answer": "10"
+        },
+        {
+          "option": "¿Se puede deducir la duración máxima exacta?",
+          "answer": "No"
+        },
+        {
+          "option": "Sufijo de la serie de cada límite superior",
+          "answer": "_bucket"
+        },
+        {
+          "option": "¿Cuántas duraron más de un segundo?",
+          "answer": "2"
+        },
+        {
+          "option": "¿Qué límite da siempre el mismo valor que _count?",
+          "answer": "+Inf"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M300229FTF1X072WSCGV",
+      "type": "truth",
+      "question": "¿Clasifica PromQL este término como operador de agregación?",
+      "items": [
+        {
+          "option": "or",
+          "answer": false
+        },
+        {
+          "option": "on",
+          "answer": false
+        },
+        {
+          "option": "without",
+          "answer": false
+        },
+        {
+          "option": "sum",
+          "answer": true
+        },
+        {
+          "option": "quantile",
+          "answer": true
+        },
+        {
+          "option": "unless",
+          "answer": false
+        },
+        {
+          "option": "stdvar",
+          "answer": true
+        },
+        {
+          "option": "group",
+          "answer": true
+        },
+        {
+          "option": "topk",
+          "answer": true
+        },
+        {
+          "option": "stddev",
+          "answer": true
         }
       ]
     },

@@ -8,366 +8,356 @@
     {
       "id": "01MA88M30004X2G8S7QY8JHJTW",
       "type": "open",
-      "question": "Name the common Linux tool.",
+      "question": "Which Linux command fills the gap? No aliases.",
       "items": [
         {
-          "option": "Block devices tree (-f)",
-          "answer": "lsblk"
+          "option": "Name of the current directory: ___ -P",
+          "answer": "pwd"
         },
         {
-          "option": "Open files by process (-p)",
-          "answer": "lsof"
-        },
-        {
-          "option": "Socket statistics (iproute2)",
-          "answer": "ss"
-        },
-        {
-          "option": "systemd journal (-u unit)",
-          "answer": "journalctl"
-        },
-        {
-          "option": "System call trace (-e trace=)",
-          "answer": "strace"
-        },
-        {
-          "option": "Kernel ring buffer (-T)",
-          "answer": "dmesg"
-        },
-        {
-          "option": "Packet capture (-w file.pcap)",
-          "answer": "tcpdump"
-        },
-        {
-          "option": "Memory summary (-m)",
+          "option": "RAM usage summary: ___ -h",
           "answer": "free"
         },
         {
-          "option": "Directory size (-sh)",
-          "answer": "du"
+          "option": "Kernel message buffer: ___ -T",
+          "answer": "dmesg"
         },
         {
-          "option": "Filesystem space (-h)",
+          "option": "Journal for nginx: ___ -u nginx",
+          "answer": "journalctl"
+        },
+        {
+          "option": "Architecture of the machine: ___ -m",
+          "answer": "uname"
+        },
+        {
+          "option": "Block devices as a tree: ___ -f",
+          "answer": "lsblk"
+        },
+        {
+          "option": "Disk space by filesystem: ___ -h",
           "answer": "df"
+        },
+        {
+          "option": "Calendar for March 2024: ___ 3 2024",
+          "answer": "cal"
+        },
+        {
+          "option": "Files, including hidden ones: ___ -la",
+          "answer": "ls"
+        },
+        {
+          "option": "Size of this directory: ___ -sh .",
+          "answer": "du"
         }
       ]
     },
     {
       "id": "01MA88M300M3J2N7ERMTH46X57",
       "type": "number",
-      "question": "Default server port for this protocol?",
+      "question": "Which port does IANA assign to this service?",
       "answerType": "number",
       "items": [
         {
-          "option": "SMTP relay",
+          "option": "SMTP (relay)",
           "answer": 25
-        },
-        {
-          "option": "DNS",
-          "answer": 53
-        },
-        {
-          "option": "SSH",
-          "answer": 22
-        },
-        {
-          "option": "NTP",
-          "answer": 123
         },
         {
           "option": "HTTP",
           "answer": 80
         },
         {
-          "option": "LDAP",
-          "answer": 389
-        },
-        {
-          "option": "HTTPS",
-          "answer": 443
-        },
-        {
           "option": "POP3",
           "answer": 110
+        },
+        {
+          "option": "FTP (control)",
+          "answer": 21
         },
         {
           "option": "IMAP",
           "answer": 143
         },
         {
-          "option": "FTP control",
-          "answer": 21
+          "option": "NTP",
+          "answer": 123
+        },
+        {
+          "option": "SSH",
+          "answer": 22
+        },
+        {
+          "option": "HTTPS",
+          "answer": 443
+        },
+        {
+          "option": "LDAP",
+          "answer": 389
+        },
+        {
+          "option": "DNS (domain)",
+          "answer": 53
         }
       ]
     },
     {
-      "id": "01MA88M30016GQ9ZHMN12JD8GV",
-      "type": "number",
-      "question": "Default listening port for this service?",
-      "answerType": "number",
+      "id": "01MADVCG8D0WRGXSHR0J4M2NMH",
+      "type": "open",
+      "question": "Which hardware abbreviation fits the clue?",
       "items": [
         {
-          "option": "Elasticsearch HTTP (first)",
-          "answer": 9200
+          "option": "Read-only memory",
+          "answer": "ROM"
         },
         {
-          "option": "Grafana",
-          "answer": 3000
+          "option": "Flat panel with liquid crystals",
+          "answer": "LCD"
         },
         {
-          "option": "PostgreSQL",
-          "answer": 5432
+          "option": "Magnetic drive with spinning platters",
+          "answer": "HDD"
         },
         {
-          "option": "Redis",
-          "answer": 6379
+          "option": "Volatile main memory",
+          "answer": "RAM"
         },
         {
-          "option": "Prometheus",
-          "answer": 9090
+          "option": "Solid-state drive",
+          "answer": "SSD"
         },
         {
-          "option": "etcd client",
-          "answer": 2379
+          "option": "Processor designed for graphics",
+          "answer": "GPU"
         },
         {
-          "option": "MySQL",
-          "answer": 3306
+          "option": "Central processing unit",
+          "answer": "CPU"
         },
         {
-          "option": "MongoDB",
-          "answer": 27017
+          "option": "Light-emitting diode",
+          "answer": "LED"
         },
         {
-          "option": "Kafka broker",
-          "answer": 9092
+          "option": "Universal serial bus",
+          "answer": "USB"
         },
         {
-          "option": "RabbitMQ AMQP",
-          "answer": 5672
+          "option": "Power supply unit",
+          "answer": "PSU"
         }
       ]
     },
     {
       "id": "01MA88M300BQZNNJAHMGY67FVZ",
       "type": "open",
-      "question": "DNS: name the resource record type.",
+      "question": "Which DNS record type answers each question? Give its code.",
       "items": [
         {
-          "option": "Service locator with port",
-          "answer": "SRV"
-        },
-        {
-          "option": "IPv4 address",
-          "answer": "A"
-        },
-        {
-          "option": "IPv6 address",
-          "answer": "AAAA"
-        },
-        {
-          "option": "Canonical alias target",
+          "option": "What is the canonical name behind this alias?",
           "answer": "CNAME"
         },
         {
-          "option": "Mail exchanger",
+          "option": "Which IPv6 address belongs to this name?",
+          "answer": "AAAA"
+        },
+        {
+          "option": "Where should incoming mail go?",
           "answer": "MX"
         },
         {
-          "option": "Text strings",
-          "answer": "TXT"
-        },
-        {
-          "option": "Reverse lookup pointer",
-          "answer": "PTR"
-        },
-        {
-          "option": "Authoritative name server",
+          "option": "Which server is authoritative for the zone?",
           "answer": "NS"
         },
         {
-          "option": "CA authorization",
+          "option": "Which CA may issue certificates for this domain?",
           "answer": "CAA"
         },
         {
-          "option": "Start of authority",
+          "option": "Which record carries a modern SPF policy?",
+          "answer": "TXT"
+        },
+        {
+          "option": "Where is the zone serial number stored?",
           "answer": "SOA"
+        },
+        {
+          "option": "Which name does this reverse lookup point to?",
+          "answer": "PTR"
+        },
+        {
+          "option": "Which IPv4 address belongs to this name?",
+          "answer": "A"
+        },
+        {
+          "option": "Which host and port offer this service?",
+          "answer": "SRV"
         }
       ]
     },
     {
       "id": "01MA88M301PQX4BTNTT7E9DXPK",
       "type": "truth",
-      "question": "Is this IPv4 address in an RFC 1918 private range?",
+      "question": "Is this IPv4 address private under RFC 1918?",
       "items": [
         {
-          "option": "10.0.0.1",
-          "answer": true
-        },
-        {
-          "option": "10.255.0.7",
-          "answer": true
-        },
-        {
-          "option": "169.254.1.1",
+          "option": "172.32.0.8",
           "answer": false
         },
         {
-          "option": "100.64.0.1",
-          "answer": false
-        },
-        {
-          "option": "172.15.0.1",
-          "answer": false
-        },
-        {
-          "option": "172.31.9.9",
+          "option": "172.16.0.5",
           "answer": true
         },
         {
-          "option": "172.16.0.1",
+          "option": "192.168.10.2",
           "answer": true
         },
         {
-          "option": "192.168.1.1",
+          "option": "100.64.1.1",
+          "answer": false
+        },
+        {
+          "option": "169.254.2.1",
+          "answer": false
+        },
+        {
+          "option": "10.245.3.8",
           "answer": true
         },
         {
-          "option": "127.0.0.1",
+          "option": "172.31.255.3",
+          "answer": true
+        },
+        {
+          "option": "192.168.0.1",
+          "answer": true
+        },
+        {
+          "option": "192.169.0.1",
           "answer": false
         },
         {
-          "option": "172.32.0.1",
-          "answer": false
+          "option": "10.1.1.1",
+          "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M301VN2TK2213XR2PVQS",
-      "type": "number",
-      "question": "Total IPv4 addresses in this prefix, reserved included?",
-      "answerType": "number",
+      "id": "01MADVCG8GC58K2E8TD2EP2SQR",
+      "type": "period",
+      "question": "In which decade was this particular RFC published?",
       "items": [
         {
-          "option": "/28",
-          "answer": 16
+          "option": "DNS implementation · RFC 1035",
+          "answer": "1980s"
         },
         {
-          "option": "/26",
-          "answer": 64
+          "option": "SMTP · RFC 821",
+          "answer": "1980s"
         },
         {
-          "option": "/24",
-          "answer": 256
+          "option": "Internet timestamps · RFC 3339",
+          "answer": "2000s"
         },
         {
-          "option": "/27",
-          "answer": 32
+          "option": "HTTP/3 · RFC 9114",
+          "answer": "2020s"
         },
         {
-          "option": "/31",
-          "answer": 2
+          "option": "Host Software · RFC 1",
+          "answer": "1960s"
         },
         {
-          "option": "/25",
-          "answer": 128
+          "option": "HTTP/2 · RFC 7540",
+          "answer": "2010s"
         },
         {
-          "option": "/23",
-          "answer": 512
+          "option": "IRC · RFC 1459",
+          "answer": "1990s"
         },
         {
-          "option": "/30",
-          "answer": 4
+          "option": "WebSocket · RFC 6455",
+          "answer": "2010s"
         },
         {
-          "option": "/32",
-          "answer": 1
+          "option": "Coffee pot control · RFC 2324",
+          "answer": "1990s"
         },
         {
-          "option": "/29",
-          "answer": 8
+          "option": "File transfer proposal · RFC 114",
+          "answer": "1970s"
         }
       ]
     },
     {
-      "id": "01MA88M3015D8YSZ41J16R9HA3",
+      "id": "01MADVCG8GSDQE0JTYY4YKWSMT",
       "type": "open",
-      "question": "IPv4: give the dotted-decimal subnet mask.",
+      "question": "Lost file extensions! Which format fits the clue and opening bytes (hex)?",
       "items": [
         {
-          "option": "/12",
-          "answer": "255.240.0.0"
+          "option": "Archive, often LZMA · 37 7A BC AF 27 1C",
+          "answer": "7z"
         },
         {
-          "option": "/25",
-          "answer": "255.255.255.128"
+          "option": "Linux executable · 7F 45 4C 46",
+          "answer": "ELF"
         },
         {
-          "option": "/16",
-          "answer": "255.255.0.0"
+          "option": "Compressed stream, DEFLATE · 1F 8B 08",
+          "answer": "gzip"
         },
         {
-          "option": "/30",
-          "answer": "255.255.255.252"
+          "option": "Web image with alpha · 89 50 4E 47",
+          "answer": "PNG"
         },
         {
-          "option": "/26",
-          "answer": "255.255.255.192"
+          "option": "Burrows–Wheeler compression · 42 5A 68",
+          "answer": "bzip2"
         },
         {
-          "option": "/20",
-          "answer": "255.255.240.0"
+          "option": "Adobe document · 25 50 44 46 2D",
+          "answer": "PDF"
         },
         {
-          "option": "/22",
-          "answer": "255.255.252.0"
+          "option": "Animated image, 1989 revision · 47 49 46",
+          "answer": "GIF"
         },
         {
-          "option": "/27",
-          "answer": "255.255.255.224"
+          "option": "Lossless audio · 66 4C 61 43",
+          "answer": "FLAC"
         },
         {
-          "option": "/24",
-          "answer": "255.255.255.0"
+          "option": "Archive by Eugene Roshal · 52 61 72 21",
+          "answer": "RAR"
         },
         {
-          "option": "/8",
-          "answer": "255.0.0.0"
+          "option": "Photo with JFIF marker · FF D8 FF E0",
+          "answer": "JPEG"
         }
       ]
     },
     {
       "id": "01MA88M301XB42K5M1MR03TG7N",
       "type": "truth",
-      "question": "Is this syntactically valid IPv6 address notation?",
+      "question": "Would an IPv6 address parser accept this spelling?",
       "items": [
+        {
+          "option": "::",
+          "answer": true
+        },
+        {
+          "option": "2001:db8::g",
+          "answer": false
+        },
         {
           "option": "1::2::3",
           "answer": false
         },
         {
-          "option": "12345::",
+          "option": "2001:db8:42",
           "answer": false
         },
         {
-          "option": "gg::1",
-          "answer": false
-        },
-        {
-          "option": "fe80::abcd",
-          "answer": true
-        },
-        {
-          "option": "2001:db8::1",
-          "answer": true
-        },
-        {
-          "option": "1:2:3",
-          "answer": false
-        },
-        {
-          "option": ":::1",
+          "option": "12345::1",
           "answer": false
         },
         {
@@ -375,11 +365,19 @@
           "answer": true
         },
         {
-          "option": "::ffff:192.0.2.1",
+          "option": "fe80::f00d",
           "answer": true
         },
         {
-          "option": "::",
+          "option": "2001:db8::5",
+          "answer": true
+        },
+        {
+          "option": "::ffff:192.0.2.7",
+          "answer": true
+        },
+        {
+          "option": "2001:db8:0:1:2:3:4:5",
           "answer": true
         }
       ]
@@ -387,27 +385,16 @@
     {
       "id": "01MA88M3018FVDWTRE1B63DZE0",
       "type": "choice",
-      "question": "What transport carries this protocol in the specified mode?",
+      "question": "Which transport does this protocol use in its standard form?",
       "choices": [
         "TCP",
-        "UDP"
+        "UDP",
+        "Both"
       ],
       "items": [
         {
-          "option": "FTP control",
+          "option": "FTP control channel",
           "answer": "TCP"
-        },
-        {
-          "option": "SSH (standard)",
-          "answer": "TCP"
-        },
-        {
-          "option": "NTP standard",
-          "answer": "UDP"
-        },
-        {
-          "option": "QUIC",
-          "answer": "UDP"
         },
         {
           "option": "SMTP relay",
@@ -415,6 +402,18 @@
         },
         {
           "option": "HTTP/3 over QUIC",
+          "answer": "UDP"
+        },
+        {
+          "option": "POP3",
+          "answer": "TCP"
+        },
+        {
+          "option": "NTPv4",
+          "answer": "UDP"
+        },
+        {
+          "option": "DHCPv4",
           "answer": "UDP"
         },
         {
@@ -426,249 +425,248 @@
           "answer": "TCP"
         },
         {
-          "option": "HTTP/1.1",
+          "option": "IMAP",
           "answer": "TCP"
         },
         {
-          "option": "DHCPv4",
-          "answer": "UDP"
+          "option": "DNS (classic queries)",
+          "answer": "Both"
         }
       ]
     },
     {
-      "id": "01MA88M301ZJS8DRJRGSZ9GRSS",
-      "type": "number",
-      "question": "OSI: layer number for this name or basic device?",
-      "answerType": "number",
+      "id": "01MADVCG8GQJFKWT64SVTBFZXC",
+      "type": "open",
+      "question": "On Linux, which top-level directory is this? Use the FHS path.",
       "items": [
         {
-          "option": "Ethernet hub",
-          "answer": 1
+          "option": "System-wide host configuration",
+          "answer": "/etc"
         },
         {
-          "option": "Physical",
-          "answer": 1
+          "option": "Variable data such as logs and queues",
+          "answer": "/var"
         },
         {
-          "option": "Presentation",
-          "answer": 6
+          "option": "Temporary files (short three-letter path)",
+          "answer": "/tmp"
         },
         {
-          "option": "Data link",
-          "answer": 2
+          "option": "Home of the superuser",
+          "answer": "/root"
         },
         {
-          "option": "Basic Ethernet bridge",
-          "answer": 2
+          "option": "Add-on software packages",
+          "answer": "/opt"
         },
         {
-          "option": "IP router",
-          "answer": 3
+          "option": "Device files",
+          "answer": "/dev"
         },
         {
-          "option": "Transport",
-          "answer": 4
+          "option": "Boot loader files",
+          "answer": "/boot"
         },
         {
-          "option": "Network",
-          "answer": 3
+          "option": "Data about the system since boot",
+          "answer": "/run"
         },
         {
-          "option": "Application",
-          "answer": 7
+          "option": "Home directories for ordinary users",
+          "answer": "/home"
         },
         {
-          "option": "Session",
-          "answer": 5
+          "option": "Mount points for removable media",
+          "answer": "/media"
         }
       ]
     },
     {
       "id": "01MA88M301ZENE629G0KZVYNF0",
       "type": "open",
-      "question": "Give the abbreviation for each networking term.",
+      "question": "Which networking abbreviation fits this job?",
       "items": [
         {
-          "option": "Network Address Translation",
-          "answer": "NAT"
+          "option": "Open a secure shell on another machine",
+          "answer": "SSH"
         },
         {
-          "option": "Border Gateway Protocol",
+          "option": "Exchange routes between autonomous systems",
           "answer": "BGP"
         },
         {
-          "option": "Transmission Control Protocol",
-          "answer": "TCP"
-        },
-        {
-          "option": "Dynamic Host Configuration Protocol",
+          "option": "Lease IPv4 addresses to clients",
           "answer": "DHCP"
         },
         {
-          "option": "Domain Name System",
-          "answer": "DNS"
+          "option": "Translate network addresses at a gateway",
+          "answer": "NAT"
         },
         {
-          "option": "User Datagram Protocol",
-          "answer": "UDP"
+          "option": "Resolve an IPv4 address to a MAC on a LAN",
+          "answer": "ARP"
         },
         {
-          "option": "Maximum Transmission Unit",
-          "answer": "MTU"
+          "option": "Transfer hypertext on the Web",
+          "answer": "HTTP"
         },
         {
-          "option": "Classless Inter-Domain Routing",
-          "answer": "CIDR"
-        },
-        {
-          "option": "Internet Control Message Protocol",
+          "option": "Carry IPv4 echo requests for ping",
           "answer": "ICMP"
         },
         {
-          "option": "Address Resolution Protocol",
-          "answer": "ARP"
+          "option": "Synchronize clocks using network time",
+          "answer": "NTP"
+        },
+        {
+          "option": "Translate domain names to IP addresses",
+          "answer": "DNS"
+        },
+        {
+          "option": "Send mail between Internet mail servers",
+          "answer": "SMTP"
         }
       ]
     },
     {
       "id": "01MA88M31Y10HB5N8SZN4RX1M0",
       "type": "order",
-      "question": "Order decimal speeds, slowest first (B = byte).",
+      "question": "Rank the links by speed (1 = slowest). Decimal units; B = byte, b = bit.",
       "answerType": "number",
       "items": [
         {
-          "option": "250 kB/s",
-          "answer": 4
+          "option": "10 Mb/s",
+          "answer": 5
         },
         {
           "option": "500 MB/s",
           "answer": 9
         },
         {
-          "option": "100 Mb/s",
-          "answer": 7
+          "option": "250 kB/s",
+          "answer": 4
         },
         {
           "option": "56 kb/s",
           "answer": 1
         },
         {
+          "option": "5 MB/s",
+          "answer": 6
+        },
+        {
           "option": "1 Mb/s",
           "answer": 3
-        },
-        {
-          "option": "1 Gb/s",
-          "answer": 8
-        },
-        {
-          "option": "10 Gb/s",
-          "answer": 10
         },
         {
           "option": "128 kb/s",
           "answer": 2
         },
         {
-          "option": "10 Mb/s",
-          "answer": 5
+          "option": "10 Gb/s",
+          "answer": 10
         },
         {
-          "option": "5 MB/s",
-          "answer": 6
+          "option": "100 Mb/s",
+          "answer": 7
+        },
+        {
+          "option": "1 Gb/s",
+          "answer": 8
         }
       ]
     },
     {
       "id": "01MA88M31Z2WF7N21AG08XP315",
       "type": "open",
-      "question": "Linux shell: which standard utility does this?",
+      "question": "Which GNU coreutils command fills the gap in the pipeline?",
       "items": [
         {
-          "option": "Sort lines",
-          "answer": "sort"
-        },
-        {
-          "option": "Count lines with -l",
-          "answer": "wc"
-        },
-        {
-          "option": "Show initial lines",
-          "answer": "head"
-        },
-        {
-          "option": "Collapse adjacent duplicate lines",
+          "option": "Merge adjacent identical lines: ___",
           "answer": "uniq"
         },
         {
-          "option": "Translate characters",
+          "option": "Count newline characters: ___ -l",
+          "answer": "wc"
+        },
+        {
+          "option": "Replace a with A: ___ a A",
           "answer": "tr"
         },
         {
-          "option": "Duplicate stdin to files and stdout",
-          "answer": "tee"
-        },
-        {
-          "option": "Show final lines",
+          "option": "Keep the last 2 lines: ___ -n 2",
           "answer": "tail"
         },
         {
-          "option": "Build command lines from stdin",
-          "answer": "xargs"
+          "option": "Pick field 2: ___ -d: -f2",
+          "answer": "cut"
         },
         {
-          "option": "Print working directory",
-          "answer": "pwd"
+          "option": "Number even empty lines: ___ -ba",
+          "answer": "nl"
         },
         {
-          "option": "Print environment variables",
-          "answer": "printenv"
+          "option": "Keep a copy and pass data on: ___ copy.txt",
+          "answer": "tee"
+        },
+        {
+          "option": "Print lines from last to first: ___",
+          "answer": "tac"
+        },
+        {
+          "option": "Put numbers in ascending order: ___ -n",
+          "answer": "sort"
+        },
+        {
+          "option": "Keep the first 3 lines: ___ -n 3",
+          "answer": "head"
         }
       ]
     },
     {
       "id": "01MA88M31Z753PA0W1VK7NCAG4",
-      "type": "open",
-      "question": "Unix permissions: give the three octal digits.",
+      "type": "truth",
+      "question": "Do the Unix permission bits on the right match the octal mode?",
       "items": [
         {
-          "option": "r--r--r--",
-          "answer": "444"
+          "option": "664 → rw-r--r--",
+          "answer": false
         },
         {
-          "option": "rwxr-x---",
-          "answer": "750"
+          "option": "600 → rw---x---",
+          "answer": false
         },
         {
-          "option": "rwxr-xr-x",
-          "answer": "755"
+          "option": "700 → rwx------",
+          "answer": true
         },
         {
-          "option": "rw-rw-r--",
-          "answer": "664"
+          "option": "644 → rw-rw-r--",
+          "answer": false
         },
         {
-          "option": "rwxrwxr-x",
-          "answer": "775"
+          "option": "750 → rwxr-x---",
+          "answer": true
         },
         {
-          "option": "rwxrwxrwx",
-          "answer": "777"
+          "option": "777 → rwxrwxrwx",
+          "answer": true
         },
         {
-          "option": "rwx------",
-          "answer": "700"
+          "option": "755 → rwxr-xr-x",
+          "answer": true
         },
         {
-          "option": "rw-------",
-          "answer": "600"
+          "option": "444 → r--r--r--",
+          "answer": true
         },
         {
-          "option": "rw-r--r--",
-          "answer": "644"
+          "option": "640 → rw-r-----",
+          "answer": true
         },
         {
-          "option": "r--------",
-          "answer": "400"
+          "option": "400 → --x------",
+          "answer": false
         }
       ]
     },

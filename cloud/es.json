@@ -6,12 +6,67 @@
   },
   "questions": [
     {
-      "id": "01MA88M2ZVJ5C0Y2AQVANDH5DB",
-      "type": "truth",
-      "question": "¿Es un tipo de recurso nativo de Kubernetes?",
+      "id": "01MADVP3DXYV7J53J0GSJPYT3J",
+      "type": "open",
+      "question": "Docker: de su mascota a su maquinaria",
       "items": [
         {
-          "option": "Ingress",
+          "option": "¿Qué registro usa docker pull nginx por defecto?",
+          "answer": "Docker Hub"
+        },
+        {
+          "option": "¿Qué animal lleva los contenedores del logo?",
+          "answer": "Ballena"
+        },
+        {
+          "option": "¿Qué herramienta de Docker arranca una app YAML con up?",
+          "answer": "Docker Compose"
+        },
+        {
+          "option": "¿Qué etiqueta se sobreentiende en docker pull alpine?",
+          "answer": "latest"
+        },
+        {
+          "option": "¿Cómo se llama una instancia activa de una imagen?",
+          "answer": "Contenedor"
+        },
+        {
+          "option": "¿Cómo se llama el modo de clúster integrado?",
+          "answer": "Swarm"
+        },
+        {
+          "option": "¿Primer PID de un espacio de PID nuevo en Linux?",
+          "answer": "1"
+        },
+        {
+          "option": "¿Cómo se llama el ejecutable del demonio?",
+          "answer": "dockerd"
+        },
+        {
+          "option": "¿Constructor por defecto en Linux desde Engine 23?",
+          "answer": "BuildKit"
+        },
+        {
+          "option": "¿Qué archivo excluye rutas del contexto de creación?",
+          "answer": ".dockerignore"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVJ5C0Y2AQVANDH5DB",
+      "type": "truth",
+      "question": "¿Incluye Kubernetes este tipo de objeto en su API de serie?",
+      "items": [
+        {
+          "option": "SealedSecret",
+          "answer": false
+        },
+        {
+          "option": "Certificate",
+          "answer": false
+        },
+        {
+          "option": "RuntimeClass",
           "answer": true
         },
         {
@@ -19,31 +74,23 @@
           "answer": false
         },
         {
-          "option": "ServiceMonitor",
-          "answer": false
-        },
-        {
           "option": "VirtualService",
           "answer": false
         },
         {
-          "option": "Job",
+          "option": "LimitRange",
           "answer": true
         },
         {
-          "option": "Secret",
+          "option": "VolumeAttachment",
           "answer": true
         },
         {
-          "option": "Container",
-          "answer": false
-        },
-        {
-          "option": "Pod",
+          "option": "EndpointSlice",
           "answer": true
         },
         {
-          "option": "Service",
+          "option": "CronJob",
           "answer": true
         },
         {
@@ -53,1556 +100,569 @@
       ]
     },
     {
-      "id": "01MA88M2ZVWFR7H7R8WY6BAXGP",
-      "type": "truth",
-      "question": "¿Este recurso de Kubernetes pertenece a un namespace?",
-      "items": [
-        {
-          "option": "ClusterRole",
-          "answer": false
-        },
-        {
-          "option": "Deployment",
-          "answer": true
-        },
-        {
-          "option": "Node",
-          "answer": false
-        },
-        {
-          "option": "StorageClass",
-          "answer": false
-        },
-        {
-          "option": "Role",
-          "answer": true
-        },
-        {
-          "option": "Namespace",
-          "answer": false
-        },
-        {
-          "option": "PVC",
-          "answer": true
-        },
-        {
-          "option": "Pod",
-          "answer": true
-        },
-        {
-          "option": "ConfigMap",
-          "answer": true
-        },
-        {
-          "option": "PV",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZVKPZXPQJY1CQE5KH6",
-      "type": "choice",
-      "question": "¿A qué grupo de la API de Kubernetes pertenece?",
-      "choices": [
-        "core",
-        "apps",
-        "batch",
-        "networking.k8s.io",
-        "rbac.authorization.k8s.io"
-      ],
-      "items": [
-        {
-          "option": "Job",
-          "answer": "batch"
-        },
-        {
-          "option": "Service",
-          "answer": "core"
-        },
-        {
-          "option": "DaemonSet",
-          "answer": "apps"
-        },
-        {
-          "option": "Ingress",
-          "answer": "networking.k8s.io"
-        },
-        {
-          "option": "Deployment",
-          "answer": "apps"
-        },
-        {
-          "option": "NetworkPolicy",
-          "answer": "networking.k8s.io"
-        },
-        {
-          "option": "RoleBinding",
-          "answer": "rbac.authorization.k8s.io"
-        },
-        {
-          "option": "Pod",
-          "answer": "core"
-        },
-        {
-          "option": "Role",
-          "answer": "rbac.authorization.k8s.io"
-        },
-        {
-          "option": "CronJob",
-          "answer": "batch"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZV78645X0M1BTTBHST",
+      "id": "01MA88M2ZWAA7XF8NEJDAQHRZN",
       "type": "open",
-      "question": "¿Qué recurso representa este alias de kubectl?",
+      "question": "¿Qué producto de Google Cloud usa el equipo?",
       "items": [
         {
-          "option": "ns",
-          "answer": "Namespace"
+          "option": "Guardamos películas en buckets de objetos",
+          "answer": "Cloud Storage"
         },
         {
-          "option": "po",
-          "answer": "Pod"
+          "option": "Guardamos versiones de claves de API, no de cifrado",
+          "answer": "Secret Manager"
         },
         {
-          "option": "sa",
-          "answer": "ServiceAccount"
+          "option": "Ejecutamos flujos de Apache Beam sin gestionar nodos",
+          "answer": "Dataflow"
         },
         {
-          "option": "ds",
-          "answer": "DaemonSet"
+          "option": "Subimos imágenes de contenedor a pkg.dev",
+          "answer": "Artifact Registry"
         },
         {
-          "option": "svc",
-          "answer": "Service"
+          "option": "Repartimos mensajes mediante temas y suscripciones",
+          "answer": "Pub/Sub"
         },
         {
-          "option": "hpa",
-          "answer": "HorizontalPodAutoscaler"
+          "option": "El balanceador usa la caché perimetral de Google",
+          "answer": "Cloud CDN"
         },
         {
-          "option": "pvc",
-          "answer": "PersistentVolumeClaim"
+          "option": "Contenedores sin servidor con tráfico por revisión",
+          "answer": "Cloud Run"
         },
         {
-          "option": "cm",
-          "answer": "ConfigMap"
+          "option": "Consultamos terabytes en un almacén analítico SQL",
+          "answer": "BigQuery"
         },
         {
-          "option": "sts",
-          "answer": "StatefulSet"
+          "option": "Los clústeres de Kubernetes usan el modo Autopilot",
+          "answer": "Google Kubernetes Engine"
         },
         {
-          "option": "deploy",
-          "answer": "Deployment"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWWANF7ZTYSST0CJEA",
-      "type": "choice",
-      "question": "¿Qué carga de Kubernetes encaja?",
-      "choices": [
-        "Deployment",
-        "StatefulSet",
-        "DaemonSet",
-        "Job",
-        "CronJob"
-      ],
-      "items": [
-        {
-          "option": "Agente de logs por nodo",
-          "answer": "DaemonSet"
-        },
-        {
-          "option": "Completar un lote",
-          "answer": "Job"
-        },
-        {
-          "option": "Exportación nocturna",
-          "answer": "CronJob"
-        },
-        {
-          "option": "Ordinales de pod estables",
-          "answer": "StatefulSet"
-        },
-        {
-          "option": "Discos estables por réplica",
-          "answer": "StatefulSet"
-        },
-        {
-          "option": "Réplicas de API sin estado",
-          "answer": "Deployment"
-        },
-        {
-          "option": "Pods web intercambiables",
-          "answer": "Deployment"
-        },
-        {
-          "option": "Limpieza semanal",
-          "answer": "CronJob"
-        },
-        {
-          "option": "Agente CNI por nodo",
-          "answer": "DaemonSet"
-        },
-        {
-          "option": "Migración puntual",
-          "answer": "Job"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWHD3CG8BJ0Z1AQ1CC",
-      "type": "choice",
-      "question": "¿Qué componente de Kubernetes realiza esta tarea?",
-      "choices": [
-        "kubelet",
-        "etcd",
-        "kube-scheduler",
-        "kube-apiserver",
-        "kube-controller-manager"
-      ],
-      "items": [
-        {
-          "option": "Puntuar nodos aptos",
-          "answer": "kube-scheduler"
-        },
-        {
-          "option": "Informar del estado del nodo",
-          "answer": "kubelet"
-        },
-        {
-          "option": "Ejecutar sondas de pod",
-          "answer": "kubelet"
-        },
-        {
-          "option": "Guardar objetos de API en disco",
-          "answer": "etcd"
-        },
-        {
-          "option": "Persistir estado del clúster",
-          "answer": "etcd"
-        },
-        {
-          "option": "Elegir nodo para pod",
-          "answer": "kube-scheduler"
-        },
-        {
-          "option": "Ejecutar controlador de ReplicaSet",
-          "answer": "kube-controller-manager"
-        },
-        {
-          "option": "Servir API REST",
-          "answer": "kube-apiserver"
-        },
-        {
-          "option": "Ejecutar controlador de namespaces",
-          "answer": "kube-controller-manager"
-        },
-        {
-          "option": "Cadena de admisión",
-          "answer": "kube-apiserver"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW32HXM6GCB09Y8T6G",
-      "type": "truth",
-      "question": "¿Es una fase de Pod de Kubernetes (no un motivo de estado)?",
-      "items": [
-        {
-          "option": "Terminating",
-          "answer": false
-        },
-        {
-          "option": "Running",
-          "answer": true
-        },
-        {
-          "option": "CrashLoopBackOff",
-          "answer": false
-        },
-        {
-          "option": "Unknown",
-          "answer": true
-        },
-        {
-          "option": "Failed",
-          "answer": true
-        },
-        {
-          "option": "Evicted",
-          "answer": false
-        },
-        {
-          "option": "Succeeded",
-          "answer": true
-        },
-        {
-          "option": "Ready",
-          "answer": false
-        },
-        {
-          "option": "Completed",
-          "answer": false
-        },
-        {
-          "option": "Pending",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW2J6TBVER205BKDBA",
-      "type": "truth",
-      "question": "¿Es un mecanismo de sonda de contenedor en Kubernetes?",
-      "items": [
-        {
-          "option": "httpPost",
-          "answer": false
-        },
-        {
-          "option": "webSocket",
-          "answer": false
-        },
-        {
-          "option": "udpSocket",
-          "answer": false
-        },
-        {
-          "option": "dnsLookup",
-          "answer": false
-        },
-        {
-          "option": "icmp",
-          "answer": false
-        },
-        {
-          "option": "tcpSocket",
-          "answer": true
-        },
-        {
-          "option": "fileExists",
-          "answer": false
-        },
-        {
-          "option": "httpGet",
-          "answer": true
-        },
-        {
-          "option": "grpc",
-          "answer": true
-        },
-        {
-          "option": "exec",
-          "answer": true
+          "option": "Alquilamos GPU en máquinas virtuales individuales",
+          "answer": "Compute Engine"
         }
       ]
     },
     {
       "id": "01MA88M2ZWCXRPVH0WJ9DW9NM6",
       "type": "choice",
-      "question": "¿Qué sonda de Kubernetes sirve para esto?",
+      "question": "¿Qué sonda de Kubernetes usarías para…?",
       "choices": [
-        "startup",
         "liveness",
-        "readiness"
+        "readiness",
+        "startup"
       ],
       "items": [
         {
-          "option": "Dejar de recibir tráfico",
-          "answer": "readiness"
-        },
-        {
-          "option": "Detectar bloqueo irrecuperable",
-          "answer": "liveness"
-        },
-        {
-          "option": "Retirar endpoint temporalmente",
-          "answer": "readiness"
-        },
-        {
-          "option": "Permitir inicio lento",
+          "option": "poner un plazo al arranque en cada ejecución",
           "answer": "startup"
         },
         {
-          "option": "Solo hasta el primer éxito",
-          "answer": "startup"
-        },
-        {
-          "option": "Marcar listo para peticiones",
-          "answer": "readiness"
-        },
-        {
-          "option": "Reflejar sobrecarga temporal",
-          "answer": "readiness"
-        },
-        {
-          "option": "Reiniciar por interbloqueo",
+          "option": "reiniciar un proceso que se colgó tras horas de uso",
           "answer": "liveness"
         },
         {
-          "option": "Bloquear las otras al arrancar",
+          "option": "retrasar las demás sondas durante un arranque lento",
           "answer": "startup"
         },
         {
-          "option": "Reiniciar aplicación colgada",
+          "option": "detener una aplicación congelada que aún tiene PID",
           "answer": "liveness"
+        },
+        {
+          "option": "dejar que se vacíe la cola sin más peticiones",
+          "answer": "readiness"
+        },
+        {
+          "option": "evitar que una caché fría reciba tráfico",
+          "answer": "readiness"
+        },
+        {
+          "option": "reiniciar un proceso en interbloqueo",
+          "answer": "liveness"
+        },
+        {
+          "option": "indicar que la aplicación ya acepta peticiones",
+          "answer": "readiness"
+        },
+        {
+          "option": "dar tiempo a la JVM antes de los controles normales",
+          "answer": "startup"
+        },
+        {
+          "option": "reanudar el tráfico cuando vuelva una dependencia",
+          "answer": "readiness"
         }
       ]
     },
     {
-      "id": "01MA88M2ZWTPKQXGMAYWWWFT84",
-      "type": "truth",
-      "question": "¿Es un valor de spec.type de Service en Kubernetes?",
-      "items": [
-        {
-          "option": "HostPort",
-          "answer": false
-        },
-        {
-          "option": "EndpointSlice",
-          "answer": false
-        },
-        {
-          "option": "ExternalIP",
-          "answer": false
-        },
-        {
-          "option": "Headless",
-          "answer": false
-        },
-        {
-          "option": "ExternalName",
-          "answer": true
-        },
-        {
-          "option": "Gateway",
-          "answer": false
-        },
-        {
-          "option": "NodePort",
-          "answer": true
-        },
-        {
-          "option": "ClusterIP",
-          "answer": true
-        },
-        {
-          "option": "LoadBalancer",
-          "answer": true
-        },
-        {
-          "option": "Ingress",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWXTDKHSY3HHYW5PQE",
-      "type": "number",
-      "question": "Cantidad de CPU en Kubernetes: ¿cuántos milinúcleos?",
+      "id": "01MADVP3DYHG61T1V0181CBPKH",
+      "type": "order",
+      "question": "Ordena las facturas (1 = la más barata). Precio por VM y hora, cobro por minuto, sin extras.",
       "answerType": "number",
       "items": [
         {
-          "option": "4",
-          "answer": 4000
+          "option": "1 VM × 3 h × 0,10 $",
+          "answer": 4
         },
         {
-          "option": "0.001",
+          "option": "1 VM × 24 h × 0,08 $",
+          "answer": 9
+        },
+        {
+          "option": "1 VM × 12 h × 0,10 $",
+          "answer": 7
+        },
+        {
+          "option": "1 VM × 15 min × 0,40 $",
           "answer": 1
         },
         {
-          "option": "2.25",
-          "answer": 2250
+          "option": "2 VM × 6 h × 0,20 $",
+          "answer": 10
         },
         {
-          "option": "0.75",
-          "answer": 750
+          "option": "2 VM × 2 h × 0,20 $",
+          "answer": 6
         },
         {
-          "option": "1",
-          "answer": 1000
-        },
-        {
-          "option": "0.05",
-          "answer": 50
-        },
-        {
-          "option": "0.25",
-          "answer": 250
-        },
-        {
-          "option": "1.5",
-          "answer": 1500
-        },
-        {
-          "option": "0.125",
-          "answer": 125
-        },
-        {
-          "option": "0.5",
-          "answer": 500
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWGKEY6AD7QA5YT00Z",
-      "type": "number",
-      "question": "Solicitud de memoria en Kubernetes: ¿cuántos MiB?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "1.5Gi",
-          "answer": 1536
-        },
-        {
-          "option": "256Mi",
-          "answer": 256
-        },
-        {
-          "option": "1Gi",
-          "answer": 1024
-        },
-        {
-          "option": "1Ti",
-          "answer": 1048576
-        },
-        {
-          "option": "1024Ki",
-          "answer": 1
-        },
-        {
-          "option": "64Mi",
-          "answer": 64
-        },
-        {
-          "option": "2Gi",
-          "answer": 2048
-        },
-        {
-          "option": "4Gi",
-          "answer": 4096
-        },
-        {
-          "option": "0.5Gi",
-          "answer": 512
-        },
-        {
-          "option": "8192Ki",
+          "option": "5 VM × 3 h × 0,10 $",
           "answer": 8
+        },
+        {
+          "option": "4 VM × 15 min × 0,50 $",
+          "answer": 5
+        },
+        {
+          "option": "3 VM × 1 h × 0,05 $",
+          "answer": 2
+        },
+        {
+          "option": "2 VM × 30 min × 0,20 $",
+          "answer": 3
         }
       ]
     },
     {
-      "id": "01MA88M2ZWVTBBJ912KR2B1CWN",
-      "type": "truth",
-      "question": "¿Es una fuente de volumen nativa de Kubernetes?",
-      "items": [
-        {
-          "option": "tarball",
-          "answer": false
-        },
-        {
-          "option": "httpFile",
-          "answer": false
-        },
-        {
-          "option": "projected",
-          "answer": true
-        },
-        {
-          "option": "s3Bucket",
-          "answer": false
-        },
-        {
-          "option": "hostPath",
-          "answer": true
-        },
-        {
-          "option": "dockerLayer",
-          "answer": false
-        },
-        {
-          "option": "secret",
-          "answer": true
-        },
-        {
-          "option": "emptyDir",
-          "answer": true
-        },
-        {
-          "option": "nfs",
-          "answer": true
-        },
-        {
-          "option": "configMap",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW3WS2931EPNB928WR",
-      "type": "truth",
-      "question": "¿Es un subcomando real de kubectl?",
-      "items": [
-        {
-          "option": "wait",
-          "answer": true
-        },
-        {
-          "option": "evacuate",
-          "answer": false
-        },
-        {
-          "option": "taint",
-          "answer": true
-        },
-        {
-          "option": "drain",
-          "answer": true
-        },
-        {
-          "option": "cordon",
-          "answer": true
-        },
-        {
-          "option": "rollout",
-          "answer": true
-        },
-        {
-          "option": "explain",
-          "answer": true
-        },
-        {
-          "option": "redeploy",
-          "answer": false
-        },
-        {
-          "option": "unseal",
-          "answer": false
-        },
-        {
-          "option": "recycle",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW7XNMN6G3X3Z2ZWSX",
+      "id": "01MADVP3DW6YHBS9AQE6SMYVKS",
       "type": "open",
-      "question": "¿Qué instrucción de Dockerfile hace esto?",
+      "question": "Un recorrido por Helm",
       "items": [
         {
-          "option": "Argumento de compilación",
-          "answer": "ARG"
+          "option": "¿Qué comando crea el esqueleto de un chart?",
+          "answer": "helm create"
         },
         {
-          "option": "Metadatos de imagen",
-          "answer": "LABEL"
+          "option": "¿Qué comando busca errores típicos en un chart?",
+          "answer": "helm lint"
         },
         {
-          "option": "Fijar entorno",
-          "answer": "ENV"
+          "option": "¿Cómo se llama en inglés cada instalación de un chart?",
+          "answer": "release"
         },
         {
-          "option": "Documentar puerto",
-          "answer": "EXPOSE"
+          "option": "¿Qué archivo guarda los valores por defecto?",
+          "answer": "values.yaml"
         },
         {
-          "option": "Señal de parada",
-          "answer": "STOPSIGNAL"
+          "option": "¿De qué archivo sale el mensaje tras instalar?",
+          "answer": "NOTES.txt"
         },
         {
-          "option": "Imagen base",
-          "answer": "FROM"
+          "option": "¿Qué directorio contiene las plantillas?",
+          "answer": "templates/"
         },
         {
-          "option": "Comando en compilación",
-          "answer": "RUN"
+          "option": "¿Qué comando recupera una revisión anterior?",
+          "answer": "helm rollback"
         },
         {
-          "option": "Usuario de ejecución",
-          "answer": "USER"
+          "option": "¿Qué extensión tiene un chart empaquetado?",
+          "answer": ".tgz"
         },
         {
-          "option": "Prueba de salud",
-          "answer": "HEALTHCHECK"
+          "option": "¿Qué objeto expone las versiones de API del clúster?",
+          "answer": ".Capabilities"
         },
         {
-          "option": "Fijar directorio de trabajo",
-          "answer": "WORKDIR"
+          "option": "¿En qué archivo figuran los autores del chart?",
+          "answer": "Chart.yaml"
         }
       ]
     },
     {
-      "id": "01MA88M2ZWF55VHS263HDY78QG",
+      "id": "01MADVP3DX2CM9QA5A35HWGTNP",
       "type": "truth",
-      "question": "¿Es una instrucción de Dockerfile?",
+      "question": "¿Es una clase de almacenamiento de Amazon S3 para buckets de uso general?",
       "items": [
         {
-          "option": "MOUNT",
+          "option": "Express One Zone",
           "answer": false
         },
         {
-          "option": "COPY",
-          "answer": true
-        },
-        {
-          "option": "ENTRYPOINT",
-          "answer": true
-        },
-        {
-          "option": "SHELL",
-          "answer": true
-        },
-        {
-          "option": "ONBUILD",
-          "answer": true
-        },
-        {
-          "option": "VOLUME",
-          "answer": true
-        },
-        {
-          "option": "PORT",
+          "option": "Coldline",
           "answer": false
         },
         {
-          "option": "INCLUDE",
-          "answer": false
-        },
-        {
-          "option": "EXEC",
-          "answer": false
-        },
-        {
-          "option": "ADD",
+          "option": "Glacier Deep Archive",
           "answer": true
+        },
+        {
+          "option": "Standard-IA",
+          "answer": true
+        },
+        {
+          "option": "Standard",
+          "answer": true
+        },
+        {
+          "option": "Glacier Instant Retrieval",
+          "answer": true
+        },
+        {
+          "option": "One Zone-IA",
+          "answer": true
+        },
+        {
+          "option": "Nearline",
+          "answer": false
+        },
+        {
+          "option": "Intelligent-Tiering",
+          "answer": true
+        },
+        {
+          "option": "Cool",
+          "answer": false
         }
       ]
     },
     {
       "id": "01MA88M2ZW82AXCWZ5S1Q97AN1",
       "type": "open",
-      "question": "docker run: indica la opción larga de esta abreviatura.",
+      "question": "¿Qué opción larga de docker run añadirías para…?",
       "items": [
         {
-          "option": "-d",
+          "option": "cargar variables desde un archivo",
+          "answer": "--env-file"
+        },
+        {
+          "option": "sustituir el punto de entrada de la imagen",
+          "answer": "--entrypoint"
+        },
+        {
+          "option": "ejecutarlo en segundo plano",
           "answer": "--detach"
         },
         {
-          "option": "-h",
-          "answer": "--hostname"
+          "option": "limitar el número de procesos",
+          "answer": "--pids-limit"
         },
         {
-          "option": "-u",
-          "answer": "--user"
+          "option": "añadir un PID 1 que recoja procesos zombis",
+          "answer": "--init"
         },
         {
-          "option": "-m",
-          "answer": "--memory"
+          "option": "dar al contenedor un nombre fácil de recordar",
+          "answer": "--name"
         },
         {
-          "option": "-w",
-          "answer": "--workdir"
+          "option": "poner el sistema de archivos raíz en solo lectura",
+          "answer": "--read-only"
         },
         {
-          "option": "-e",
-          "answer": "--env"
+          "option": "borrar el contenedor automáticamente al salir",
+          "answer": "--rm"
         },
         {
-          "option": "-p",
-          "answer": "--publish"
+          "option": "retirar una capacidad de Linux",
+          "answer": "--cap-drop"
         },
         {
-          "option": "-t",
-          "answer": "--tty"
-        },
-        {
-          "option": "-v",
-          "answer": "--volume"
-        },
-        {
-          "option": "-i",
-          "answer": "--interactive"
+          "option": "fijar una política de reinicio",
+          "answer": "--restart"
         }
       ]
     },
     {
-      "id": "01MA88M2ZWNA149HA24QH85SK7",
-      "type": "choice",
-      "question": "Mapeo docker -p: ¿qué puerto del host se publica?",
-      "choices": [
-        "80",
-        "443",
-        "8080",
-        "8443"
-      ],
+      "id": "01MADVP3DX0KB2N20PXJXTDWHE",
+      "type": "number",
+      "question": "Un nodo tiene 4 CPU libres. ¿Cuántos Pods caben si solo cuenta la CPU solicitada?",
+      "answerType": "number",
       "items": [
         {
-          "option": "8443:443",
-          "answer": "8443"
+          "option": "100m",
+          "answer": 40
         },
         {
-          "option": "8443:9443",
-          "answer": "8443"
+          "option": "600m",
+          "answer": 6
         },
         {
-          "option": "80:8080",
-          "answer": "80"
+          "option": "2.1",
+          "answer": 1
         },
         {
-          "option": "8080:443/tcp",
-          "answer": "8080"
+          "option": "250m",
+          "answer": 16
         },
         {
-          "option": "127.0.0.1:80:81",
-          "answer": "80"
+          "option": "800m",
+          "answer": 5
         },
         {
-          "option": "80:80/udp",
-          "answer": "80"
+          "option": "1.5",
+          "answer": 2
         },
         {
-          "option": "443:8443",
-          "answer": "443"
+          "option": "1",
+          "answer": 4
         },
         {
-          "option": "8080:8081",
-          "answer": "8080"
+          "option": "0.5",
+          "answer": 8
         },
         {
-          "option": "8080:80",
-          "answer": "8080"
+          "option": "125m",
+          "answer": 32
         },
         {
-          "option": "443:443",
-          "answer": "443"
+          "option": "5",
+          "answer": 0
         }
       ]
     },
     {
-      "id": "01MA88M2ZW01BEX2C9ZNC8FKS3",
+      "id": "01MADVP3DYF792520S4KTSXV0W",
+      "type": "open",
+      "question": "¿En qué país está esta región de AWS?",
+      "items": [
+        {
+          "option": "ap-northeast-2",
+          "answer": "Corea del Sur"
+        },
+        {
+          "option": "af-south-1",
+          "answer": "Sudáfrica"
+        },
+        {
+          "option": "ap-south-1",
+          "answer": "India"
+        },
+        {
+          "option": "eu-central-2",
+          "answer": "Suiza"
+        },
+        {
+          "option": "sa-east-1",
+          "answer": "Brasil"
+        },
+        {
+          "option": "ap-southeast-2",
+          "answer": "Australia"
+        },
+        {
+          "option": "eu-north-1",
+          "answer": "Suecia"
+        },
+        {
+          "option": "eu-west-3",
+          "answer": "Francia"
+        },
+        {
+          "option": "me-central-1",
+          "answer": "Emiratos Árabes Unidos"
+        },
+        {
+          "option": "ca-west-1",
+          "answer": "Canadá"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWF55VHS263HDY78QG",
       "type": "truth",
-      "question": "¿Es una clave raíz de la especificación Compose?",
+      "question": "¿Es cierta esta afirmación sobre Dockerfiles para contenedores Linux?",
       "items": [
         {
-          "option": "ports",
+          "option": "Puede haber un ARG antes del primer FROM",
+          "answer": true
+        },
+        {
+          "option": "WORKDIR puede crear un directorio",
+          "answer": true
+        },
+        {
+          "option": "Cambiar solo el mtime invalida la caché de COPY",
           "answer": false
         },
         {
-          "option": "restart",
+          "option": "Solo se aplica el último CMD de cada etapa",
+          "answer": true
+        },
+        {
+          "option": "Puede haber varias líneas FROM",
+          "answer": true
+        },
+        {
+          "option": "ADD puede descomprimir un tar local",
+          "answer": true
+        },
+        {
+          "option": "EXPOSE publica el puerto en el host",
           "answer": false
         },
         {
-          "option": "volumes",
-          "answer": true
-        },
-        {
-          "option": "name",
-          "answer": true
-        },
-        {
-          "option": "services",
-          "answer": true
-        },
-        {
-          "option": "configs",
-          "answer": true
-        },
-        {
-          "option": "depends_on",
+          "option": "RUN se ejecuta en cada arranque del contenedor",
           "answer": false
         },
         {
-          "option": "secrets",
+          "option": "COPY puede leer de otra imagen",
           "answer": true
         },
         {
-          "option": "build",
+          "option": "USER cambia el dueño de los archivos existentes",
           "answer": false
-        },
-        {
-          "option": "networks",
-          "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M2ZWK6Q3CJK1HF2H2ZKR",
-      "type": "choice",
-      "question": "¿Qué ecosistema define este archivo u objeto?",
-      "choices": [
-        "Docker",
-        "Helm",
-        "Kustomize",
-        "Terraform",
-        "Go"
-      ],
-      "items": [
-        {
-          "option": "Dockerfile",
-          "answer": "Docker"
-        },
-        {
-          "option": "terraform.tfstate",
-          "answer": "Terraform"
-        },
-        {
-          "option": "kustomization.yaml",
-          "answer": "Kustomize"
-        },
-        {
-          "option": "Chart.lock",
-          "answer": "Helm"
-        },
-        {
-          "option": "go.sum",
-          "answer": "Go"
-        },
-        {
-          "option": "Chart.yaml",
-          "answer": "Helm"
-        },
-        {
-          "option": "go.mod",
-          "answer": "Go"
-        },
-        {
-          "option": ".dockerignore",
-          "answer": "Docker"
-        },
-        {
-          "option": "configMapGenerator",
-          "answer": "Kustomize"
-        },
-        {
-          "option": ".terraform.lock.hcl",
-          "answer": "Terraform"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWQ1SG7Y2BQRVG91Y3",
-      "type": "choice",
-      "question": "¿Qué nube ofrece estos bases de datos gestionadas?",
-      "choices": [
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "items": [
-        {
-          "option": "DynamoDB",
-          "answer": "AWS"
-        },
-        {
-          "option": "Redshift",
-          "answer": "AWS"
-        },
-        {
-          "option": "SQL Managed Instance",
-          "answer": "Azure"
-        },
-        {
-          "option": "Cosmos DB",
-          "answer": "Azure"
-        },
-        {
-          "option": "BigQuery",
-          "answer": "GCP"
-        },
-        {
-          "option": "Spanner",
-          "answer": "GCP"
-        },
-        {
-          "option": "Aurora",
-          "answer": "AWS"
-        },
-        {
-          "option": "AlloyDB",
-          "answer": "GCP"
-        },
-        {
-          "option": "Neptune",
-          "answer": "AWS"
-        },
-        {
-          "option": "Firestore",
-          "answer": "GCP"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW83DBYFH7603208QW",
-      "type": "choice",
-      "question": "¿Qué nube ofrece estos productos de cómputo?",
-      "choices": [
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "items": [
-        {
-          "option": "VM Scale Sets",
-          "answer": "Azure"
-        },
-        {
-          "option": "Elastic Beanstalk",
-          "answer": "AWS"
-        },
-        {
-          "option": "Container Instances (ACI)",
-          "answer": "Azure"
-        },
-        {
-          "option": "Lambda",
-          "answer": "AWS"
-        },
-        {
-          "option": "App Engine",
-          "answer": "GCP"
-        },
-        {
-          "option": "Cloud Run",
-          "answer": "GCP"
-        },
-        {
-          "option": "App Service",
-          "answer": "Azure"
-        },
-        {
-          "option": "Compute Engine",
-          "answer": "GCP"
-        },
-        {
-          "option": "Fargate",
-          "answer": "AWS"
-        },
-        {
-          "option": "EC2",
-          "answer": "AWS"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWZSEBXFRR703W1PVP",
-      "type": "choice",
-      "question": "¿Qué nube ofrece estos productos de almacenamiento?",
-      "choices": [
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "items": [
-        {
-          "option": "S3",
-          "answer": "AWS"
-        },
-        {
-          "option": "Persistent Disk",
-          "answer": "GCP"
-        },
-        {
-          "option": "Managed Disks",
-          "answer": "Azure"
-        },
-        {
-          "option": "Filestore",
-          "answer": "GCP"
-        },
-        {
-          "option": "EFS",
-          "answer": "AWS"
-        },
-        {
-          "option": "Blob Storage",
-          "answer": "Azure"
-        },
-        {
-          "option": "EBS",
-          "answer": "AWS"
-        },
-        {
-          "option": "S3 Glacier",
-          "answer": "AWS"
-        },
-        {
-          "option": "Cloud Storage (GCS)",
-          "answer": "GCP"
-        },
-        {
-          "option": "Data Lake Storage Gen2",
-          "answer": "Azure"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWP1XGX3M3JFBM1ZT2",
-      "type": "choice",
-      "question": "¿Qué nube ofrece estos servicios de red?",
-      "choices": [
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "items": [
-        {
-          "option": "CloudFront",
-          "answer": "AWS"
-        },
-        {
-          "option": "Route 53",
-          "answer": "AWS"
-        },
-        {
-          "option": "Cloud Interconnect",
-          "answer": "GCP"
-        },
-        {
-          "option": "Cloud DNS",
-          "answer": "GCP"
-        },
-        {
-          "option": "Cloud CDN",
-          "answer": "GCP"
-        },
-        {
-          "option": "Traffic Manager",
-          "answer": "Azure"
-        },
-        {
-          "option": "ExpressRoute",
-          "answer": "Azure"
-        },
-        {
-          "option": "Direct Connect",
-          "answer": "AWS"
-        },
-        {
-          "option": "Front Door",
-          "answer": "Azure"
-        },
-        {
-          "option": "Global Accelerator",
-          "answer": "AWS"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWAA7XF8NEJDAQHRZN",
+      "id": "01MA88M2ZWHD3CG8BJ0Z1AQ1CC",
       "type": "open",
-      "question": "Identifica el servicio de GCP por su función.",
+      "question": "¿Qué componente de Kubernetes corresponde a cada pista?",
       "items": [
         {
-          "option": "Temas y suscripciones asíncronos",
-          "answer": "Pub/Sub"
+          "option": "En modo iptables dirige el tráfico de los Services",
+          "answer": "kube-proxy"
         },
         {
-          "option": "Apache Airflow gestionado",
-          "answer": "Cloud Composer"
+          "option": "Complemento DNS habitual escrito en Go",
+          "answer": "CoreDNS"
         },
         {
-          "option": "Apache Beam gestionado",
-          "answer": "Dataflow"
+          "option": "Atiende las peticiones REST de kubectl",
+          "answer": "kube-apiserver"
         },
         {
-          "option": "Hadoop y Spark gestionados",
-          "answer": "Dataproc"
+          "option": "Ejecuta plugins de admisión antes de guardar objetos",
+          "answer": "kube-apiserver"
         },
         {
-          "option": "Columnas anchas compatibles con HBase",
-          "answer": "Bigtable"
+          "option": "Aloja controladores externos del proveedor de nube",
+          "answer": "cloud-controller-manager"
         },
         {
-          "option": "MySQL, PostgreSQL y SQL Server gestionados",
-          "answer": "Cloud SQL"
+          "option": "Puntúa los nodos candidatos para un Pod nuevo",
+          "answer": "kube-scheduler"
         },
         {
-          "option": "BD relacional global con TrueTime",
-          "answer": "Spanner"
+          "option": "Lee los manifiestos de Pods estáticos del nodo",
+          "answer": "kubelet"
         },
         {
-          "option": "Redis / Memcached gestionado",
-          "answer": "Memorystore"
+          "option": "Ejecuta el controlador integrado de Jobs",
+          "answer": "kube-controller-manager"
         },
         {
-          "option": "Almacén analítico sin servidor",
-          "answer": "BigQuery"
+          "option": "Pide al motor que arranque los contenedores del Pod",
+          "answer": "kubelet"
         },
         {
-          "option": "Kubernetes gestionado",
-          "answer": "GKE"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWVYFBBVTG7SXNEYRQ",
-      "type": "choice",
-      "question": "Compute Engine de GCP: ¿qué alcance tiene este recurso?",
-      "choices": [
-        "Global",
-        "Regional",
-        "Zonal"
-      ],
-      "items": [
-        {
-          "option": "Cloud Router",
-          "answer": "Regional"
-        },
-        {
-          "option": "SSD local",
-          "answer": "Zonal"
-        },
-        {
-          "option": "Ruta VPC",
-          "answer": "Global"
-        },
-        {
-          "option": "Subred",
-          "answer": "Regional"
-        },
-        {
-          "option": "Red VPC",
-          "answer": "Global"
-        },
-        {
-          "option": "Instancia de VM",
-          "answer": "Zonal"
-        },
-        {
-          "option": "Gateway Cloud NAT",
-          "answer": "Regional"
-        },
-        {
-          "option": "Regla de firewall VPC",
-          "answer": "Global"
-        },
-        {
-          "option": "Grupo de instancias no gestionado",
-          "answer": "Zonal"
-        },
-        {
-          "option": "Imagen personalizada",
-          "answer": "Global"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWKVM681TF38RVHS5G",
-      "type": "open",
-      "question": "Desarrolla la sigla de AWS en inglés.",
-      "items": [
-        {
-          "option": "SQS",
-          "answer": "Simple Queue Service"
-        },
-        {
-          "option": "EKS",
-          "answer": "Elastic Kubernetes Service"
-        },
-        {
-          "option": "EFS",
-          "answer": "Elastic File System"
-        },
-        {
-          "option": "RDS",
-          "answer": "Relational Database Service"
-        },
-        {
-          "option": "IAM",
-          "answer": "Identity and Access Management"
-        },
-        {
-          "option": "S3",
-          "answer": "Simple Storage Service"
-        },
-        {
-          "option": "ECS",
-          "answer": "Elastic Container Service"
-        },
-        {
-          "option": "EBS",
-          "answer": "Elastic Block Store"
-        },
-        {
-          "option": "SNS",
-          "answer": "Simple Notification Service"
-        },
-        {
-          "option": "EC2",
-          "answer": "Elastic Compute Cloud"
+          "option": "Guarda el estado del clúster en pares clave-valor",
+          "answer": "etcd"
         }
       ]
     },
     {
       "id": "01MA88M2ZWTG6DJJ3JCMXFNZPP",
       "type": "choice",
-      "question": "¿Qué interfaz de almacenamiento ofrece?",
+      "question": "¿Qué modelo de almacenamiento pide esta carga en la nube?",
       "choices": [
-        "Objetos",
         "Bloques",
-        "Archivos"
+        "Archivos",
+        "Objetos"
       ],
       "items": [
         {
-          "option": "Data Lake Storage Gen2",
+          "option": "Subidas multimedia por URL prefirmadas de S3",
+          "answer": "Objetos"
+        },
+        {
+          "option": "Bucket con reglas para retirar versiones antiguas",
+          "answer": "Objetos"
+        },
+        {
+          "option": "Directorios personales compartidos por NFS",
           "answer": "Archivos"
         },
         {
-          "option": "Amazon S3",
+          "option": "Bucket de fotos con una clave por subida",
           "answer": "Objetos"
         },
         {
-          "option": "Azure Blob",
+          "option": "Disco virtual para particionar con fdisk",
+          "answer": "Bloques"
+        },
+        {
+          "option": "Volumen de arranque conectado como disco en bruto",
+          "answer": "Bloques"
+        },
+        {
+          "option": "Archivo histórico accesible por GET de S3",
           "answer": "Objetos"
         },
         {
-          "option": "Filestore",
+          "option": "Carpeta de oficina compartida por SMB",
           "answer": "Archivos"
         },
         {
-          "option": "Managed Disks",
-          "answer": "Bloques"
-        },
-        {
-          "option": "EBS",
-          "answer": "Bloques"
-        },
-        {
-          "option": "MinIO",
-          "answer": "Objetos"
-        },
-        {
-          "option": "Hyperdisk",
-          "answer": "Bloques"
-        },
-        {
-          "option": "GCS",
-          "answer": "Objetos"
-        },
-        {
-          "option": "EFS",
+          "option": "Recurso POSIX compartido por una granja de render",
           "answer": "Archivos"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWFC4X20X98JK9F2A6",
-      "type": "open",
-      "question": "Indica el servicio de Kubernetes gestionado o su sigla.",
-      "items": [
-        {
-          "option": "DigitalOcean",
-          "answer": "DOKS"
         },
         {
-          "option": "IBM Cloud",
-          "answer": "IKS"
-        },
-        {
-          "option": "Google Cloud",
-          "answer": "GKE"
-        },
-        {
-          "option": "Huawei Cloud",
-          "answer": "CCE"
-        },
-        {
-          "option": "Linode",
-          "answer": "LKE"
-        },
-        {
-          "option": "Tencent Cloud",
-          "answer": "TKE"
-        },
-        {
-          "option": "Microsoft Azure",
-          "answer": "AKS"
-        },
-        {
-          "option": "AWS",
-          "answer": "EKS"
-        },
-        {
-          "option": "Oracle Cloud",
-          "answer": "OKE"
-        },
-        {
-          "option": "Alibaba Cloud",
-          "answer": "ACK"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWMKYK5T7C60CM4BQ9",
-      "type": "truth",
-      "question": "¿Es un código de región comercial de AWS?",
-      "items": [
-        {
-          "option": "us-east1",
-          "answer": false
-        },
-        {
-          "option": "eu-south-2",
-          "answer": true
-        },
-        {
-          "option": "eu-west-3",
-          "answer": true
-        },
-        {
-          "option": "ap-northeast-1",
-          "answer": true
-        },
-        {
-          "option": "europe-west1",
-          "answer": false
-        },
-        {
-          "option": "us-east-1a",
-          "answer": false
-        },
-        {
-          "option": "ca-central-1",
-          "answer": true
-        },
-        {
-          "option": "sa-east-1",
-          "answer": true
-        },
-        {
-          "option": "us-east-1",
-          "answer": true
-        },
-        {
-          "option": "eastus2",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW949TF7KZSGPW45NY",
-      "type": "truth",
-      "question": "¿Es un ID de región de Google Cloud y no una zona?",
-      "items": [
-        {
-          "option": "eu-central-1",
-          "answer": false
-        },
-        {
-          "option": "europe-southwest1",
-          "answer": true
-        },
-        {
-          "option": "us-central1-a",
-          "answer": false
-        },
-        {
-          "option": "us-central1",
-          "answer": true
-        },
-        {
-          "option": "southamerica-east1",
-          "answer": true
-        },
-        {
-          "option": "europe-west4",
-          "answer": true
-        },
-        {
-          "option": "asia-east1",
-          "answer": true
-        },
-        {
-          "option": "asia-east1-c",
-          "answer": false
-        },
-        {
-          "option": "westus",
-          "answer": false
-        },
-        {
-          "option": "europe-west4-b",
-          "answer": false
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZW9DJYJYBG640VTARQ",
-      "type": "open",
-      "question": "¿Qué subcomando de terraform hace esto?",
-      "items": [
-        {
-          "option": "Validar configuración",
-          "answer": "validate"
-        },
-        {
-          "option": "Desmarcar recurso tainted",
-          "answer": "untaint"
-        },
-        {
-          "option": "Formatear HCL",
-          "answer": "fmt"
-        },
-        {
-          "option": "Ejecutar plan",
-          "answer": "apply"
-        },
-        {
-          "option": "Inicializar directorio",
-          "answer": "init"
-        },
-        {
-          "option": "Mostrar dependencias en DOT",
-          "answer": "graph"
-        },
-        {
-          "option": "REPL de expresiones",
-          "answer": "console"
-        },
-        {
-          "option": "Eliminar recursos gestionados",
-          "answer": "destroy"
-        },
-        {
-          "option": "Prever cambios",
-          "answer": "plan"
-        },
-        {
-          "option": "Leer valores de salida",
-          "answer": "output"
+          "option": "LUN que recibe una máquina virtual por iSCSI",
+          "answer": "Bloques"
         }
       ]
     },
     {
       "id": "01MA88M2ZWYZ3VFRZWKC3G37EZ",
       "type": "truth",
-      "question": "¿Es un bloque de nivel superior de Terraform?",
+      "question": "¿Puede ir este bloque en el nivel superior de un archivo .tf de Terraform 1.9?",
       "items": [
         {
-          "option": "depends_on",
+          "option": "provider",
+          "answer": true
+        },
+        {
+          "option": "required_providers",
           "answer": false
+        },
+        {
+          "option": "moved",
+          "answer": true
+        },
+        {
+          "option": "check",
+          "answer": true
+        },
+        {
+          "option": "connection",
+          "answer": false
+        },
+        {
+          "option": "removed",
+          "answer": true
         },
         {
           "option": "backend",
           "answer": false
         },
         {
-          "option": "output",
-          "answer": true
-        },
-        {
-          "option": "module",
-          "answer": true
-        },
-        {
-          "option": "data",
+          "option": "import",
           "answer": true
         },
         {
@@ -1610,364 +670,1245 @@
           "answer": true
         },
         {
-          "option": "resource",
-          "answer": true
-        },
-        {
-          "option": "lifecycle",
-          "answer": false
-        },
-        {
-          "option": "provisioner",
-          "answer": false
-        },
-        {
-          "option": "variable",
+          "option": "module",
           "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M2ZW9SH4HF5QHDSK8JE3",
-      "type": "choice",
-      "question": "Terraform: ¿a qué categoría pertenece la referencia?",
-      "choices": [
-        "Entrada",
-        "Local",
-        "Módulo",
-        "Fuente de datos",
-        "Recurso gestionado"
-      ],
-      "items": [
-        {
-          "option": "module.net.id",
-          "answer": "Módulo"
-        },
-        {
-          "option": "data.google_project.p.name",
-          "answer": "Fuente de datos"
-        },
-        {
-          "option": "local.prefix",
-          "answer": "Local"
-        },
-        {
-          "option": "google_compute_network.n.name",
-          "answer": "Recurso gestionado"
-        },
-        {
-          "option": "module.db.host",
-          "answer": "Módulo"
-        },
-        {
-          "option": "var.env",
-          "answer": "Entrada"
-        },
-        {
-          "option": "var.zone",
-          "answer": "Entrada"
-        },
-        {
-          "option": "data.aws_ami.os.id",
-          "answer": "Fuente de datos"
-        },
-        {
-          "option": "aws_vpc.main.id",
-          "answer": "Recurso gestionado"
-        },
-        {
-          "option": "local.tags",
-          "answer": "Local"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWK8YMYCW8459X16GN",
-      "type": "truth",
-      "question": "¿Es una función integrada de Terraform?",
-      "items": [
-        {
-          "option": "toset",
-          "answer": true
-        },
-        {
-          "option": "listappend",
-          "answer": false
-        },
-        {
-          "option": "cidrsubnet",
-          "answer": true
-        },
-        {
-          "option": "strcat",
-          "answer": false
-        },
-        {
-          "option": "templatefile",
-          "answer": true
-        },
-        {
-          "option": "flatten",
-          "answer": true
-        },
-        {
-          "option": "coalesce",
-          "answer": true
-        },
-        {
-          "option": "mapValues",
-          "answer": false
-        },
-        {
-          "option": "jsonparse",
-          "answer": false
-        },
-        {
-          "option": "yamldecode",
-          "answer": true
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZWXW7Y4QCNPD26AV2T",
+      "id": "01MADVP3DXBAXNRGPK2DBG98VE",
       "type": "open",
-      "question": "Terraform: evalúa (omite las comillas).",
+      "question": "¿Cuánto sabes de los orígenes de Kubernetes?",
       "items": [
         {
-          "option": "trimprefix(\"dev-a\",\"dev-\")",
-          "answer": "a"
+          "option": "¿Cuál es su principal lenguaje de programación?",
+          "answer": "Go"
         },
         {
-          "option": "lookup({x=9},\"x\")",
-          "answer": "9"
+          "option": "¿Qué empresa liberó su código?",
+          "answer": "Google"
         },
         {
-          "option": "length([4,5])",
-          "answer": "2"
+          "option": "¿Qué gestor interno de clústeres lo inspiró?",
+          "answer": "Borg"
         },
         {
-          "option": "join(\"-\",[\"a\",\"b\"])",
-          "answer": "a-b"
-        },
-        {
-          "option": "element([1,2],2)",
-          "answer": "1"
-        },
-        {
-          "option": "floor(2.8)",
-          "answer": "2"
-        },
-        {
-          "option": "upper(\"go\")",
-          "answer": "GO"
-        },
-        {
-          "option": "max(8,3)",
+          "option": "¿Qué cifra sustituye letras en su abreviatura?",
           "answer": "8"
         },
         {
-          "option": "ceil(3.1)",
-          "answer": "4"
+          "option": "¿De qué idioma procede el nombre?",
+          "answer": "Griego"
         },
         {
-          "option": "abs(-7)",
+          "option": "¿Qué licencia usa el repositorio principal?",
+          "answer": "Apache 2.0"
+        },
+        {
+          "option": "¿En qué año salió la versión 1.0?",
+          "answer": "2015"
+        },
+        {
+          "option": "¿Cuántos radios tiene el logotipo?",
           "answer": "7"
+        },
+        {
+          "option": "¿Qué representa el logotipo?",
+          "answer": "Timón de barco"
+        },
+        {
+          "option": "¿Qué fundación lo acogió como primer proyecto?",
+          "answer": "CNCF"
         }
       ]
     },
     {
-      "id": "01MA88M2ZWB7HRXG9HSBXRQ5Q4",
-      "type": "truth",
-      "question": "¿Se puede usar dentro de lifecycle de Terraform?",
+      "id": "01MADVP3DXVT6DABT1RHJ411QK",
+      "type": "number",
+      "question": "Docker: ¿cuántos números de puerto distintos publica esta opción -p en el host?",
+      "answerType": "number",
       "items": [
         {
-          "option": "replace_triggered_by",
-          "answer": true
+          "option": "-p 8080-8081:90-91",
+          "answer": 2
         },
         {
-          "option": "provider",
-          "answer": false
+          "option": "-p 10000-10009:10000-10009/udp",
+          "answer": 10
         },
         {
-          "option": "for_each",
-          "answer": false
+          "option": "-p 127.0.0.1:5000-5002:50-52",
+          "answer": 3
         },
         {
-          "option": "prevent_destroy",
-          "answer": true
+          "option": "-p 2000-2020:3000-3020",
+          "answer": 21
         },
         {
-          "option": "postcondition",
-          "answer": true
+          "option": "-p 6000-6015:6000-6015/tcp",
+          "answer": 16
         },
         {
-          "option": "count",
-          "answer": false
+          "option": "-p 443",
+          "answer": 1
         },
         {
-          "option": "depends_on",
-          "answer": false
+          "option": "-p 8080:80",
+          "answer": 1
         },
         {
-          "option": "precondition",
-          "answer": true
+          "option": "-p 7000-7005:7000-7005",
+          "answer": 6
         },
         {
-          "option": "ignore_changes",
-          "answer": true
+          "option": "-p 9000-9003:80-83",
+          "answer": 4
         },
         {
-          "option": "create_before_destroy",
-          "answer": true
+          "option": "-p 8000-8099:80",
+          "answer": 1
         }
       ]
     },
     {
       "id": "01MA88M2ZWAZTPCJQTY6ZE6EFE",
+      "type": "open",
+      "question": "¿Qué herramienta de infraestructura dejó esta pista?",
+      "items": [
+        {
+          "option": "Recetario con recipes/default.rb",
+          "answer": "Chef"
+        },
+        {
+          "option": "configMapGenerator + namePrefix + bases",
+          "answer": "Kustomize"
+        },
+        {
+          "option": "host_vars/ y group_vars/ junto al inventario",
+          "answer": "Ansible"
+        },
+        {
+          "option": "job → group → task → driver",
+          "answer": "Nomad"
+        },
+        {
+          "option": "source \"amazon-ebs\" \"ubuntu\" en base.pkr.hcl",
+          "answer": "Packer"
+        },
+        {
+          "option": "web.auto.tfvars",
+          "answer": "Terraform"
+        },
+        {
+          "option": "Chart.yaml junto a templates/",
+          "answer": "Helm"
+        },
+        {
+          "option": "config.vm.box = \"debian/bookworm64\"",
+          "answer": "Vagrant"
+        },
+        {
+          "option": "StackReference y Output.apply",
+          "answer": "Pulumi"
+        },
+        {
+          "option": "manifests/init.pp",
+          "answer": "Puppet"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW32HXM6GCB09Y8T6G",
+      "type": "truth",
+      "question": "Kubernetes: una vez actualizado el estado, ¿encaja la fase del Pod con la situación?",
+      "items": [
+        {
+          "option": "Pending · aún espera un nodo",
+          "answer": true
+        },
+        {
+          "option": "Running · único contenedor salió con 2, política Never",
+          "answer": false
+        },
+        {
+          "option": "Running · la app arrancó pero aún no está lista",
+          "answer": true
+        },
+        {
+          "option": "Succeeded · aún descarga la primera imagen",
+          "answer": false
+        },
+        {
+          "option": "Succeeded · todos acabaron bien y no se reiniciarán",
+          "answer": true
+        },
+        {
+          "option": "Running · todavía no tiene nodo asignado",
+          "answer": false
+        },
+        {
+          "option": "Pending · todos acabaron con 0, política Never",
+          "answer": false
+        },
+        {
+          "option": "Failed · única app sana y atendiendo peticiones",
+          "answer": false
+        },
+        {
+          "option": "Unknown · no se pudo consultar el estado del nodo",
+          "answer": true
+        },
+        {
+          "option": "Failed · único contenedor salió con 1, política Never",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DXAC6YSY8PV7CKCQGK",
+      "type": "order",
+      "question": "Ordena estas regiones de AWS por año de apertura (1 = la primera en abrir).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "Europa (París)",
+          "answer": 2
+        },
+        {
+          "option": "Oriente Medio (Baréin)",
+          "answer": 4
+        },
+        {
+          "option": "México (centro)",
+          "answer": 10
+        },
+        {
+          "option": "Asia-Pacífico (Bombay)",
+          "answer": 1
+        },
+        {
+          "option": "Asia-Pacífico (Malasia)",
+          "answer": 9
+        },
+        {
+          "option": "Europa (España)",
+          "answer": 7
+        },
+        {
+          "option": "Asia-Pacífico (Yakarta)",
+          "answer": 6
+        },
+        {
+          "option": "África (Ciudad del Cabo)",
+          "answer": 5
+        },
+        {
+          "option": "Europa (Estocolmo)",
+          "answer": 3
+        },
+        {
+          "option": "Israel (Tel Aviv)",
+          "answer": 8
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWWANF7ZTYSST0CJEA",
+      "type": "open",
+      "question": "¿Qué tipo de carga de Kubernetes pondrías en el manifiesto?",
+      "items": [
+        {
+          "option": "Guardar revisiones al desplegar una API sin estado",
+          "answer": "Deployment"
+        },
+        {
+          "option": "Actualizar por etapas una web sin estado",
+          "answer": "Deployment"
+        },
+        {
+          "option": "Terminar 50 tareas con reintentos si fallan",
+          "answer": "Job"
+        },
+        {
+          "option": "Ejecutar un plugin de GPU en cada nodo que se añada",
+          "answer": "DaemonSet"
+        },
+        {
+          "option": "Dar a cada bróker un índice estable",
+          "answer": "StatefulSet"
+        },
+        {
+          "option": "Conservar disco e identidad al mover la réplica 2",
+          "answer": "StatefulSet"
+        },
+        {
+          "option": "Ejecutar un agente de disco por nodo apto",
+          "answer": "DaemonSet"
+        },
+        {
+          "option": "Facturar el primer día de cada mes",
+          "answer": "CronJob"
+        },
+        {
+          "option": "Compartir localhost entre dos contenedores",
+          "answer": "Pod"
+        },
+        {
+          "option": "Hacer una copia de la base de datos cada medianoche",
+          "answer": "CronJob"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DXBZ9D93FC6KBFP1AZ",
+      "type": "open",
+      "question": "Completa el nombre del producto de nube.",
+      "items": [
+        {
+          "option": "Azure … Lake Storage",
+          "answer": "Data"
+        },
+        {
+          "option": "Google … Engine (máquinas virtuales)",
+          "answer": "Compute"
+        },
+        {
+          "option": "Amazon Route …",
+          "answer": "53"
+        },
+        {
+          "option": "Google Cloud … (protección contra ataques web)",
+          "answer": "Armor"
+        },
+        {
+          "option": "Amazon Simple … Service (SES)",
+          "answer": "Email"
+        },
+        {
+          "option": "Elastic … Balancing (AWS)",
+          "answer": "Load"
+        },
+        {
+          "option": "Azure … Door",
+          "answer": "Front"
+        },
+        {
+          "option": "AWS Elastic … (plataforma de apps web)",
+          "answer": "Beanstalk"
+        },
+        {
+          "option": "Google Cloud … (colas de trabajo gestionadas)",
+          "answer": "Tasks"
+        },
+        {
+          "option": "Azure … Vault",
+          "answer": "Key"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DYY0BA8BYYDDVR4Q5T",
+      "type": "truth",
+      "question": "¿Verdadero o falso sobre el estado de Terraform?",
+      "items": [
+        {
+          "option": "El nombre local por defecto es terraform.tfstate",
+          "answer": true
+        },
+        {
+          "option": "Marcar un valor como sensitive lo cifra en el estado",
+          "answer": false
+        },
+        {
+          "option": "Todos los backends admiten bloqueos",
+          "answer": false
+        },
+        {
+          "option": "Una importación puede asociar una VM a una dirección",
+          "answer": true
+        },
+        {
+          "option": "Cada módulo hijo necesita su archivo de estado",
+          "answer": false
+        },
+        {
+          "option": "Un backend puede guardarlo en un bucket de S3",
+          "answer": true
+        },
+        {
+          "option": "Cada espacio de trabajo de la CLI tiene su estado",
+          "answer": true
+        },
+        {
+          "option": "Vincula direcciones de recursos con objetos reales",
+          "answer": true
+        },
+        {
+          "option": "Puede contener contraseñas en texto claro",
+          "answer": true
+        },
+        {
+          "option": "terraform state rm borra el recurso real",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWVYFBBVTG7SXNEYRQ",
       "type": "choice",
-      "question": "¿Qué herramienta de infraestructura usa esta convención?",
+      "question": "En Google Compute Engine, ¿qué alcance tiene este recurso?",
       "choices": [
-        "Terraform",
-        "Ansible",
-        "Pulumi",
-        "Packer",
-        "Vagrant"
+        "Global",
+        "Regional",
+        "Zonal"
       ],
       "items": [
         {
-          "option": "config.vm.box",
-          "answer": "Vagrant"
+          "option": "Regla de cortafuegos de VPC",
+          "answer": "Global"
         },
         {
-          "option": "Builder amazon-ebs",
-          "answer": "Packer"
+          "option": "Imagen de máquina con la configuración de la VM",
+          "answer": "Global"
         },
         {
-          "option": "Pulumi.dev.yaml",
-          "answer": "Pulumi"
+          "option": "IPv4 interna estática de una máquina virtual",
+          "answer": "Regional"
         },
         {
-          "option": "moved {}",
-          "answer": "Terraform"
+          "option": "Grupo de almacenamiento Hyperdisk",
+          "answer": "Zonal"
         },
         {
-          "option": "Vagrantfile",
-          "answer": "Vagrant"
+          "option": "IPv4 externa estática de una máquina virtual",
+          "answer": "Regional"
         },
         {
-          "option": "*.pkr.hcl",
-          "answer": "Packer"
+          "option": "Grupo de instancias no gestionado",
+          "answer": "Zonal"
         },
         {
-          "option": "group_vars/",
-          "answer": "Ansible"
+          "option": "Subred de VPC",
+          "answer": "Regional"
         },
         {
-          "option": "*.tfvars",
-          "answer": "Terraform"
+          "option": "Instantánea estándar de disco",
+          "answer": "Global"
         },
         {
-          "option": "Pulumi.yaml",
-          "answer": "Pulumi"
+          "option": "Tipo de máquina",
+          "answer": "Zonal"
         },
         {
-          "option": "ansible.cfg",
-          "answer": "Ansible"
+          "option": "Imagen de arranque personalizada",
+          "answer": "Global"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DXYTTPJYXN4KEQGF8X",
+      "type": "open",
+      "question": "Problemas en Kubernetes: ¿qué estado o motivo encaja con la pista?",
+      "items": [
+        {
+          "option": "El Job agotó sus reintentos",
+          "answer": "BackoffLimitExceeded"
+        },
+        {
+          "option": "kubectl muestra un Pod en proceso de borrado",
+          "answer": "Terminating"
+        },
+        {
+          "option": "El Deployment no progresó dentro del plazo",
+          "answer": "ProgressDeadlineExceeded"
+        },
+        {
+          "option": "Salida normal tras completar el trabajo (contenedor)",
+          "answer": "Completed"
+        },
+        {
+          "option": "El Job agotó el tiempo de ejecución permitido",
+          "answer": "DeadlineExceeded"
+        },
+        {
+          "option": "Pausas crecientes entre caídas del contenedor",
+          "answer": "CrashLoopBackOff"
+        },
+        {
+          "option": "Pod expulsado para liberar recursos del nodo",
+          "answer": "Evicted"
+        },
+        {
+          "option": "No hay nodo apto (motivo en la condición del Pod)",
+          "answer": "Unschedulable"
+        },
+        {
+          "option": "Pausas crecientes al reintentar descargar la imagen",
+          "answer": "ImagePullBackOff"
+        },
+        {
+          "option": "El kernel mató el contenedor por falta de memoria",
+          "answer": "OOMKilled"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW01BEX2C9ZNC8FKS3",
+      "type": "truth",
+      "question": "En un archivo de Compose, ¿puede ir esta clave directamente bajo un servicio?",
+      "items": [
+        {
+          "option": "env_file",
+          "answer": true
+        },
+        {
+          "option": "healthcheck",
+          "answer": true
+        },
+        {
+          "option": "pull_policy",
+          "answer": true
+        },
+        {
+          "option": "init",
+          "answer": true
+        },
+        {
+          "option": "working_dir",
+          "answer": true
+        },
+        {
+          "option": "dockerfile",
+          "answer": false
+        },
+        {
+          "option": "placement",
+          "answer": false
+        },
+        {
+          "option": "cap_add",
+          "answer": true
+        },
+        {
+          "option": "condition",
+          "answer": false
+        },
+        {
+          "option": "profiles",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW9DJYJYBG640VTARQ",
+      "type": "open",
+      "question": "Completa el comando de Terraform para cada caso: terraform…",
+      "items": [
+        {
+          "option": "Generar una propuesta de cambios para revisar",
+          "answer": "plan"
+        },
+        {
+          "option": "Dar formato a los archivos del directorio actual",
+          "answer": "fmt"
+        },
+        {
+          "option": "Ejecutar un plan guardado",
+          "answer": "apply"
+        },
+        {
+          "option": "Generar un diagrama de dependencias en DOT",
+          "answer": "graph"
+        },
+        {
+          "option": "Primera ejecución: descargar proveedores y módulos",
+          "answer": "init"
+        },
+        {
+          "option": "Comprobar sintaxis y coherencia sin generar un plan",
+          "answer": "validate"
+        },
+        {
+          "option": "Listar las direcciones de recursos del estado",
+          "answer": "state list"
+        },
+        {
+          "option": "Liberar por ID un bloqueo que quedó activo",
+          "answer": "force-unlock"
+        },
+        {
+          "option": "Probar una expresión en modo interactivo",
+          "answer": "console"
+        },
+        {
+          "option": "Mostrar los valores de salida del módulo raíz",
+          "answer": "output"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DX7KJ93AP93213HE7X",
+      "type": "order",
+      "question": "Ordena las solicitudes de memoria en Kubernetes (1 = menos bytes).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "2M",
+          "answer": 5
+        },
+        {
+          "option": "1k",
+          "answer": 3
+        },
+        {
+          "option": "900Mi",
+          "answer": 7
+        },
+        {
+          "option": "400",
+          "answer": 2
+        },
+        {
+          "option": "400m",
+          "answer": 1
+        },
+        {
+          "option": "1G",
+          "answer": 8
+        },
+        {
+          "option": "1024M",
+          "answer": 9
+        },
+        {
+          "option": "1Ki",
+          "answer": 4
+        },
+        {
+          "option": "2Mi",
+          "answer": 6
+        },
+        {
+          "option": "1Gi",
+          "answer": 10
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWFC4X20X98JK9F2A6",
+      "type": "open",
+      "question": "¿Qué proveedor ofrece este servicio de Kubernetes gestionado?",
+      "items": [
+        {
+          "option": "OKE",
+          "answer": "Oracle Cloud Infrastructure"
+        },
+        {
+          "option": "ACK",
+          "answer": "Alibaba Cloud"
+        },
+        {
+          "option": "GKE",
+          "answer": "Google Cloud"
+        },
+        {
+          "option": "DOKS",
+          "answer": "DigitalOcean"
+        },
+        {
+          "option": "AKS",
+          "answer": "Microsoft Azure"
+        },
+        {
+          "option": "MKS",
+          "answer": "OVHcloud"
+        },
+        {
+          "option": "CCE",
+          "answer": "Huawei Cloud"
+        },
+        {
+          "option": "EKS",
+          "answer": "Amazon Web Services"
+        },
+        {
+          "option": "LKE",
+          "answer": "Linode (Akamai)"
+        },
+        {
+          "option": "TKE",
+          "answer": "Tencent Cloud"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DXG8KV31V92BGE2W99",
+      "type": "truth",
+      "question": "¿Verdadero o falso sobre los contenedores de un mismo Pod de Kubernetes?",
+      "items": [
+        {
+          "option": "Cada uno puede tener su propio límite de CPU",
+          "answer": true
+        },
+        {
+          "option": "Comparten el espacio de nombres de red",
+          "answer": true
+        },
+        {
+          "option": "Por defecto ven los procesos de los demás",
+          "answer": false
+        },
+        {
+          "option": "Pueden usar imágenes distintas",
+          "answer": true
+        },
+        {
+          "option": "Cada uno recibe su propia IP de Pod",
+          "answer": false
+        },
+        {
+          "option": "Los init clásicos terminan antes de iniciar las apps",
+          "answer": true
+        },
+        {
+          "option": "Uno puede reiniciarse sin que se detenga otro",
+          "answer": true
+        },
+        {
+          "option": "Se ejecutan en el mismo nodo",
+          "answer": true
+        },
+        {
+          "option": "Comparten la misma capa de escritura del contenedor",
+          "answer": false
+        },
+        {
+          "option": "Pueden montar el mismo emptyDir",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW7XNMN6G3X3Z2ZWSX",
+      "type": "open",
+      "question": "¿Qué instrucción de Dockerfile falta al principio de la línea?",
+      "items": [
+        {
+          "option": "… --interval=10s CMD /bin/check",
+          "answer": "HEALTHCHECK"
+        },
+        {
+          "option": "… SIGQUIT (al apagar)",
+          "answer": "STOPSIGNAL"
+        },
+        {
+          "option": "… alpine:3.20 AS builder",
+          "answer": "FROM"
+        },
+        {
+          "option": "… --from=builder /out/app /bin/app",
+          "answer": "COPY"
+        },
+        {
+          "option": "… RUN make (al compilar la imagen hija)",
+          "answer": "ONBUILD"
+        },
+        {
+          "option": "… [\"/bin/bash\", \"-o\", \"pipefail\", \"-c\"] (intérprete)",
+          "answer": "SHELL"
+        },
+        {
+          "option": "… --checksum=sha256:… https://x.org/a /a",
+          "answer": "ADD"
+        },
+        {
+          "option": "… app:staff (usar este usuario y grupo)",
+          "answer": "USER"
+        },
+        {
+          "option": "… --mount=type=cache,target=/tmp make",
+          "answer": "RUN"
+        },
+        {
+          "option": "… 5353/udp (documentar un puerto)",
+          "answer": "EXPOSE"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZW83DBYFH7603208QW",
+      "type": "choice",
+      "question": "¿Qué proveedor de nube ofrece este producto o función de cómputo?",
+      "choices": [
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "items": [
+        {
+          "option": "App Runner",
+          "answer": "AWS"
+        },
+        {
+          "option": "Tareas de Cloud Run",
+          "answer": "Google Cloud"
+        },
+        {
+          "option": "Plan Premium de Functions",
+          "answer": "Azure"
+        },
+        {
+          "option": "EC2 Dedicated Hosts",
+          "answer": "AWS"
+        },
+        {
+          "option": "Nodos de usuario único",
+          "answer": "Google Cloud"
+        },
+        {
+          "option": "Instancias Graviton",
+          "answer": "AWS"
+        },
+        {
+          "option": "Confidential Space",
+          "answer": "Google Cloud"
+        },
+        {
+          "option": "Lambda SnapStart",
+          "answer": "AWS"
+        },
+        {
+          "option": "Container Apps",
+          "answer": "Azure"
+        },
+        {
+          "option": "Virtual Machine Scale Sets",
+          "answer": "Azure"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DYTA1308KDEC1QDJTW",
+      "type": "number",
+      "question": "Terraform: ¿cuántas instancias de un recurso declara este argumento?",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "for_each = toset([\"eu\",\"us\",\"eu\"])",
+          "answer": 2
+        },
+        {
+          "option": "for_each = {}",
+          "answer": 0
+        },
+        {
+          "option": "count = length(setproduct([\"a\",\"b\"],[1,2,3]))",
+          "answer": 6
+        },
+        {
+          "option": "count = length(range(1, 10, 2))",
+          "answer": 5
+        },
+        {
+          "option": "for_each = { blue = 3, green = 5 }",
+          "answer": 2
+        },
+        {
+          "option": "count = length(compact([\"a\",\"\",\"b\",null,\"c\"]))",
+          "answer": 3
+        },
+        {
+          "option": "count = length([\"x\",\"x\",\"y\",\"y\"])",
+          "answer": 4
+        },
+        {
+          "option": "for_each = toset([\"a\",\"a\",\"a\"])",
+          "answer": 1
+        },
+        {
+          "option": "count = false ? 4 : 0",
+          "answer": 0
+        },
+        {
+          "option": "count = 3",
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWVTBBJ912KR2B1CWN",
+      "type": "open",
+      "question": "¿Qué clave de spec.volumes indica este origen de volumen en Kubernetes?",
+      "items": [
+        {
+          "option": "Etiquetas del Pod como archivos mediante fieldRef",
+          "answer": "downwardAPI"
+        },
+        {
+          "option": "Plugin en línea con driver y volumeAttributes",
+          "answer": "csi"
+        },
+        {
+          "option": "Varios orígenes reunidos en un directorio",
+          "answer": "projected"
+        },
+        {
+          "option": "Directorio de un servidor Unix por el puerto 2049",
+          "answer": "nfs"
+        },
+        {
+          "option": "Montaje directo de un objeto de credenciales TLS",
+          "answer": "secret"
+        },
+        {
+          "option": "Archivos de un objeto de configuración no secreto",
+          "answer": "configMap"
+        },
+        {
+          "option": "Una ruta del propio nodo",
+          "answer": "hostPath"
+        },
+        {
+          "option": "Solicitud propia del Pod creada con volumeClaimTemplate",
+          "answer": "ephemeral"
+        },
+        {
+          "option": "Una solicitud existente indicada con claimName",
+          "answer": "persistentVolumeClaim"
+        },
+        {
+          "option": "Espacio temporal que desaparece con el Pod",
+          "answer": "emptyDir"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DYBEM5HPTNXCMRJKDC",
+      "type": "truth",
+      "question": "¿Coincide esta región de Google Cloud con la ubicación indicada?",
+      "items": [
+        {
+          "option": "australia-southeast2 · Melbourne",
+          "answer": true
+        },
+        {
+          "option": "europe-southwest1 · Milán",
+          "answer": false
+        },
+        {
+          "option": "southamerica-west1 · Santiago",
+          "answer": true
+        },
+        {
+          "option": "asia-south1 · Delhi",
+          "answer": false
+        },
+        {
+          "option": "europe-west1 · Bélgica",
+          "answer": true
+        },
+        {
+          "option": "us-central1 · Iowa",
+          "answer": true
+        },
+        {
+          "option": "us-west1 · California",
+          "answer": false
+        },
+        {
+          "option": "asia-northeast1 · Tokio",
+          "answer": true
+        },
+        {
+          "option": "northamerica-northeast1 · Toronto",
+          "answer": false
+        },
+        {
+          "option": "europe-west3 · Londres",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DYVH34RN17WK7T5AWM",
+      "type": "open",
+      "question": "¿En qué sección de una plantilla de AWS CloudFormation va este elemento?",
+      "items": [
+        {
+          "option": "Comprobaciones que validan combinaciones de entradas",
+          "answer": "Rules"
+        },
+        {
+          "option": "Grupos de parámetros para la consola",
+          "answer": "Metadata"
+        },
+        {
+          "option": "La fecha 2010-09-09 como versión del formato",
+          "answer": "AWSTemplateFormatVersion"
+        },
+        {
+          "option": "Tabla que asocia regiones con ID de imágenes",
+          "answer": "Mappings"
+        },
+        {
+          "option": "Resumen del propósito de la plantilla",
+          "answer": "Description"
+        },
+        {
+          "option": "Valores que se exportan para otras pilas",
+          "answer": "Outputs"
+        },
+        {
+          "option": "Declaración con Type: AWS::S3::Bucket",
+          "answer": "Resources"
+        },
+        {
+          "option": "Pruebas con nombre como IsProduction",
+          "answer": "Conditions"
+        },
+        {
+          "option": "Macros que procesan la plantilla completa",
+          "answer": "Transform"
+        },
+        {
+          "option": "Datos que aporta quien crea la pila",
+          "answer": "Parameters"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZVWFR7H7R8WY6BAXGP",
+      "type": "truth",
+      "question": "En un clúster de Kubernetes, ¿puede repetirse el nombre de este recurso en dos namespaces?",
+      "items": [
+        {
+          "option": "StorageClass",
+          "answer": false
+        },
+        {
+          "option": "PersistentVolume",
+          "answer": false
+        },
+        {
+          "option": "ClusterRoleBinding",
+          "answer": false
+        },
+        {
+          "option": "ResourceQuota",
+          "answer": true
+        },
+        {
+          "option": "PersistentVolumeClaim",
+          "answer": true
+        },
+        {
+          "option": "PriorityClass",
+          "answer": false
+        },
+        {
+          "option": "RoleBinding",
+          "answer": true
+        },
+        {
+          "option": "StatefulSet",
+          "answer": true
+        },
+        {
+          "option": "IngressClass",
+          "answer": false
+        },
+        {
+          "option": "ServiceAccount",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZWKVM681TF38RVHS5G",
+      "type": "open",
+      "question": "¿Qué palabra inglesa representa la letra entre corchetes en este nombre de AWS?",
+      "items": [
+        {
+          "option": "V[P]C",
+          "answer": "Private"
+        },
+        {
+          "option": "E[K]S",
+          "answer": "Kubernetes"
+        },
+        {
+          "option": "[R]DS",
+          "answer": "Relational"
+        },
+        {
+          "option": "[A]WS",
+          "answer": "Amazon"
+        },
+        {
+          "option": "S[Q]S",
+          "answer": "Queue"
+        },
+        {
+          "option": "[I]AM",
+          "answer": "Identity"
+        },
+        {
+          "option": "E[B]S",
+          "answer": "Block"
+        },
+        {
+          "option": "E[F]S",
+          "answer": "File"
+        },
+        {
+          "option": "S[N]S",
+          "answer": "Notification"
+        },
+        {
+          "option": "K[M]S",
+          "answer": "Management"
+        }
+      ]
+    },
+    {
+      "id": "01MADVP3DYE8A7H5W8YVBP9VFH",
+      "type": "order",
+      "question": "Ordena estas instancias de Amazon EC2 por vCPU predeterminadas (1 = menos vCPU).",
+      "answerType": "number",
+      "items": [
+        {
+          "option": "m6i.32xlarge",
+          "answer": 10
+        },
+        {
+          "option": "m5.large",
+          "answer": 2
+        },
+        {
+          "option": "t2.nano",
+          "answer": 1
+        },
+        {
+          "option": "m5a.4xlarge",
+          "answer": 5
+        },
+        {
+          "option": "m6i.24xlarge",
+          "answer": 9
+        },
+        {
+          "option": "m6i.8xlarge",
+          "answer": 6
+        },
+        {
+          "option": "m6i.xlarge",
+          "answer": 3
+        },
+        {
+          "option": "m6g.16xlarge",
+          "answer": 8
+        },
+        {
+          "option": "m7g.2xlarge",
+          "answer": 4
+        },
+        {
+          "option": "m5.12xlarge",
+          "answer": 7
         }
       ]
     },
     {
       "id": "01MA88M2ZXMNXA55THCY2D0V28",
-      "type": "truth",
-      "question": "¿Es una palabra clave de play o tarea de Ansible?",
+      "type": "open",
+      "question": "¿Qué palabra clave de un play o tarea de Ansible usarías para…?",
       "items": [
         {
-          "option": "runs-on",
-          "answer": false
+          "option": "ocultar datos sensibles de la tarea en los registros",
+          "answer": "no_log"
         },
         {
-          "option": "entrypoint",
-          "answer": false
+          "option": "avisar a un manejador si hay cambios",
+          "answer": "notify"
         },
         {
-          "option": "replicas",
-          "answer": false
+          "option": "activar la elevación de privilegios",
+          "answer": "become"
         },
         {
-          "option": "when",
-          "answer": true
+          "option": "activar o desactivar la recogida inicial de datos",
+          "answer": "gather_facts"
         },
         {
-          "option": "terraform",
-          "answer": false
+          "option": "elegir el patrón de inventario del play",
+          "answer": "hosts"
         },
         {
-          "option": "become",
-          "answer": true
+          "option": "ejecutar una tarea solo si se cumple una condición",
+          "answer": "when"
         },
         {
-          "option": "gather_facts",
-          "answer": true
+          "option": "ejecutar un play por lotes de equipos",
+          "answer": "serial"
         },
         {
-          "option": "notify",
-          "answer": true
+          "option": "redefinir qué se considera un fallo",
+          "answer": "failed_when"
         },
         {
-          "option": "hosts",
-          "answer": true
+          "option": "guardar el resultado de una tarea en una variable",
+          "answer": "register"
         },
         {
-          "option": "register",
-          "answer": true
+          "option": "ejecutar la tarea en otro equipo",
+          "answer": "delegate_to"
         }
       ]
     },
     {
-      "id": "01MA88M2ZXSP4WR6CSECD8SGQF",
-      "type": "number",
-      "question": "VM a 0,24 USD/h: ¿coste en dólares para estas horas?",
-      "answerType": "number",
+      "id": "01MA88M2ZV78645X0M1BTTBHST",
+      "type": "open",
+      "question": "¿Qué alias integrado de kubectl get puedes usar para este recurso?",
       "items": [
         {
-          "option": "12",
-          "answer": 2.88
+          "option": "Pod",
+          "answer": "po"
         },
         {
-          "option": "8",
-          "answer": 1.92
+          "option": "ReplicaSet",
+          "answer": "rs"
         },
         {
-          "option": "1",
-          "answer": 0.24
+          "option": "HorizontalPodAutoscaler",
+          "answer": "hpa"
         },
         {
-          "option": "168",
-          "answer": 40.32
+          "option": "StatefulSet",
+          "answer": "sts"
         },
         {
-          "option": "48",
-          "answer": 11.52
+          "option": "ServiceAccount",
+          "answer": "sa"
         },
         {
-          "option": "24",
-          "answer": 5.76
+          "option": "Ingress",
+          "answer": "ing"
         },
         {
-          "option": "10",
-          "answer": 2.4
+          "option": "NetworkPolicy",
+          "answer": "netpol"
         },
         {
-          "option": "5",
-          "answer": 1.2
+          "option": "ConfigMap",
+          "answer": "cm"
         },
         {
-          "option": "100",
-          "answer": 24
+          "option": "DaemonSet",
+          "answer": "ds"
         },
         {
-          "option": "720",
-          "answer": 172.8
+          "option": "PriorityClass",
+          "answer": "pc"
         }
       ]
     },

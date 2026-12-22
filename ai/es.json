@@ -8,148 +8,148 @@
     {
       "id": "01MA88M2ZYDQBSFMAKFKKQFFXS",
       "type": "open",
-      "question": "Desarrolla la sigla de IA en inglés.",
+      "question": "¿Qué palabra inglesa falta en este término de IA?",
       "items": [
         {
-          "option": "VAE",
-          "answer": "Variational Autoencoder"
+          "option": "VAE · Variational …",
+          "answer": "Autoencoder"
         },
         {
-          "option": "AGI",
-          "answer": "Artificial General Intelligence"
+          "option": "RNN · … Neural Network",
+          "answer": "Recurrent"
         },
         {
-          "option": "RNN",
-          "answer": "Recurrent Neural Network"
+          "option": "AGI · Artificial … Intelligence",
+          "answer": "General"
         },
         {
-          "option": "CNN",
-          "answer": "Convolutional Neural Network"
+          "option": "LSTM · Long Short-Term …",
+          "answer": "Memory"
         },
         {
-          "option": "LSTM",
-          "answer": "Long Short-Term Memory"
+          "option": "CNN · … Neural Network",
+          "answer": "Convolutional"
         },
         {
-          "option": "GAN",
-          "answer": "Generative Adversarial Network"
+          "option": "GAN · Generative … Network",
+          "answer": "Adversarial"
         },
         {
-          "option": "LLM",
-          "answer": "Large Language Model"
+          "option": "MLP · Multilayer …",
+          "answer": "Perceptron"
         },
         {
-          "option": "NLP",
-          "answer": "Natural Language Processing"
+          "option": "RAG · …-Augmented Generation",
+          "answer": "Retrieval"
         },
         {
-          "option": "MLP",
-          "answer": "Multilayer Perceptron"
+          "option": "LLM · Large … Model",
+          "answer": "Language"
         },
         {
-          "option": "RAG",
-          "answer": "Retrieval-Augmented Generation"
+          "option": "NLP · Natural Language …",
+          "answer": "Processing"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYN2EA76YDKZW105FW",
-      "type": "open",
-      "question": "Da la abreviatura de cada término de LLM.",
+      "id": "01MADVDS3GYXHHYCZ2VV4FFAM4",
+      "type": "truth",
+      "question": "¿Es una de las diez categorías de imágenes del conjunto original CIFAR-10?",
       "items": [
         {
-          "option": "Supervised Fine-Tuning",
-          "answer": "SFT"
+          "option": "Barco",
+          "answer": true
         },
         {
-          "option": "Low-Rank Adaptation",
-          "answer": "LoRA"
+          "option": "Conejo",
+          "answer": false
         },
         {
-          "option": "Byte Pair Encoding",
-          "answer": "BPE"
+          "option": "Rana",
+          "answer": true
         },
         {
-          "option": "Chain of Thought",
-          "answer": "CoT"
+          "option": "Tren",
+          "answer": false
         },
         {
-          "option": "Reinforcement Learning from Human Feedback",
-          "answer": "RLHF"
+          "option": "Ciervo",
+          "answer": true
         },
         {
-          "option": "Bidirectional Encoder Representations from Transformers",
-          "answer": "BERT"
+          "option": "Gato",
+          "answer": true
         },
         {
-          "option": "Model Context Protocol",
-          "answer": "MCP"
+          "option": "Camión",
+          "answer": true
         },
         {
-          "option": "Direct Preference Optimization",
-          "answer": "DPO"
+          "option": "Pájaro",
+          "answer": true
         },
         {
-          "option": "Mixture of Experts",
-          "answer": "MoE"
+          "option": "Pez",
+          "answer": false
         },
         {
-          "option": "Generative Pre-trained Transformer",
-          "answer": "GPT"
+          "option": "Bicicleta",
+          "answer": false
         }
       ]
     },
     {
       "id": "01MA88M2ZY2A67XJ20AT1Z3XD2",
       "type": "open",
-      "question": "¿Qué organización presentó esta familia de modelos?",
+      "question": "¿Qué empresa lanzó estos dos productos de IA?",
       "items": [
         {
-          "option": "Command R",
-          "answer": "Cohere"
-        },
-        {
-          "option": "Claude",
-          "answer": "Anthropic"
-        },
-        {
-          "option": "Qwen",
-          "answer": "Alibaba"
-        },
-        {
-          "option": "ERNIE",
-          "answer": "Baidu"
-        },
-        {
-          "option": "GPT-4",
+          "option": "Whisper + DALL·E",
           "answer": "OpenAI"
         },
         {
-          "option": "Llama",
+          "option": "Llama 3 + Segment Anything",
           "answer": "Meta"
         },
         {
-          "option": "Gemini",
-          "answer": "Google DeepMind"
-        },
-        {
-          "option": "Mixtral",
+          "option": "Mixtral 8x7B + Codestral",
           "answer": "Mistral AI"
         },
         {
-          "option": "Phi",
+          "option": "Gemini 1.5 + Gemma",
+          "answer": "Google"
+        },
+        {
+          "option": "Qwen2 + QwQ-32B",
+          "answer": "Alibaba"
+        },
+        {
+          "option": "Phi-3 + Florence-2",
           "answer": "Microsoft"
         },
         {
-          "option": "Grok",
+          "option": "Grok-2 + Grok-1",
           "answer": "xAI"
+        },
+        {
+          "option": "ERNIE 4.0 + ERNIE Bot",
+          "answer": "Baidu"
+        },
+        {
+          "option": "Command R + Embed v3",
+          "answer": "Cohere"
+        },
+        {
+          "option": "Claude Opus 4 + Claude 3 Haiku",
+          "answer": "Anthropic"
         }
       ]
     },
     {
       "id": "01MA88M2ZYC4MC6XW9VHQWKATC",
       "type": "choice",
-      "question": "¿Qué paradigma de aprendizaje se describe?",
+      "question": "¿Qué tipo de aprendizaje utiliza el sistema en cada caso?",
       "choices": [
         "Supervisado",
         "No supervisado",
@@ -157,328 +157,170 @@
       ],
       "items": [
         {
-          "option": "Regresión con objetivos etiquetados",
-          "answer": "Supervisado"
-        },
-        {
-          "option": "Robot aprende con recompensas",
-          "answer": "Por refuerzo"
-        },
-        {
-          "option": "K-means sobre vectores sin etiquetas",
+          "option": "Descubre temas en noticias sin etiquetar",
           "answer": "No supervisado"
         },
         {
-          "option": "Predecir precios de venta conocidos",
-          "answer": "Supervisado"
-        },
-        {
-          "option": "Agrupación DBSCAN",
+          "option": "Busca patrones de compra con k-means",
           "answer": "No supervisado"
         },
         {
-          "option": "Ajustar clases de imagen etiquetadas",
-          "answer": "Supervisado"
-        },
-        {
-          "option": "Política aprende con puntos del juego",
+          "option": "Un dron gana puntos por aterrizar con suavidad",
           "answer": "Por refuerzo"
         },
         {
-          "option": "Ejemplos de spam etiquetados",
+          "option": "Ajusta una curva a precios de venta de viviendas",
           "answer": "Supervisado"
         },
         {
-          "option": "Q-learning",
+          "option": "Un bot de ajedrez cambia de táctica al ganar o perder",
           "answer": "Por refuerzo"
         },
         {
-          "option": "PCA sin etiquetas",
+          "option": "Asocia radiografías con diagnósticos médicos",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Imita al pianista con partituras y sus grabaciones",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Reduce dimensiones con PCA en datos de sensores",
           "answer": "No supervisado"
+        },
+        {
+          "option": "Aprende de correos marcados como spam o legítimos",
+          "answer": "Supervisado"
+        },
+        {
+          "option": "Aprende rutas con una penalización por cada desvío",
+          "answer": "Por refuerzo"
         }
       ]
     },
     {
-      "id": "01MA88M2ZY4HYWY9NPPDNRWEF9",
-      "type": "choice",
-      "question": "¿Qué tipo de predicción se pide?",
-      "choices": [
-        "Clasificación",
-        "Regresión",
-        "Agrupamiento"
-      ],
-      "items": [
-        {
-          "option": "Spam o legítimo",
-          "answer": "Clasificación"
-        },
-        {
-          "option": "Descubrir segmentos de clientes",
-          "answer": "Agrupamiento"
-        },
-        {
-          "option": "Precio en euros",
-          "answer": "Regresión"
-        },
-        {
-          "option": "Agrupar artículos sin etiquetas",
-          "answer": "Agrupamiento"
-        },
-        {
-          "option": "Fraude sí/no",
-          "answer": "Clasificación"
-        },
-        {
-          "option": "Latencia en ms",
-          "answer": "Regresión"
-        },
-        {
-          "option": "Gato o perro",
-          "answer": "Clasificación"
-        },
-        {
-          "option": "Identificar idioma",
-          "answer": "Clasificación"
-        },
-        {
-          "option": "Descubrir grupos de canciones",
-          "answer": "Agrupamiento"
-        },
-        {
-          "option": "Temperatura de mañana",
-          "answer": "Regresión"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYN0DX653TCPPPG91J",
-      "type": "choice",
-      "question": "Clasificador binario: real → predicho. ¿Qué resultado?",
-      "choices": [
-        "TP",
-        "TN",
-        "FP",
-        "FN"
-      ],
-      "items": [
-        {
-          "option": "0 → 0",
-          "answer": "TN"
-        },
-        {
-          "option": "− → +",
-          "answer": "FP"
-        },
-        {
-          "option": "+ → +",
-          "answer": "TP"
-        },
-        {
-          "option": "1 → 0",
-          "answer": "FN"
-        },
-        {
-          "option": "0 → 1",
-          "answer": "FP"
-        },
-        {
-          "option": "True → False",
-          "answer": "FN"
-        },
-        {
-          "option": "False → True",
-          "answer": "FP"
-        },
-        {
-          "option": "− → −",
-          "answer": "TN"
-        },
-        {
-          "option": "+ → −",
-          "answer": "FN"
-        },
-        {
-          "option": "1 → 1",
-          "answer": "TP"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYCZ10F0M2W0YQFC0R",
-      "type": "choice",
-      "question": "¿Qué métrica de clasificación binaria es?",
-      "choices": [
-        "Precisión",
-        "Sensibilidad",
-        "Especificidad",
-        "Exactitud",
-        "F1"
-      ],
-      "items": [
-        {
-          "option": "TNR",
-          "answer": "Especificidad"
-        },
-        {
-          "option": "1 − tasa de error",
-          "answer": "Exactitud"
-        },
-        {
-          "option": "2PR/(P+R)",
-          "answer": "F1"
-        },
-        {
-          "option": "2TP/(2TP+FP+FN)",
-          "answer": "F1"
-        },
-        {
-          "option": "TP/(TP+FN)",
-          "answer": "Sensibilidad"
-        },
-        {
-          "option": "TN/(TN+FP)",
-          "answer": "Especificidad"
-        },
-        {
-          "option": "TPR",
-          "answer": "Sensibilidad"
-        },
-        {
-          "option": "TP/(TP+FP)",
-          "answer": "Precisión"
-        },
-        {
-          "option": "PPV",
-          "answer": "Precisión"
-        },
-        {
-          "option": "(TP+TN)/N",
-          "answer": "Exactitud"
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYNVPKHN568W675GWH",
-      "type": "number",
-      "question": "Cantidades TP / FP: ¿precisión en porcentaje?",
+      "id": "01MADVDS3GMAW6S1XAJ62EYDPW",
+      "type": "order",
+      "question": "Ordena estos artículos de IA por su primera aparición en arXiv (1 = el más antiguo).",
       "answerType": "number",
       "items": [
         {
-          "option": "3 / 1",
-          "answer": 75
+          "option": "Deep Residual Learning for Image Recognition",
+          "answer": 3
         },
         {
-          "option": "2 / 6",
-          "answer": 25
+          "option": "Learning Transferable Visual Models… (CLIP)",
+          "answer": 8
         },
         {
-          "option": "17 / 3",
-          "answer": 85
+          "option": "Auto-Encoding Variational Bayes",
+          "answer": 1
         },
         {
-          "option": "9 / 1",
-          "answer": 90
+          "option": "Exploring the Limits of Transfer Learning… (T5)",
+          "answer": 6
         },
         {
-          "option": "19 / 1",
-          "answer": 95
+          "option": "Generative Adversarial Networks",
+          "answer": 2
         },
         {
-          "option": "7 / 0",
-          "answer": 100
+          "option": "LLaMA: Open and Efficient Foundation Language Models",
+          "answer": 9
         },
         {
-          "option": "12 / 3",
-          "answer": 80
+          "option": "BERT: Pre-training of Deep Bidirectional Transformers…",
+          "answer": 5
         },
         {
-          "option": "4 / 4",
-          "answer": 50
+          "option": "Attention Is All You Need",
+          "answer": 4
         },
         {
-          "option": "0 / 8",
-          "answer": 0
+          "option": "DeepSeek-V2: A Strong, Economical, and Efficient…",
+          "answer": 10
         },
         {
-          "option": "1 / 4",
-          "answer": 20
+          "option": "Language Models are Few-Shot Learners",
+          "answer": 7
         }
       ]
     },
     {
-      "id": "01MA88M2ZYHWH3SAEBY4TEFMB4",
-      "type": "choice",
-      "question": "Transformer clásico: ¿para qué sirve este componente?",
-      "choices": [
-        "Q",
-        "K",
-        "V",
-        "Codificación posicional",
-        "Máscara causal"
-      ],
+      "id": "01MADVDS3G54Y63CNBT3WGZQDC",
+      "type": "open",
+      "question": "¿En qué juego se enfrentó la IA a rivales humanos?",
       "items": [
         {
-          "option": "Operando izquierdo en QKᵀ",
-          "answer": "Q"
+          "option": "OpenAI Five",
+          "answer": "Dota 2"
         },
         {
-          "option": "Codificar orden de tokens",
-          "answer": "Codificación posicional"
+          "option": "AlphaStar",
+          "answer": "StarCraft II"
         },
         {
-          "option": "Sinusoides del modelo original",
-          "answer": "Codificación posicional"
+          "option": "DeepMind contra Lee Sedol (2016)",
+          "answer": "Go"
         },
         {
-          "option": "Ocultar tokens futuros",
-          "answer": "Máscara causal"
+          "option": "IBM Watson",
+          "answer": "Jeopardy!"
         },
         {
-          "option": "Impedir atención a posiciones posteriores",
-          "answer": "Máscara causal"
+          "option": "Sophy de Sony (carreras de 2021)",
+          "answer": "Gran Turismo Sport"
         },
         {
-          "option": "Vector clave",
-          "answer": "K"
+          "option": "Cicero (Meta)",
+          "answer": "Diplomacy"
         },
         {
-          "option": "Fuente de la suma ponderada",
-          "answer": "V"
+          "option": "Libratus",
+          "answer": "Póquer"
         },
         {
-          "option": "Vector de valor",
-          "answer": "V"
+          "option": "BKG 9.8",
+          "answer": "Backgammon"
         },
         {
-          "option": "Vector de consulta",
-          "answer": "Q"
+          "option": "Chinook",
+          "answer": "Damas inglesas"
         },
         {
-          "option": "Operando transpuesto en QKᵀ",
-          "answer": "K"
+          "option": "Deep Blue",
+          "answer": "Ajedrez"
         }
       ]
     },
     {
       "id": "01MA88M2ZYMRCVHWS6AKKAC4P2",
       "type": "truth",
-      "question": "¿Es una función de activación de redes neuronales?",
+      "question": "¿Clasifica PyTorch 2.8 esta capa de torch.nn como activación no lineal?",
       "items": [
         {
-          "option": "Tanh",
+          "option": "Tanhshrink",
           "answer": true
         },
         {
-          "option": "BatchNorm",
+          "option": "MaxPool2d",
           "answer": false
         },
         {
-          "option": "ReLU",
+          "option": "SiLU",
           "answer": true
         },
         {
-          "option": "AdamW",
+          "option": "LayerNorm",
           "answer": false
+        },
+        {
+          "option": "Softplus",
+          "answer": true
+        },
+        {
+          "option": "PReLU",
+          "answer": true
         },
         {
           "option": "Dropout",
@@ -489,182 +331,449 @@
           "answer": true
         },
         {
-          "option": "Leaky ReLU",
+          "option": "Mish",
           "answer": true
         },
         {
-          "option": "SiLU",
-          "answer": true
-        },
-        {
-          "option": "RMSprop",
-          "answer": false
-        },
-        {
-          "option": "Sigmoid",
+          "option": "Hardtanh",
           "answer": true
         }
       ]
     },
     {
-      "id": "01MA88M2ZYRRJ6RW5CQ1FRPQTF",
-      "type": "truth",
-      "question": "¿Es un optimizador basado en gradientes?",
+      "id": "01MA88M2ZYCZ10F0M2W0YQFC0R",
+      "type": "open",
+      "question": "¿Qué métrica del clasificador se describe? El fraude es la clase positiva.",
       "items": [
         {
-          "option": "Cross-entropy",
+          "option": "Media armónica de precisión y sensibilidad",
+          "answer": "F1"
+        },
+        {
+          "option": "Área bajo la curva ROC",
+          "answer": "AUC-ROC"
+        },
+        {
+          "option": "Media de sensibilidad y especificidad",
+          "answer": "Exactitud equilibrada"
+        },
+        {
+          "option": "Proporción de pagos legítimos aceptados",
+          "answer": "Especificidad"
+        },
+        {
+          "option": "¿Qué proporción de los pagos aceptados son legítimos?",
+          "answer": "Valor predictivo negativo"
+        },
+        {
+          "option": "Proporción de fraudes que pasan inadvertidos",
+          "answer": "Tasa de falsos negativos"
+        },
+        {
+          "option": "¿Qué proporción de los fraudes genera una alerta?",
+          "answer": "Sensibilidad"
+        },
+        {
+          "option": "¿Qué proporción de las alertas son fraudes reales?",
+          "answer": "Precisión"
+        },
+        {
+          "option": "Proporción de aciertos sobre el total",
+          "answer": "Exactitud"
+        },
+        {
+          "option": "Proporción de pagos legítimos que generan una alerta",
+          "answer": "Tasa de falsos positivos"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYHWH3SAEBY4TEFMB4",
+      "type": "open",
+      "question": "En el Transformer base de «Attention Is All You Need» (2017)…",
+      "items": [
+        {
+          "option": "¿Qué activación va entre las dos capas lineales?",
+          "answer": "ReLU"
+        },
+        {
+          "option": "¿Qué dimensión tienen los embeddings?",
+          "answer": "512"
+        },
+        {
+          "option": "¿Qué optimizador usaron los autores?",
+          "answer": "Adam"
+        },
+        {
+          "option": "¿Qué función pasa de puntuaciones a probabilidades?",
+          "answer": "Softmax"
+        },
+        {
+          "option": "¿Qué significa la K de Q, K, V en inglés?",
+          "answer": "Keys"
+        },
+        {
+          "option": "¿Cuántos pasos duró el calentamiento al entrenar?",
+          "answer": "4000"
+        },
+        {
+          "option": "¿Cuántas capas tiene el codificador?",
+          "answer": "6"
+        },
+        {
+          "option": "¿Qué mitad impide atender a tokens futuros?",
+          "answer": "Decodificador"
+        },
+        {
+          "option": "¿Cuántas cabezas hay por bloque de atención?",
+          "answer": "8"
+        },
+        {
+          "option": "¿Qué dos funciones codifican la posición?",
+          "answer": "Seno y coseno"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYN0DX653TCPPPG91J",
+      "type": "choice",
+      "question": "Para un filtro antispam, el spam es positivo. ¿Cómo clasificas el resultado?",
+      "choices": [
+        "Verdadero positivo",
+        "Verdadero negativo",
+        "Falso positivo",
+        "Falso negativo"
+      ],
+      "items": [
+        {
+          "option": "Llega el enlace solicitado para cambiar la contraseña",
+          "answer": "Verdadero negativo"
+        },
+        {
+          "option": "Una factura auténtica acaba en spam",
+          "answer": "Falso positivo"
+        },
+        {
+          "option": "Un boletín al que te suscribiste acaba en spam",
+          "answer": "Falso positivo"
+        },
+        {
+          "option": "El filtro retiene la invitación de una amiga",
+          "answer": "Falso positivo"
+        },
+        {
+          "option": "Se cuela un envío masivo no solicitado",
+          "answer": "Falso negativo"
+        },
+        {
+          "option": "La tarjeta de embarque del vuelo reservado llega bien",
+          "answer": "Verdadero negativo"
+        },
+        {
+          "option": "El filtro bloquea una estafa que pide datos bancarios",
+          "answer": "Verdadero positivo"
+        },
+        {
+          "option": "El filtro bloquea publicidad no solicitada de pastillas",
+          "answer": "Verdadero positivo"
+        },
+        {
+          "option": "Se cuela un aviso de un premio de lotería falso",
+          "answer": "Falso negativo"
+        },
+        {
+          "option": "Un correo de suplantación acaba en spam",
+          "answer": "Verdadero positivo"
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYN2EA76YDKZW105FW",
+      "type": "open",
+      "question": "¿Qué sigla inglesa sobre modelos de lenguaje corresponde a la pista?",
+      "items": [
+        {
+          "option": "Instrucciones con una cadena de pasos de razonamiento",
+          "answer": "CoT"
+        },
+        {
+          "option": "Protocolo de Anthropic para usar herramientas con IA",
+          "answer": "MCP"
+        },
+        {
+          "option": "Modelo de Google de 2018 que predice palabras ocultas",
+          "answer": "BERT"
+        },
+        {
+          "option": "Adapta pesos con dos matrices de bajo rango",
+          "answer": "LoRA"
+        },
+        {
+          "option": "Aprendizaje por refuerzo con valoraciones humanas",
+          "answer": "RLHF"
+        },
+        {
+          "option": "Ajuste fino supervisado con ejemplos etiquetados",
+          "answer": "SFT"
+        },
+        {
+          "option": "Transformer generativo preentrenado de OpenAI",
+          "answer": "GPT"
+        },
+        {
+          "option": "Optimización directa de preferencias de Rafailov",
+          "answer": "DPO"
+        },
+        {
+          "option": "Tokenización que fusiona pares frecuentes",
+          "answer": "BPE"
+        },
+        {
+          "option": "Arquitectura con un enrutador que elige expertos",
+          "answer": "MoE"
+        }
+      ]
+    },
+    {
+      "id": "01MADVDS3HCS6RG6DBE449HGN9",
+      "type": "truth",
+      "question": "¿Representa google-bert/bert-base-uncased esta palabra inglesa con un solo token?",
+      "items": [
+        {
+          "option": "smartphone",
+          "answer": true
+        },
+        {
+          "option": "bitcoin",
           "answer": false
         },
         {
-          "option": "RMSprop",
-          "answer": true
-        },
-        {
-          "option": "BPE",
+          "option": "selfie",
           "answer": false
         },
         {
-          "option": "AdamW",
+          "option": "drone",
           "answer": true
         },
         {
-          "option": "SGD",
+          "option": "twitter",
           "answer": true
         },
         {
-          "option": "K-means",
+          "option": "emoji",
           "answer": false
         },
         {
-          "option": "Softmax",
+          "option": "podcast",
+          "answer": true
+        },
+        {
+          "option": "hacker",
+          "answer": true
+        },
+        {
+          "option": "instagram",
           "answer": false
         },
         {
-          "option": "Lion",
-          "answer": true
-        },
-        {
-          "option": "Adam",
-          "answer": true
-        },
-        {
-          "option": "AdaGrad",
+          "option": "youtube",
           "answer": true
         }
       ]
     },
     {
       "id": "01MA88M2ZYACV1VFEFTJ7C18Z1",
-      "type": "choice",
-      "question": "¿Qué parte de un flujo RAG clásico hace esto?",
-      "choices": [
-        "Segmentación",
-        "Embedding",
-        "Recuperación",
-        "Reordenación",
-        "Generación"
-      ],
+      "type": "open",
+      "question": "¿Cómo se llama este elemento de un sistema de búsqueda documental o RAG?",
       "items": [
         {
-          "option": "Volver a puntuar candidatos",
-          "answer": "Reordenación"
+          "option": "Fórmula clásica de relevancia léxica con k₁ y b",
+          "answer": "BM25"
         },
         {
-          "option": "Convertir consulta en vector",
+          "option": "Referencia de la respuesta a la fuente que la respalda",
+          "answer": "Cita"
+        },
+        {
+          "option": "Límite de tokens compartido por entrada y respuesta",
+          "answer": "Ventana de contexto"
+        },
+        {
+          "option": "Modelo que codifica juntos la consulta y el pasaje",
+          "answer": "Codificador cruzado"
+        },
+        {
+          "option": "Combinar búsqueda por palabras clave y por vectores",
+          "answer": "Búsqueda híbrida"
+        },
+        {
+          "option": "Vector denso que recoge el sentido de un pasaje",
           "answer": "Embedding"
         },
         {
-          "option": "Crear ventanas de texto solapadas",
-          "answer": "Segmentación"
-        },
-        {
-          "option": "Cross-encoder ordena candidatos",
+          "option": "Reordenar los pasajes con un segundo modelo",
           "answer": "Reordenación"
         },
         {
-          "option": "Redactar respuesta final",
-          "answer": "Generación"
+          "option": "Limitar resultados por campos como autor o fecha",
+          "answer": "Filtrado por metadatos"
         },
         {
-          "option": "Codificar documento en vector denso",
-          "answer": "Embedding"
+          "option": "Dividir un manual en fragmentos breves",
+          "answer": "Fragmentación"
         },
         {
-          "option": "Dividir texto largo",
-          "answer": "Segmentación"
-        },
-        {
-          "option": "Buscar top-k en índice",
-          "answer": "Recuperación"
-        },
-        {
-          "option": "Obtener pasajes más cercanos",
-          "answer": "Recuperación"
-        },
-        {
-          "option": "Producir tokens de respuesta",
-          "answer": "Generación"
+          "option": "Texto común a dos fragmentos consecutivos",
+          "answer": "Solapamiento"
         }
       ]
     },
     {
-      "id": "01MA88M2ZY2XNR149A6ARJ3V9Z",
-      "type": "choice",
-      "question": "¿Qué ajuste de decodificación de LLM se describe?",
-      "choices": [
-        "Temperatura",
-        "Top-k",
-        "Top-p",
-        "Máximo de tokens nuevos",
-        "Secuencia de parada"
-      ],
+      "id": "01MADVDS3H6QC0N7CX527XT3E5",
+      "type": "order",
+      "question": "Ordena estos modelos por número de parámetros (1 = el que tiene menos).",
+      "answerType": "number",
       "items": [
         {
-          "option": "Generar como máximo 500 tokens",
-          "answer": "Máximo de tokens nuevos"
+          "option": "GPT-3 Large",
+          "answer": 5
         },
         {
-          "option": "Limitar longitud de salida",
-          "answer": "Máximo de tokens nuevos"
+          "option": "PaLM (el mayor)",
+          "answer": 10
         },
         {
-          "option": "Parar ante una cadena dada",
-          "answer": "Secuencia de parada"
+          "option": "T5 Small",
+          "answer": 1
         },
         {
-          "option": "Escalar logits antes de softmax",
-          "answer": "Temperatura"
+          "option": "Flan-T5 XXL",
+          "answer": 8
         },
         {
-          "option": "Dividir logits por T",
-          "answer": "Temperatura"
+          "option": "GPT-2 XL",
+          "answer": 7
         },
         {
-          "option": "Conservar 50 mejores tokens",
-          "answer": "Top-k"
+          "option": "GPT-3 XL",
+          "answer": 6
         },
         {
-          "option": "Terminar en delimitador",
-          "answer": "Secuencia de parada"
+          "option": "BERT Base",
+          "answer": 2
         },
         {
-          "option": "Número fijo de candidatos",
-          "answer": "Top-k"
+          "option": "GPT-3 (el mayor)",
+          "answer": 9
         },
         {
-          "option": "Muestreo por núcleo",
-          "answer": "Top-p"
+          "option": "T5 Base",
+          "answer": 3
         },
         {
-          "option": "Umbral de probabilidad acumulada",
-          "answer": "Top-p"
+          "option": "BERT Large",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYRRJ6RW5CQ1FRPQTF",
+      "type": "truth",
+      "question": "¿Incluye torch.optim de PyTorch 2.8 un optimizador con este nombre exacto?",
+      "items": [
+        {
+          "option": "Adamax",
+          "answer": true
+        },
+        {
+          "option": "Lion",
+          "answer": false
+        },
+        {
+          "option": "SparseAdam",
+          "answer": true
+        },
+        {
+          "option": "NovoGrad",
+          "answer": false
+        },
+        {
+          "option": "Ranger",
+          "answer": false
+        },
+        {
+          "option": "NAdam",
+          "answer": true
+        },
+        {
+          "option": "LBFGS",
+          "answer": true
+        },
+        {
+          "option": "LAMB",
+          "answer": false
+        },
+        {
+          "option": "Adafactor",
+          "answer": true
+        },
+        {
+          "option": "AdaBelief",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "01MADVDS3HQ2SJ0XPK0RP72XR2",
+      "type": "open",
+      "question": "¿Qué problema de aprendizaje automático sugieren estos síntomas?",
+      "items": [
+        {
+          "option": "Una GAN genera la misma cara con cualquier semilla",
+          "answer": "Colapso de modos"
+        },
+        {
+          "option": "Una variable revela datos posteriores al suceso",
+          "answer": "Fuga de información temporal"
+        },
+        {
+          "option": "Cambia con el tiempo la relación entre datos y objetivo",
+          "answer": "Deriva del concepto"
+        },
+        {
+          "option": "Baja la pérdida al entrenar y sube al validar",
+          "answer": "Sobreajuste"
+        },
+        {
+          "option": "Al aprender la tarea B, la red olvida cómo hacer la A",
+          "answer": "Olvido catastrófico"
+        },
+        {
+          "option": "El modelo cita con seguridad un artículo inexistente",
+          "answer": "Alucinación"
+        },
+        {
+          "option": "Ni siquiera capta el patrón básico de entrenamiento",
+          "answer": "Subajuste"
+        },
+        {
+          "option": "Los gradientes casi se anulan en las primeras capas",
+          "answer": "Desvanecimiento del gradiente"
+        },
+        {
+          "option": "Las normas de los gradientes se disparan y desbordan",
+          "answer": "Explosión del gradiente"
+        },
+        {
+          "option": "El 99,9 % de los ejemplos tiene la misma etiqueta",
+          "answer": "Desequilibrio de clases"
         }
       ]
     },
     {
       "id": "01MA88M2ZY0EENC2723A56BFQG",
       "type": "choice",
-      "question": "¿Qué partición de datos se debe usar?",
+      "question": "Si divides los datos en tres conjuntos fijos, ¿cuál debes usar para…",
       "choices": [
         "Entrenamiento",
         "Validación",
@@ -672,337 +781,185 @@
       ],
       "items": [
         {
-          "option": "Aprender vocabulario de datos",
-          "answer": "Entrenamiento"
-        },
-        {
-          "option": "Ajustar pesos",
-          "answer": "Entrenamiento"
-        },
-        {
-          "option": "Comparar modelos candidatos",
+          "option": "afinar el umbral de decisión de un filtro antispam?",
           "answer": "Validación"
         },
         {
-          "option": "Elegir hiperparámetros",
+          "option": "publicar el resultado final tras fijar los ajustes?",
+          "answer": "Prueba"
+        },
+        {
+          "option": "evaluar a ciegas al ganador ya definitivo?",
+          "answer": "Prueba"
+        },
+        {
+          "option": "decidir si conviene parar de entrenar antes de tiempo?",
           "answer": "Validación"
         },
         {
-          "option": "Puntuación final reservada",
-          "answer": "Prueba"
-        },
-        {
-          "option": "Calcular gradientes de entrenamiento",
-          "answer": "Entrenamiento"
-        },
-        {
-          "option": "Evaluación final con datos nuevos",
-          "answer": "Prueba"
-        },
-        {
-          "option": "Evaluación final única",
-          "answer": "Prueba"
-        },
-        {
-          "option": "Elegir época de parada",
+          "option": "elegir la profundidad del árbol de decisión?",
           "answer": "Validación"
         },
         {
-          "option": "Ajustar escalador de entrada",
+          "option": "calcular las medias para normalizar las entradas?",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "elegir la mejor de cinco tasas de aprendizaje?",
+          "answer": "Validación"
+        },
+        {
+          "option": "formar minilotes para actualizar pesos por gradiente?",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "ajustar los pesos de cada modelo candidato?",
+          "answer": "Entrenamiento"
+        },
+        {
+          "option": "crear desde cero el vocabulario del tokenizador?",
           "answer": "Entrenamiento"
         }
       ]
     },
     {
-      "id": "01MA88M2ZYPEK3ZVZ10XW8PZMA",
-      "type": "number",
-      "question": "Capa densa y sesgo: ¿parámetros para entradas × salidas?",
-      "answerType": "number",
+      "id": "01MA88M2ZY2XNR149A6ARJ3V9Z",
+      "type": "open",
+      "question": "En generate() de Hugging Face Transformers, ¿qué parámetro usarías para…",
       "items": [
         {
-          "option": "8 × 1",
-          "answer": 9
+          "option": "fijar la anchura de la búsqueda en haz?",
+          "answer": "num_beams"
         },
         {
-          "option": "2 × 3",
-          "answer": 9
+          "option": "parar al aparecer una cadena concreta?",
+          "answer": "stop_strings"
         },
         {
-          "option": "16 × 8",
-          "answer": 136
+          "option": "asignar un límite de tiempo en segundos?",
+          "answer": "max_time"
         },
         {
-          "option": "32 × 2",
-          "answer": 66
+          "option": "usar muestreo de núcleo con el 90 % de probabilidad?",
+          "answer": "top_p"
         },
         {
-          "option": "10 × 5",
-          "answer": 55
+          "option": "conservar los 40 tokens más probables en cada paso?",
+          "answer": "top_k"
         },
         {
-          "option": "3 × 2",
-          "answer": 8
+          "option": "dividir los logits por una constante al muestrear?",
+          "answer": "temperature"
         },
         {
-          "option": "4 × 4",
-          "answer": 20
+          "option": "limitar los tokens generados sin contar la entrada?",
+          "answer": "max_new_tokens"
         },
         {
-          "option": "100 × 10",
-          "answer": 1010
+          "option": "pedir tres respuestas por entrada?",
+          "answer": "num_return_sequences"
         },
         {
-          "option": "64 × 64",
-          "answer": 4160
+          "option": "pasar de la selección voraz al muestreo aleatorio?",
+          "answer": "do_sample"
         },
         {
-          "option": "1 × 1",
-          "answer": 2
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYEM7NT4Y8M60Y6Z3T",
-      "type": "number",
-      "question": "FP16: ¿GB para N miles de millones de pesos (decimal)?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "70",
-          "answer": 140
-        },
-        {
-          "option": "7",
-          "answer": 14
-        },
-        {
-          "option": "1",
-          "answer": 2
-        },
-        {
-          "option": "175",
-          "answer": 350
-        },
-        {
-          "option": "30",
-          "answer": 60
-        },
-        {
-          "option": "13",
-          "answer": 26
-        },
-        {
-          "option": "8",
-          "answer": 16
-        },
-        {
-          "option": "1.5",
-          "answer": 3
-        },
-        {
-          "option": "3",
-          "answer": 6
-        },
-        {
-          "option": "0.5",
-          "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYWSPJ0QX07ADJ2B72",
-      "type": "number",
-      "question": "Longitud ×N: ¿factor en tamaño de matriz de atención plena?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "5",
-          "answer": 25
-        },
-        {
-          "option": "7",
-          "answer": 49
-        },
-        {
-          "option": "8",
-          "answer": 64
-        },
-        {
-          "option": "10",
-          "answer": 100
-        },
-        {
-          "option": "16",
-          "answer": 256
-        },
-        {
-          "option": "12",
-          "answer": 144
-        },
-        {
-          "option": "4",
-          "answer": 16
-        },
-        {
-          "option": "6",
-          "answer": 36
-        },
-        {
-          "option": "3",
-          "answer": 9
-        },
-        {
-          "option": "2",
-          "answer": 4
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYNA0WNYDZA7M2XA6E",
-      "type": "number",
-      "question": "ReLU(x): ¿cuál es la salida?",
-      "answerType": "number",
-      "items": [
-        {
-          "option": "−2",
-          "answer": 0
-        },
-        {
-          "option": "−9",
-          "answer": 0
-        },
-        {
-          "option": "0",
-          "answer": 0
-        },
-        {
-          "option": "−0.5",
-          "answer": 0
-        },
-        {
-          "option": "8",
-          "answer": 8
-        },
-        {
-          "option": "3.5",
-          "answer": 3.5
-        },
-        {
-          "option": "12",
-          "answer": 12
-        },
-        {
-          "option": "2",
-          "answer": 2
-        },
-        {
-          "option": "1",
-          "answer": 1
-        },
-        {
-          "option": "0.25",
-          "answer": 0.25
-        }
-      ]
-    },
-    {
-      "id": "01MA88M2ZYGZFNCP7398Y4VDQ0",
-      "type": "choice",
-      "question": "¿De qué biblioteca de Python es esta API?",
-      "choices": [
-        "PyTorch",
-        "TensorFlow",
-        "scikit-learn",
-        "pandas",
-        "NumPy"
-      ],
-      "items": [
-        {
-          "option": "Series.str.contains",
-          "answer": "pandas"
-        },
-        {
-          "option": "numpy.linalg.eig",
-          "answer": "NumPy"
-        },
-        {
-          "option": "TFRecordDataset",
-          "answer": "TensorFlow"
-        },
-        {
-          "option": "ndarray",
-          "answer": "NumPy"
-        },
-        {
-          "option": "GridSearchCV",
-          "answer": "scikit-learn"
-        },
-        {
-          "option": "autograd.Function",
-          "answer": "PyTorch"
-        },
-        {
-          "option": "nn.ModuleList",
-          "answer": "PyTorch"
-        },
-        {
-          "option": "DataFrame.iloc",
-          "answer": "pandas"
-        },
-        {
-          "option": "train_test_split",
-          "answer": "scikit-learn"
-        },
-        {
-          "option": "GradientTape",
-          "answer": "TensorFlow"
+          "option": "impedir que se repitan trigramas en el texto?",
+          "answer": "no_repeat_ngram_size"
         }
       ]
     },
     {
       "id": "01MA88M2ZY1V94FJYEWTS50S86",
       "type": "truth",
-      "question": "¿Es una medida de similitud o distancia de vectores?",
+      "question": "¿Figura este nombre de métrica en la documentación de pdist de SciPy 1.15?",
       "items": [
         {
-          "option": "Producto escalar",
-          "answer": true
-        },
-        {
-          "option": "Similitud coseno",
-          "answer": true
-        },
-        {
-          "option": "Índice IVF",
+          "option": "haversine",
           "answer": false
         },
         {
-          "option": "BPE",
-          "answer": false
-        },
-        {
-          "option": "Tamaño de lote",
-          "answer": false
-        },
-        {
-          "option": "Distancia euclídea",
+          "option": "jaccard",
           "answer": true
         },
         {
-          "option": "Descenso de gradiente",
-          "answer": false
-        },
-        {
-          "option": "Distancia Hamming",
+          "option": "canberra",
           "answer": true
         },
         {
-          "option": "HNSW",
+          "option": "chebyshev",
+          "answer": true
+        },
+        {
+          "option": "levenshtein",
           "answer": false
         },
         {
-          "option": "Distancia Manhattan",
+          "option": "mahalanobis",
           "answer": true
+        },
+        {
+          "option": "angular",
+          "answer": false
+        },
+        {
+          "option": "cityblock",
+          "answer": true
+        },
+        {
+          "option": "manhattan",
+          "answer": false
+        },
+        {
+          "option": "cosine",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "01MA88M2ZYGZFNCP7398Y4VDQ0",
+      "type": "open",
+      "question": "¿Qué biblioteca de Python incluye ambos nombres en su API?",
+      "items": [
+        {
+          "option": "Word2Vec · KeyedVectors",
+          "answer": "Gensim"
+        },
+        {
+          "option": "GridSearchCV · Pipeline",
+          "answer": "scikit-learn"
+        },
+        {
+          "option": "GradientTape · TensorSpec",
+          "answer": "TensorFlow"
+        },
+        {
+          "option": "Doc · Language.pipe",
+          "answer": "spaCy"
+        },
+        {
+          "option": "ndarray · einsum_path",
+          "answer": "NumPy"
+        },
+        {
+          "option": "AutoTokenizer · Trainer",
+          "answer": "Transformers"
+        },
+        {
+          "option": "XGBClassifier · DMatrix",
+          "answer": "XGBoost"
+        },
+        {
+          "option": "Trial · create_study",
+          "answer": "Optuna"
+        },
+        {
+          "option": "DataFrame.iloc · read_parquet",
+          "answer": "pandas"
+        },
+        {
+          "option": "DataLoader · nn.ModuleList",
+          "answer": "PyTorch"
         }
       ]
     },

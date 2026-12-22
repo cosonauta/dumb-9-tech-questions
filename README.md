@@ -4,6 +4,11 @@ Seven mix-and-match technology trivia catalogs in English and Spanish.
 Each language has 200 cards with ten options per card. Choose one subject
 or combine several without repeating cards.
 
+Try identifying a file from its first bytes, matching an outage to the
+company that reported it, or naming a CSS color from its hex code. The
+English and Spanish editions use the same card and option order. See
+[answer notes and references](SOURCES.md) for scoring conventions.
+
 ## Play
 
 In Dumb-9, open **Catalogs → Catalog repositories**, paste the URL below
@@ -22,6 +27,11 @@ settings to pick up new editions.
 En Dumb-9, abre **Catalogs → Catalog repositories**, pega la URL anterior
 y pulsa **Add repository**. Elige **Español** al iniciar una partida y
 combina los temas que quieras. Para leer código, prueba **List view**.
+
+Puedes reconocer un archivo por sus primeros bytes, identificar una empresa
+por la caída que sufrió o adivinar un color CSS por su código hexadecimal.
+Las dos ediciones siguen el mismo orden de tarjetas y opciones. Consulta
+las [notas y fuentes en inglés](SOURCES.md) para resolver dudas.
 
 ## Catalogs · Catálogos
 
